@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<!-- Generated from branding.yaml and universal_login.template.html. Edit those sources. -->
+<html lang="{{ locale | escape }}">
+  <head>
+    {%- auth0:head -%}
+    {% assign brand_background_image = "https://www.investorserve.com.au/Content/skin/default/images/dashboard-bg.jpg" %}
+{% assign brand_form_logo = nil %}
+{% assign brand_widget_color = nil %}
+{% assign brand_button_color = nil %}
+{% assign brand_button_text_color = nil %}
+{% assign brand_resend_text_color = nil %}
+{% assign brand_checkable_color = "#2e1963" %}
+{% assign brand_checkable_background = "#FFFFFF" %}
+{% assign brand_field_spacing = 16 %}
+{% case organization.id %}
+{% when "org_04IY9azVLKZr0dUv" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/HGWJ/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_0IgG2mhAbgpFzLY7" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/YOAF/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_0urIsCgR8ABqjYrs" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/YFOW/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_1875fBasyg9IzfVA" %}
+{% assign brand_widget_color = "#fdc82f" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ZBYU/issuerlogo.png" %}
+{% assign brand_button_color = "#fdc82f" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_1cf7aPM2fqOWwB4C" %}
+{% assign brand_widget_color = "#babfe8" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/TFZU/issuerlogo.png" %}
+{% assign brand_button_color = "#babfe8" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_21XNHFbjnb2OD2zt" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/MLCG/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_21qK0dg5NdUkaxDg" %}
+{% assign brand_widget_color = "#78b4ff" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/LWLE/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_2OUMycJYSoM00VD9" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/YFWJ/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_2nUCiP9ihfgNiJVV" %}
+{% assign brand_widget_color = "#6f8fb3" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/NZEH/issuerlogo.png" %}
+{% assign brand_button_color = "#6e8eb5" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_3FaY47ZgpqaO8qp1" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/LUNV/issuerlogo.png" %}
+{% when "org_3c7pJGKubTIzJoiF" %}
+{% assign brand_widget_color = "#00b5e5" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/WOQX/issuerlogo.png" %}
+{% assign brand_button_color = "#00b5e5" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_3dz6n88KwWAc5f2C" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CWFX/issuerlogo.png" %}
+{% when "org_3gQoge5hXM6OHqBN" %}
+{% assign brand_widget_color = "#f1592a" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/OHVF/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/OHVF/log-in-bg.jpg" %}
+{% assign brand_button_color = "#f1592a" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_3vobP3Jb3XEoiD7f" %}
+{% assign brand_widget_color = "#29235c" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/NSXR/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/NSXR/log-in-bg.jpg" %}
+{% assign brand_button_color = "#29235c" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_4eUWd80fwGbjME25" %}
+{% assign brand_widget_color = "#3abeeb" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/WOMD/issuerlogo.png" %}
+{% assign brand_button_color = "#3abeeb" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_4feZhsntZl0wrh0S" %}
+{% assign brand_widget_color = "#04adff" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/BSVB/issuerlogo.png" %}
+{% assign brand_button_color = "#04adff" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_4hxoouiBJ7Sft1UL" %}
+{% assign brand_widget_color = "#c8102e" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/MECH/issuerlogo.png" %}
+{% assign brand_button_color = "#c8102e" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_54qbyF0cDEj652vz" %}
+{% assign brand_widget_color = "#ffa929" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/HEWI/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/HEWI/log-in-bg.jpg" %}
+{% assign brand_button_color = "#ffa929" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_6FkWVGrVcyCsY7kV" %}
+{% assign brand_widget_color = "#002569" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/TSHL/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/TSHL/log-in-bg.jpg" %}
+{% assign brand_button_color = "#002569" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_6KWiHwmcz8JDRcEj" %}
+{% assign brand_widget_color = "#102b4c" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/COLI/issuerlogo.png" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_6SCuCPYYkwwLWJDI" %}
+{% assign brand_widget_color = "#ffc629" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/MMFF/issuerlogo.png" %}
+{% assign brand_button_color = "#ffc629" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_6cNXzNq9ZdRIDvIP" %}
+{% assign brand_widget_color = "#fdc82f" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/TJES/issuerlogo.png" %}
+{% assign brand_button_color = "#c4820e" %}
+{% assign brand_button_text_color = "#333333" %}
+{% when "org_6n2sBwfrM4QELjw1" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/MDXT/issuerlogo.png" %}
+{% when "org_72M3l8UmyQCw6evD" %}
+{% assign brand_widget_color = "#024161" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/QYDC/issuerlogo.png" %}
+{% assign brand_button_color = "#ffffff" %}
+{% assign brand_button_text_color = "#024161" %}
+{% when "org_8EX8ur3Lm5gTeKjb" %}
+{% assign brand_widget_color = "#00265c" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/FPES/issuerlogo.png" %}
+{% assign brand_button_color = "#00265c" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_8EkT30u3aULMuiMh" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/AVDX/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_8GR2O9dLPrtZ8Jze" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/WAVZ/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_8sRqAgV3uzjA0bGE" %}
+{% assign brand_widget_color = "#005387" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/HZNR/issuerlogo.png" %}
+{% assign brand_button_color = "#f58220" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_92hDXAtUGV0YFxIo" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/SEDO/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_9ZLfXtE3FT410XuO" %}
+{% assign brand_widget_color = "#00b0b9" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CKVG/issuerlogo.png" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_9hoNyU9vy93wTTMi" %}
+{% assign brand_widget_color = "#e31937" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/DYZI/issuerlogo.png" %}
+{% assign brand_button_color = "#2d2f7a" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_9wFfbXYpLRjO4FzO" %}
+{% assign brand_widget_color = "#005581" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/GEOP/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/GEOP/log-in-bg.jpg" %}
+{% assign brand_button_color = "#005581" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_9z94Tzo8SvdNzP5M" %}
+{% assign brand_widget_color = "#fdc82f" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/LJKV/issuerlogo.png" %}
+{% assign brand_button_color = "#0672bd" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_A9iHnqpxNHYDHjjn" %}
+{% assign brand_widget_color = "#0097d9" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/KAOX/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/KAOX/log-in-bg.jpg" %}
+{% assign brand_button_color = "#f9f9f9" %}
+{% assign brand_button_text_color = "#666666" %}
+{% when "org_AfiuZh3HVb4jRvJ8" %}
+{% assign brand_widget_color = "#e84820" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ULOW/issuerlogo.png" %}
+{% assign brand_button_color = "#162d40" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_AsVOgsWSIJbU8DcF" %}
+{% assign brand_widget_color = "#d7fff7" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ATMD/issuerlogo.png" %}
+{% assign brand_button_color = "#ec1c1a" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_B5zqrMTXwVCm22r8" %}
+{% assign brand_widget_color = "#bd6439" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/STRY/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/STRY/log-in-bg.jpg" %}
+{% assign brand_button_color = "#bd6439" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_BTVQURTZwcKBtPS7" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/BHWD/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_BroqMB2D3moxPAI0" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/PTZD/issuerlogo.png" %}
+{% when "org_COoEzS6uM5eMXO3L" %}
+{% assign brand_widget_color = "#63a040" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/PBAK/issuerlogo.png" %}
+{% assign brand_button_color = "#63a040" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_CTV7IYDoe2Z6Gijj" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ENCV/issuerlogo.png" %}
+{% when "org_CfpYvFARVdsQmWhW" %}
+{% assign brand_widget_color = "#0064a3" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/LASB/issuerlogo.png" %}
+{% assign brand_button_color = "#0064a3" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_DPyLe7PTQeCdyqIC" %}
+{% assign brand_widget_color = "#0d5391" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/PSAR/issuerlogo.png" %}
+{% assign brand_button_color = "#0d5391" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_DWiAWD7De61i809v" %}
+{% assign brand_widget_color = "#d21801" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/LVMJ/issuerlogo.png" %}
+{% assign brand_button_color = "#d11800" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_Dpbr1nJeuBoOskUn" %}
+{% assign brand_widget_color = "#be0024" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/DXLR/issuerlogo.png" %}
+{% assign brand_button_color = "#444444" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_EDjPFZzwqyn2vzvJ" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/UQCA/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_EXLgiMTfPIrVJ1Ys" %}
+{% assign brand_widget_color = "#e9b145" %}
+{% assign brand_button_color = "#ffffff" %}
+{% assign brand_button_text_color = "#000000" %}
+{% when "org_FG2qDy5VLhc5VAjD" %}
+{% assign brand_widget_color = "#fdc82f" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/NVHQ/issuerlogo.png" %}
+{% assign brand_button_text_color = "#000000" %}
+{% when "org_Fevx3MgSOb2O1zyK" %}
+{% assign brand_widget_color = "#8aa9ec" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/RYRQ/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/RYRQ/log-in-bg.jpg" %}
+{% assign brand_button_color = "#8aa9ec" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_FtFsXL7AOH3EJ2lD" %}
+{% assign brand_widget_color = "#4a8db7" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/MZJP/issuerlogo.png" %}
+{% assign brand_button_color = "#55c7dc" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_GD2i6fu56pfZaoKu" %}
+{% assign brand_widget_color = "#f7901e" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ZUWQ/issuerlogo.png" %}
+{% assign brand_button_color = "#f7901e" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_GDX4pBEJ1CsHEs01" %}
+{% assign brand_widget_color = "#e84820" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/YYPD/issuerlogo.png" %}
+{% assign brand_button_color = "#e84820" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_H8na4ovojEANESBj" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/JPUS/issuerlogo.png" %}
+{% when "org_HJiscAUjWcMC3Kka" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/QEFX/issuerlogo.png" %}
+{% assign brand_button_text_color = "#01e4d3" %}
+{% when "org_HPq6NXZHuBPucN2A" %}
+{% assign brand_widget_color = "#da2128" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/HWIW/issuerlogo.png" %}
+{% assign brand_button_color = "#ffffff" %}
+{% assign brand_button_text_color = "#da2128" %}
+{% when "org_HUd7p3gmpwmeLoWh" %}
+{% assign brand_widget_color = "#ef363c" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/LUES/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/LUES/log-in-bg.jpg" %}
+{% assign brand_button_text_color = "#333740" %}
+{% when "org_I0VOUs6voHogAyHM" %}
+{% assign brand_widget_color = "#2c575e" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CLBX/issuerlogo.png" %}
+{% assign brand_button_color = "#f4c418" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_I28HUo7CYaeo3v30" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/HDNL/issuerlogo.png" %}
+{% when "org_Il1BBgXOc79JyVo4" %}
+{% assign brand_widget_color = "#0097d9" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/DWSH/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/DWSH/log-in-bg.jpg" %}
+{% assign brand_button_color = "#0088ce" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_IqIRHQIs3tJry1X9" %}
+{% assign brand_widget_color = "#ed1c24" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/QIAH/issuerlogo.png" %}
+{% assign brand_button_color = "#ed1c24" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_J1eomtCai8xFYVkk" %}
+{% assign brand_widget_color = "#008852" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/GZZH/issuerlogo.png" %}
+{% assign brand_button_color = "#7bc143" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_J4PN1Y3L056HzJXP" %}
+{% assign brand_widget_color = "#0ca276" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/BRCR/issuerlogo.png" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_JgOp4Cr3X8JIH8fH" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/PGBS/issuerlogo.png" %}
+{% when "org_Jl2AoNLLF0ogmdY4" %}
+{% assign brand_widget_color = "#009444" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/VITU/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/VITU/log-in-bg.jpg" %}
+{% assign brand_button_color = "#48af4a" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_KIgr39rQAUJCaiaM" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/YUPL/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_KZLvccIY4742MaSU" %}
+{% assign brand_widget_color = "#fdc82f" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/TKGV/issuerlogo.png" %}
+{% assign brand_button_color = "#fd7223" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_KgqAwFENNLLlPzku" %}
+{% assign brand_widget_color = "#ff6124" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/JQHU/issuerlogo.png" %}
+{% assign brand_button_color = "#ff6124" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_KjuJrPlvqRuEcadp" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/JSAL/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_LCGMTS6NXNhL4b3o" %}
+{% assign brand_widget_color = "#876eff" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/RYHR/issuerlogo.png" %}
+{% assign brand_button_color = "#876eff" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_M0CpFF5w6uqISkHJ" %}
+{% assign brand_widget_color = "#83000c" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/WURW/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/WURW/log-in-bg.jpg" %}
+{% assign brand_button_color = "#83000c" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_MaFHbfmTDAPVTVKw" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ZCPN/issuerlogo.png" %}
+{% when "org_Mw9CvXjh1hhatAis" %}
+{% assign brand_widget_color = "#826c4b" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ALJY/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_N39QNj9eqfrpiomY" %}
+{% assign brand_widget_color = "#04adff" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/BCUJ/issuerlogo.png" %}
+{% assign brand_button_color = "#04adff" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_NMuOeNMkzllPBNg5" %}
+{% assign brand_widget_color = "#261149" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/WCBS/issuerlogo.png" %}
+{% assign brand_button_color = "#472087" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_No33zI5m9YJlH8s3" %}
+{% assign brand_widget_color = "#3d5e87" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CIFF/issuerlogo.png" %}
+{% assign brand_button_color = "#96c0e6" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_NzDJmcstrZbgpv6O" %}
+{% assign brand_widget_color = "#005eb8" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/XPBY/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/XPBY/log-in-bg.jpg" %}
+{% assign brand_button_color = "#005eb8" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_O4e9WyZ5JwnwQIf7" %}
+{% assign brand_widget_color = "#00abbb" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/UEVO/issuerlogo.png" %}
+{% assign brand_button_text_color = "#00abbb" %}
+{% when "org_OGKZCLGyESRyUvPu" %}
+{% assign brand_widget_color = "#ff0000" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/LWES/issuerlogo.png" %}
+{% assign brand_button_color = "#ff0000" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_Otms2jq9usw3MdNE" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/YMLH/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_Ow25XXma6ge2z0qH" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/NOIO/issuerlogo.png" %}
+{% when "org_P1esgTGIYhYaTsXG" %}
+{% assign brand_widget_color = "#0e8fa4" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/BCZF/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/BCZF/log-in-bg.svg" %}
+{% assign brand_button_color = "#26afc6" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_P35ZyqNQMIF7AgYS" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/RBQE/issuerlogo.png" %}
+{% when "org_P5xo9OgnZTIMvd1F" %}
+{% assign brand_widget_color = "#502a37" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/RYQB/issuerlogo.png" %}
+{% assign brand_button_color = "#391538" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_PMUS2FzV8f96UOVP" %}
+{% assign brand_widget_color = "#d7fff7" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/FPGA/issuerlogo.png" %}
+{% assign brand_button_color = "#02ccb9" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_PetC8yYK9CGiNLA3" %}
+{% assign brand_widget_color = "#ed1c24" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/XZZR/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/XZZR/log-in-bg.jpg" %}
+{% assign brand_button_color = "#ed1c24" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_PgVJtlin8yPRopRV" %}
+{% assign brand_widget_color = "#d7fff7" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/SVKT/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/SVKT/log-in-bg.jpg" %}
+{% assign brand_button_color = "#ffffff" %}
+{% assign brand_button_text_color = "#00a6eb" %}
+{% when "org_Q4qsAhMhv6RFzJnJ" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/FCLV/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_QQVPaA5vyeB06ze7" %}
+{% assign brand_widget_color = "#3b95d1" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/IPMW/issuerlogo.png" %}
+{% assign brand_button_color = "#3b95d1" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_Qn7H3XAEb1uchvoe" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/MQIZ/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_QuGBxrYv7m5h3P69" %}
+{% assign brand_widget_color = "#c8102e" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/GITB/issuerlogo.png" %}
+{% assign brand_button_color = "#c8102e" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_R2qLhuECX2UKioCT" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/AMEW/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/AMEW/log-in-bg.jpg" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_RADe9BB0UgNtkVic" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/TTRW/issuerlogo.png" %}
+{% when "org_RB57ghljLGGHh9mm" %}
+{% assign brand_widget_color = "#003767" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/OBUQ/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/OBUQ/log-in-bg.jpg" %}
+{% assign brand_button_color = "#003767" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_Rc1XHas4p5PzdBfq" %}
+{% assign brand_widget_color = "#e84820" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/LBRB/issuerlogo.png" %}
+{% assign brand_button_color = "#ff543f" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_SLtaaVfkjQrXvjVs" %}
+{% assign brand_widget_color = "#f26522" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/QNKN/issuerlogo.png" %}
+{% assign brand_button_text_color = "#f26522" %}
+{% when "org_SsVTKoBfMOTNi7F1" %}
+{% assign brand_widget_color = "#0073cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/FGOM/issuerlogo.png" %}
+{% assign brand_button_text_color = "#0073cf" %}
+{% when "org_Sy2FDnkZ9lxDkAin" %}
+{% assign brand_widget_color = "#092b49" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/YDTX/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/YDTX/resimac_bg.jpeg" %}
+{% assign brand_button_text_color = "#c11f31" %}
+{% when "org_T98FfiyMTHW0p0JG" %}
+{% assign brand_widget_color = "#f58a1f" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/BALS/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/BALS/log-in-bg.jpg" %}
+{% assign brand_button_color = "#ffa500" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_TVFFBbJStZwcSh3b" %}
+{% assign brand_widget_color = "#cc3833" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/KGLF/issuerlogo.png" %}
+{% assign brand_button_color = "#cc3833" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_TVrWJzwXJ1AxWhz7" %}
+{% assign brand_widget_color = "#20c0b0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/YXHG/issuerlogo.png" %}
+{% assign brand_button_color = "#20c0b0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_TeDxmw4lkrkW8e4v" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/JFAR/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_Tn5k7bMycYaFGioU" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ZJAJ/issuerlogo.png" %}
+{% when "org_U1V723VkN7p48vi4" %}
+{% assign brand_widget_color = "#ff1383" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_UB8Y8EUtNKaYJWlM" %}
+{% assign brand_widget_color = "#e84820" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/BCXT/issuerlogo.png" %}
+{% assign brand_button_color = "#ffffff" %}
+{% assign brand_button_text_color = "#4e759c" %}
+{% when "org_UuAdYLk5UmAXi7Wh" %}
+{% assign brand_widget_color = "#29aae1" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/VIMG/issuerlogo.png" %}
+{% assign brand_button_color = "#29aae1" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_Uzb71EmbIcMOCV2d" %}
+{% assign brand_widget_color = "#d21e24" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CAHB/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/CAHB/log-in-bg.jpg" %}
+{% assign brand_button_color = "#d21e24" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_VNxYrumD6VmSHRGU" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/BWXG/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_WN9wU7Xb41P85sZX" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ETQX/issuerlogo.png" %}
+{% assign brand_button_color = "#fff14b" %}
+{% assign brand_button_text_color = "#034ea2" %}
+{% when "org_XxGNgoSZXrr9AFbz" %}
+{% assign brand_widget_color = "#002a41" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/TGMZ/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/TGMZ/log-in-bg.jpg" %}
+{% assign brand_button_color = "#002a41" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_Y01CWNZgCjansGiz" %}
+{% assign brand_widget_color = "#c5af63" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ZNWD/issuerlogo.png" %}
+{% assign brand_button_color = "#c5af63" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_Y0Ldw5AcJbrU3cr9" %}
+{% assign brand_widget_color = "#102b4c" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ODKF/issuerlogo.png" %}
+{% assign brand_button_color = "#c6078b" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_Y0dRH955LS6dYdrq" %}
+{% assign brand_widget_color = "#3f9263" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/INRR/issuerlogo.png" %}
+{% assign brand_button_color = "#51c7eb" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_Y7NmJOXF9lHkR1GM" %}
+{% assign brand_widget_color = "#00266b" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/HTYH/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/HTYH/log-in-bg.jpg" %}
+{% assign brand_button_color = "#e9501a" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_YJN5lhey9dkHR6kP" %}
+{% assign brand_widget_color = "#6b49e5" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/TQDO/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/TQDO/log-in-bg.jpg" %}
+{% assign brand_button_color = "#6b49e5" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_YPUEAfvX0vfhXnON" %}
+{% assign brand_widget_color = "#2bc1d9" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/EZXV/issuerlogo.png" %}
+{% assign brand_button_text_color = "#2bc1d9" %}
+{% when "org_YyHLk1I0Fz0cAtyM" %}
+{% assign brand_widget_color = "#00abff" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CLIE/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/CLIE/log-in-bg.jpg" %}
+{% assign brand_button_color = "#353f47" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_Z4cJ5yWOrNrnX7pa" %}
+{% assign brand_widget_color = "#18249c" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/BJPR/issuerlogo.png" %}
+{% assign brand_button_text_color = "#0069ff" %}
+{% when "org_ZA0FKAJxlbrUCOeY" %}
+{% assign brand_widget_color = "#43b02a" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/AZEY/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_ZOLFcSfivJNKo94s" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/UISW/log-in-bg.jpg" %}
+{% when "org_aO14dcatKBuyPSvl" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/UPNG/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_adsNOVyfXcfhafha" %}
+{% assign brand_widget_color = "#238357" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/GMTH/issuerlogo.png" %}
+{% assign brand_button_color = "#00bf6f" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_aqhBsohY7BbReEev" %}
+{% assign brand_widget_color = "#00a7d5" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/JYVH/issuerlogo.png" %}
+{% assign brand_button_color = "#fd9e0a" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_bapcJfE2kTpKv8PR" %}
+{% assign brand_widget_color = "#0097d9" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/DRUY/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/DRUY/log-in-bg.jpg" %}
+{% assign brand_button_color = "#0b236b" %}
+{% when "org_cYoiEkEYZC4PjRTe" %}
+{% assign brand_widget_color = "#476c86" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/UBIR/issuerlogo.png" %}
+{% assign brand_button_color = "#d24e4b" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_cv1LyOlf96Cqpclj" %}
+{% assign brand_widget_color = "#2f2e73" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ZOKH/issuerlogo.png" %}
+{% assign brand_button_color = "#2f2e73" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_dUIc5VEHpzf6WuPg" %}
+{% assign brand_widget_color = "#e4002b" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/VTSE/issuerlogo.png" %}
+{% assign brand_button_color = "#e4002b" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_dlhiRx5gagFx4fCe" %}
+{% assign brand_widget_color = "#284da8" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/EJMQ/issuerlogo.png" %}
+{% assign brand_button_color = "#284da8" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_e0VJrjkU67ummIeg" %}
+{% assign brand_widget_color = "#0a9995" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/UBIK/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/UBIK/log-in-bg.jpg" %}
+{% assign brand_button_text_color = "#0a9995" %}
+{% when "org_eS0G06qFHBqC2wWd" %}
+{% assign brand_widget_color = "#00adef" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/YHRN/issuerlogo.png" %}
+{% assign brand_button_color = "#00adef" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_esdHDld68ALQrbNC" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/LOVL/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_f2nQgG8MoZpY8cae" %}
+{% assign brand_widget_color = "#5979ba" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/SMYX/issuerlogo.png" %}
+{% assign brand_button_text_color = "#25337b" %}
+{% when "org_fNqB5xWPV0MuVyQC" %}
+{% assign brand_widget_color = "#2b6ebc" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/GUHX/issuerlogo.png" %}
+{% assign brand_button_color = "#d85251" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_fXukY5khD9R2LhS0" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/JJPW/issuerlogo.png" %}
+{% assign brand_button_color = "#0294d0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_fYDEjB2HVFV8DlC0" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ZHGN/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_fluOs4xFTMtaTXen" %}
+{% assign brand_widget_color = "#005eb8" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/REJI/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/REJI/log-in-bg.jpg" %}
+{% assign brand_button_color = "#005eb8" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_gaQeREyuMLCXLfOR" %}
+{% assign brand_widget_color = "#8e1838" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/QRON/issuerlogo.png" %}
+{% assign brand_button_color = "#deb135" %}
+{% assign brand_button_text_color = "#000000" %}
+{% when "org_gbt7H96Hyeq1TrR8" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/TVSE/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_gdLcQjh9luX2qDz6" %}
+{% assign brand_widget_color = "#115678" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/BBGU/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/BBGU/log-in-bg.jpg" %}
+{% assign brand_button_color = "#115678" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_hgU9inep2rt6EF9V" %}
+{% assign brand_widget_color = "#004c97" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/DVFK/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/DVFK/log-in-bg.jpg" %}
+{% assign brand_button_color = "#004c97" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_hgULoNZtkW1vlPgI" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CHLM/issuerlogo.png" %}
+{% when "org_htcP3rISacYCK0Ii" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/SSTI/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_htcwWcbl4ioob0pf" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ENQG/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_hxpvyYi4njBOdEbP" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/EOLR/issuerlogo.png" %}
+{% assign brand_button_color = "#eaac25" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_iBAXhlDJhSAj4lrT" %}
+{% assign brand_widget_color = "#c9fb00" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/SYCZ/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/SYCZ/log-in-bg.jpg" %}
+{% assign brand_button_color = "#c9fb00" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_iFvF4Ua5GsNXRHgQ" %}
+{% assign brand_widget_color = "#d43b3b" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/WXRR/issuerlogo.png" %}
+{% assign brand_button_color = "#d43b3b" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_itcOL4yJVXNB6J1a" %}
+{% assign brand_widget_color = "#5472d2" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/PBDN/issuerlogo.png" %}
+{% assign brand_button_text_color = "#5472d2" %}
+{% when "org_ivEo4Y4wrG1L0wbg" %}
+{% assign brand_widget_color = "#fdc82f" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/MAQR/issuerlogo.png" %}
+{% assign brand_button_color = "#0672bd" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_iwOGyFWo59OajlMo" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/KQDS/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_jCLgNaS5zvbxVZTU" %}
+{% assign brand_widget_color = "#586976" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CCPR/issuerlogo.png" %}
+{% assign brand_button_color = "#008fbe" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_jLUEgZ80efKlo7L1" %}
+{% assign brand_widget_color = "#03a7f3" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/GNIH/issuerlogo.png" %}
+{% assign brand_button_text_color = "#03a7f3" %}
+{% when "org_jOOXsdOTDn9THduE" %}
+{% assign brand_widget_color = "#1a333a" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/IPLN/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/IPLN/log-in-bg.jpg" %}
+{% assign brand_button_color = "#cf2925" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_jTuMVrzQZjVNJHOH" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/XUHH/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_jn4lBCFrqFBgek1f" %}
+{% assign brand_widget_color = "#316b80" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/INLR/issuerlogo.png" %}
+{% assign brand_button_text_color = "#57b8d4" %}
+{% when "org_k3K93iGaQ483K3ki" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/UBCH/issuerlogo.png" %}
+{% when "org_kgUXnzhrDp7oxHAu" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/RHAC/issuerlogo.png" %}
+{% when "org_kj434QubSnmC7fJ2" %}
+{% assign brand_widget_color = "#10528c" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CHWR/issuerlogo.png" %}
+{% assign brand_button_text_color = "#10528c" %}
+{% when "org_kjFMhCUTCQTi6ymU" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/HXFR/issuerlogo.png" %}
+{% assign brand_button_color = "#0294d0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_knaScy81gEriEjTF" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/IVNC/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_l2fTA3h326IpaZ2T" %}
+{% assign brand_widget_color = "#0ca276" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/TCGL/issuerlogo.png" %}
+{% assign brand_button_color = "#fd6b0d" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_l3JTLmwVAramCr3b" %}
+{% assign brand_widget_color = "#ff9933" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/AMAB/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/AMAB/log-in-bg.jpg" %}
+{% assign brand_button_color = "#ff9933" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_lBnV0AOnjzYdtpDz" %}
+{% assign brand_widget_color = "#251a06" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/XZIR/issuerlogo.png" %}
+{% assign brand_button_color = "#f48300" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_lYVENGbbF0XAxU6C" %}
+{% assign brand_widget_color = "#017bb0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/PNCA/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/PNCA/log-in-bg.jpg" %}
+{% assign brand_button_color = "#019fe3" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_m19Y4ciNGnuIHUc2" %}
+{% assign brand_widget_color = "#1a3663" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ZLRK/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/ZLRK/log-in-bg.jpg" %}
+{% assign brand_button_color = "#3478bb" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_mFqnQWd7EyykuQAP" %}
+{% assign brand_widget_color = "#0a3e86" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/TNRN/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/TNRN/log-in-bg.jpg" %}
+{% assign brand_button_color = "#de3919" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_mJQbvuhIvQDLactC" %}
+{% assign brand_widget_color = "#f848c4" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/DUUB/issuerlogo.png" %}
+{% assign brand_button_color = "#f848c4" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_mMLnbixr1ZDdmGHV" %}
+{% assign brand_widget_color = "#234e92" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CCLU/issuerlogo.png" %}
+{% assign brand_button_color = "#234e92" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_mU1o714nQUNLtKjx" %}
+{% assign brand_widget_color = "#e84820" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/PPGR/issuerlogo.png" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_mZW7KN6JANhR1WXZ" %}
+{% assign brand_widget_color = "#d12c26" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/IHQV/issuerlogo.png" %}
+{% assign brand_button_color = "#e4002b" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_mqRe4g65RqJu5YWw" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/QDUP/issuerlogo.png" %}
+{% assign brand_button_color = "#0294d0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_n8AWN6FsIMEQazDo" %}
+{% assign brand_widget_color = "#005387" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/SIVR/issuerlogo.png" %}
+{% assign brand_button_color = "#005387" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_ncgrBqeifMGPT4PT" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/XNQV/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_nkw2n3rs6svqOHAh" %}
+{% assign brand_widget_color = "#0097d9" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/IGQD/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/IGQD/log-in-bg.jpg" %}
+{% assign brand_button_color = "#00205b" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_ntqdfhRO9pe2ZeeM" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/KJDR/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_oJe8rGJ3DiFXubZs" %}
+{% assign brand_widget_color = "#1f3d7c" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/KJKI/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/KJKI/log-in-bg.jpg" %}
+{% assign brand_button_color = "#1f3d7c" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_oKgsVgXPGCLa1ovN" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/NRII/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_oNPkaeNAkZwq8Ifb" %}
+{% assign brand_widget_color = "#0097d9" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/KMXG/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/KMXG/log-in-bg.jpg" %}
+{% assign brand_button_color = "#8bc53f" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_oYJQZ2d9LOX4HHwQ" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/OSOT/issuerlogo.png" %}
+{% when "org_oy1hfbe3R54ZxecV" %}
+{% assign brand_widget_color = "#11c4d4" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/LRIT/issuerlogo.png" %}
+{% assign brand_button_color = "#11c4d4" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_p3kNyr600PTpC7On" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/MMHN/issuerlogo.png" %}
+{% assign brand_button_color = "#0294d0" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_p4jZU2Z4yaWV0tjN" %}
+{% assign brand_widget_color = "#8ac74e" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/METP/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/METP/log-in-bg.jpg" %}
+{% assign brand_button_color = "#8ac74e" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_poHsCBYdHDeXkDzr" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/TVLV/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_puv5gC3d1laGC7Xx" %}
+{% assign brand_widget_color = "#0067ab" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/SHJR/issuerlogo.png" %}
+{% assign brand_button_color = "#c4000a" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_qEBt3QNKzMiAKP0N" %}
+{% assign brand_widget_color = "#f5a714" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/JXPY/issuerlogo.png" %}
+{% assign brand_button_color = "#f5a714" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_qKwK5FC6AyQWO4gm" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/FESK/issuerlogo.png" %}
+{% assign brand_button_color = "#0294d0" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_qlOzyaLe3fuCZlIl" %}
+{% assign brand_widget_color = "#ee1b2e" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/IJQL/issuerlogo.png" %}
+{% assign brand_button_color = "#e4002b" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_quJ9gLBMTsxPKRVQ" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/KMXO/issuerlogo.png" %}
+{% when "org_rQl0DlYzWF4vY7MG" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/QFAV/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_rW7602uFbdLwp0nE" %}
+{% assign brand_widget_color = "#51bce3" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/FVPP/issuerlogo.png" %}
+{% assign brand_button_color = "#51bce3" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_rYoDMeOg2nuwBtYO" %}
+{% assign brand_background_image = "https://www.investorserve.com.au/Content/skin/default/images/kskxbackground.png" %}
+{% assign brand_form_logo = "https://www.investorserve.com.au/Content/skin/custom/KSKX.png" %}
+{% assign brand_widget_color = "#007098" %}
+{% assign brand_button_color = "#FFFFFF" %}
+{% assign brand_button_text_color = "#000000" %}
+{% assign brand_resend_text_color = "#FFFFFF" %}
+{% assign brand_checkable_color = "widget" %}
+{% when "org_rjpjeLbvuO3W3GyS" %}
+{% assign brand_widget_color = "#0c3862" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CQVE/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/CQVE/log-in-bg.jpg" %}
+{% assign brand_button_color = "#0c3862" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_rmAVCBxmQzoNkgCs" %}
+{% assign brand_widget_color = "#002871" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/MKFB/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/MKFB/log-in-bg.jpg" %}
+{% assign brand_button_color = "#002871" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_rrIEOkisIFKCqaRa" %}
+{% assign brand_widget_color = "#f9a13a" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/MTSR/issuerlogo.png" %}
+{% assign brand_button_color = "#1b2757" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_s4FrKKvH1I6MtLUP" %}
+{% assign brand_widget_color = "#0b77d8" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/OCLR/issuerlogo.png" %}
+{% assign brand_button_color = "#0b77d8" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_sjHfddbn8yxmDhHU" %}
+{% assign brand_widget_color = "#04adff" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/PGZM/issuerlogo.png" %}
+{% assign brand_button_color = "#183967" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_sqr5JRKOgbQSwbF2" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/YVVT/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_srPKUNoUwZIkV6tw" %}
+{% assign brand_widget_color = "#f09200" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CIIG/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/CIIG/log-in-bg.jpg" %}
+{% assign brand_button_color = "#f09200" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_tOOVR9nZoKRJqWe1" %}
+{% assign brand_widget_color = "#1c458d" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/PLIP/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/PLIP/log-in-bg.jpg" %}
+{% assign brand_button_color = "#1c458d" %}
+{% assign brand_button_text_color = "#003366" %}
+{% when "org_tspGg9t7N7tpg0Xa" %}
+{% assign brand_widget_color = "#2d3cb4" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/MALR/issuerlogo.png" %}
+{% assign brand_button_color = "#ffffff" %}
+{% assign brand_button_text_color = "#181818" %}
+{% when "org_txruR98464YNEy51" %}
+{% assign brand_widget_color = "#0097d9" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ZVKA/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/ZVKA/log-in-bg.jpg" %}
+{% assign brand_button_color = "#0b236b" %}
+{% when "org_u569kF8Geb5dfrCH" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/QDOU/issuerlogo.png" %}
+{% when "org_uDYHUK0b8uge4SQa" %}
+{% assign brand_widget_color = "#d7fff7" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/AYGV/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/AYGV/log-in-bg.jpg" %}
+{% assign brand_button_color = "#ffffff" %}
+{% assign brand_button_text_color = "#00a6eb" %}
+{% when "org_ubOymIJeALXE5yA6" %}
+{% assign brand_widget_color = "#fdc82f" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/ETEA/issuerlogo.png" %}
+{% assign brand_button_color = "#73cee1" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_udjIg0br1ZUmWbma" %}
+{% assign brand_widget_color = "#26d07c" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/QAFC/issuerlogo.png" %}
+{% assign brand_button_color = "#26d07c" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_ueaGVTobBnRBJ6FA" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/DJOO/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_v22wmt0Wd8cbES9b" %}
+{% assign brand_widget_color = "#0ca276" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/VGPG/issuerlogo.png" %}
+{% assign brand_button_color = "#009ede" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_v3bPA4Eg9xeGC87H" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/VULA/issuerlogo.png" %}
+{% assign brand_button_color = "#1295e0" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_v4o8aiXxNbC1syJI" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/FCOH/issuerlogo.png" %}
+{% when "org_wBdcfb44qEIU1w7T" %}
+{% assign brand_widget_color = "#3b87e5" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/WQNU/issuerlogo.png" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_wYr502dB4eoE209p" %}
+{% assign brand_widget_color = "#ff7f00" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/NMGM/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/NMGM/log-in-bg.jpg" %}
+{% assign brand_button_color = "#f3901d" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_xCM9m5Rf7CMnpy50" %}
+{% assign brand_widget_color = "#781d7e" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/BDSW/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/BDSW/log-in-bg.jpg" %}
+{% assign brand_button_color = "#eb6e1f" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_xdSJuPimYRUcjBax" %}
+{% assign brand_widget_color = "#ec008c" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/KXTI/issuerlogo.png" %}
+{% assign brand_background_image = "https://www.employeeserve.com.au/Content/Issuers/KXTI/log-in-bg.jpg" %}
+{% assign brand_button_text_color = "#ec008c" %}
+{% when "org_xfgOzXTmcCPPg6Df" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/FJON/issuerlogo.png" %}
+{% when "org_yAAXiTHvJjoHPgmt" %}
+{% assign brand_widget_color = "#0294d0" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/IWQC/issuerlogo.png" %}
+{% assign brand_button_color = "#fff14b" %}
+{% assign brand_button_text_color = "#034ea2" %}
+{% when "org_yAU399wKca2IGm5X" %}
+{% assign brand_widget_color = "#f76f02" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/SSHR/issuerlogo.png" %}
+{% assign brand_button_color = "#f76f02" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_yJm5ManolkQDK9sl" %}
+{% assign brand_widget_color = "#dc9b14" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/RVMI/issuerlogo.png" %}
+{% assign brand_button_color = "#dc9b14" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_yWkVCOMKxsbSQi0W" %}
+{% assign brand_widget_color = "#e55302" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/NAZF/issuerlogo.png" %}
+{% assign brand_button_color = "#e55302" %}
+{% assign brand_button_text_color = "#ffffff" %}
+{% when "org_yvW5huDuRSgw2PbD" %}
+{% assign brand_widget_color = "#e84820" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/PTEV/issuerlogo.png" %}
+{% assign brand_button_text_color = "#ffbc00" %}
+{% when "org_zEgbTTJcLQzxSwcB" %}
+{% assign brand_widget_color = "#5472d2" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/CSVT/issuerlogo.png" %}
+{% assign brand_button_text_color = "#3a4972" %}
+{% when "org_zfpUSr1eS2VzipS1" %}
+{% assign brand_widget_color = "#0088cf" %}
+{% assign brand_form_logo = "https://www.employeeserve.com.au/Content/Issuers/EBXX/issuerlogo.png" %}
+{% endcase %}
+    <style>
+      html { min-height: 100%; }
+      body._widget-auto-layout {
+        min-height: 100vh;
+        margin: 0;
+        {% if brand_background_image %}
+        background: url("{{ brand_background_image }}") center / cover no-repeat fixed !important;
+        {% endif %}
+      }
+      {% if brand_field_spacing %}
+      .af-custom-form-container .af-form .af-component {
+        margin-bottom: {{ brand_field_spacing }}px !important;
+      }
+      {% endif %}
+
+      {% if brand_form_logo %}
+      /* Applies to all Forms image blocks, matching the existing template. */
+      .af-custom-form-container .af-imageBlock-wrapper > img {
+        content: url("{{ brand_form_logo }}");
+        max-width: 100%;
+        object-fit: contain;
+        background-color: transparent !important;
+      }
+      {% endif %}
+
+      :root {
+        {% if brand_widget_color %}
+        --widget-background-color: {{ brand_widget_color }} !important;
+        {% endif %}
+        {% if brand_button_color %}
+        --primary-color: {{ brand_button_color }} !important;
+        --button-background-color: {{ brand_button_color }} !important;
+        {% endif %}
+        {% if brand_button_text_color %}
+        --button-font-color: {{ brand_button_text_color }} !important;
+        {% endif %}
+      }
+
+      /* Keep Resend out of the filled-button styling. */
+      .af-custom-form-container .af-form .af-button:not(.af-resendButton) {
+        {% if brand_button_color %}
+        --button-background-color: {{ brand_button_color }} !important;
+        background-color: {{ brand_button_color }} !important;
+        {% endif %}
+        {% if brand_button_text_color %}
+        --button-font-color: {{ brand_button_text_color }} !important;
+        color: {{ brand_button_text_color }} !important;
+        {% endif %}
+      }
+
+      .af-custom-form-container .af-form .af-choiceFieldOption-checkable {
+        {% if brand_checkable_background %}
+        --checkable-background-color: {{ brand_checkable_background }} !important;
+        {% endif %}
+        {% if brand_checkable_color == "widget" %}
+        --checkable-color: var(--widget-background-color) !important;
+        {% elsif brand_checkable_color %}
+        --checkable-color: {{ brand_checkable_color }} !important;
+        {% endif %}
+      }
+
+      {% if brand_resend_text_color %}
+      .af-custom-form-container .af-form .af-resendButton {
+        --button-font-color: {{ brand_resend_text_color }} !important;
+        --button-background-color: transparent !important;
+        background: transparent !important;
+        color: {{ brand_resend_text_color }} !important;
+        border: none;
+        box-shadow: none;
+      }
+      .af-custom-form-container .af-form .af-resendButton-text,
+      .af-custom-form-container .af-form .af-resendButton-clickable {
+        color: {{ brand_resend_text_color }} !important;
+      }
+      .af-custom-form-container .af-form .af-resendButton-clickable {
+        background: transparent !important;
+        border: none;
+        box-shadow: none;
+        text-decoration: underline;
+      }
+      {% endif %}
+    </style>
+  </head>
+  <body class="_widget-auto-layout">
+    {%- auth0:widget -%}
+  </body>
+</html>

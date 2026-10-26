@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!-- Generated from branding.yaml and universal_login.template.html. Edit those sources. -->
+<html lang="{{ locale | escape }}">
+  <head>
+    {%- auth0:head -%}
+    <!-- BRANDING_ASSIGNMENTS -->
+    <style>
+      html { min-height: 100%; }
+      body._widget-auto-layout {
+        min-height: 100vh;
+        margin: 0;
+        {% if brand_background_image %}
+        background: url("{{ brand_background_image }}") center / cover no-repeat fixed !important;
+        {% endif %}
+      }
+      {% if brand_field_spacing %}
+      .af-custom-form-container .af-form .af-component {
+        margin-bottom: {{ brand_field_spacing }}px !important;
+      }
+      {% endif %}
+
+      {% if brand_form_logo %}
+      /* Applies to all Forms image blocks, matching the existing template. */
+      .af-custom-form-container .af-imageBlock-wrapper > img {
+        content: url("{{ brand_form_logo }}");
+        max-width: 100%;
+        object-fit: contain;
+        background-color: transparent !important;
+      }
+      {% endif %}
+
+      :root {
+        {% if brand_widget_color %}
+        --widget-background-color: {{ brand_widget_color }} !important;
+        {% endif %}
+        {% if brand_button_color %}
+        --primary-color: {{ brand_button_color }} !important;
+        --button-background-color: {{ brand_button_color }} !important;
+        {% endif %}
+        {% if brand_button_text_color %}
+        --button-font-color: {{ brand_button_text_color }} !important;
+        {% endif %}
+      }
+
+      /* Keep Resend out of the filled-button styling. */
+      .af-custom-form-container .af-form .af-button:not(.af-resendButton) {
+        {% if brand_button_color %}
+        --button-background-color: {{ brand_button_color }} !important;
+        background-color: {{ brand_button_color }} !important;
+        {% endif %}
+        {% if brand_button_text_color %}
+        --button-font-color: {{ brand_button_text_color }} !important;
+        color: {{ brand_button_text_color }} !important;
+        {% endif %}
+      }
+
+      .af-custom-form-container .af-form .af-choiceFieldOption-checkable {
+        {% if brand_checkable_background %}
+        --checkable-background-color: {{ brand_checkable_background }} !important;
+        {% endif %}
+        {% if brand_checkable_color == "widget" %}
+        --checkable-color: var(--widget-background-color) !important;
+        {% elsif brand_checkable_color %}
+        --checkable-color: {{ brand_checkable_color }} !important;
+        {% endif %}
+      }
+
+      {% if brand_resend_text_color %}
+      .af-custom-form-container .af-form .af-resendButton {
+        --button-font-color: {{ brand_resend_text_color }} !important;
+        --button-background-color: transparent !important;
+        background: transparent !important;
+        color: {{ brand_resend_text_color }} !important;
+        border: none;
+        box-shadow: none;
+      }
+      .af-custom-form-container .af-form .af-resendButton-text,
+      .af-custom-form-container .af-form .af-resendButton-clickable {
+        color: {{ brand_resend_text_color }} !important;
+      }
+      .af-custom-form-container .af-form .af-resendButton-clickable {
+        background: transparent !important;
+        border: none;
+        box-shadow: none;
+        text-decoration: underline;
+      }
+      {% endif %}
+    </style>
+  </head>
+  <body class="_widget-auto-layout">
+    {%- auth0:widget -%}
+  </body>
+</html>
