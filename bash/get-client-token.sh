@@ -13,18 +13,26 @@ Required exported variables:
 
 Optional exported variables:
   AUTH0_DOMAIN        Default: boardroomlimited.au.auth0.com
-  AUTH0_AUDIENCE      Default: https://<AUTH0_DOMAIN>/api/v2/
-                      For a custom domain, set the canonical Management API
-                      audience explicitly, or your target API's identifier.
+  AUTH0_TENANT_DOMAIN Canonical tenant hostname for the Management API audience
+                      Required with a custom AUTH0_DOMAIN unless AUTH0_AUDIENCE
+                      is set. Otherwise defaults to AUTH0_DOMAIN.
+  AUTH0_AUDIENCE      Default: https://<AUTH0_TENANT_DOMAIN>/api/v2/
+                      May also be set to your target API's identifier.
   AUTH0_SCOPE         Optional space-separated API permissions
 
 Run these commands in your terminal:
   export AUTH0_CLIENT_ID='your-client-id'
   export AUTH0_CLIENT_SECRET='your-client-secret'
-  ./auth0-tools/get-client-token.sh
+  ./get-client-token.sh
+
+Using this tenant's custom domain:
+  export AUTH0_DOMAIN='auth.dev.employeeserve.com.au'
+  export AUTH0_TENANT_DOMAIN='boardroomlimited.au.auth0.com'
+  ./get-client-token.sh
+Use the same AUTH0_DOMAIN when calling the Management API with this token.
 
 Fetch and export the token for create-enrollment-ticket.sh:
-  AUTH0_MANAGEMENT_TOKEN=$(./auth0-tools/get-client-token.sh --access-token) &&
+  AUTH0_MANAGEMENT_TOKEN=$(./get-client-token.sh --access-token) &&
     export AUTH0_MANAGEMENT_TOKEN
   ./auth0-tools/create-enrollment-ticket.sh
 
@@ -55,7 +63,19 @@ domain="${AUTH0_DOMAIN:-boardroomlimited.au.auth0.com}"
 domain="${domain#https://}"
 domain="${domain%/}"
 [[ "$domain" =~ ^[a-zA-Z0-9][a-zA-Z0-9.-]*(:[0-9]+)?$ ]] || fail 'AUTH0_DOMAIN must be a hostname, optionally prefixed with https://.'
-audience="${AUTH0_AUDIENCE:-https://${domain}/api/v2/}"
+tenant_domain="${AUTH0_TENANT_DOMAIN:-}"
+if [[ -n "$tenant_domain" ]]; then
+  tenant_domain="${tenant_domain#https://}"
+  tenant_domain="${tenant_domain%/}"
+  [[ "$tenant_domain" =~ ^[a-zA-Z0-9][a-zA-Z0-9.-]*$ ]] || fail 'AUTH0_TENANT_DOMAIN must be a hostname.'
+fi
+if [[ -z "${AUTH0_AUDIENCE:-}" && -z "$tenant_domain" ]]; then
+  case "$domain" in
+    *.auth0.com) tenant_domain="$domain" ;;
+    *) fail 'For a custom AUTH0_DOMAIN, export AUTH0_TENANT_DOMAIN (canonical tenant hostname) or AUTH0_AUDIENCE (exact API identifier). The Management API audience cannot use the custom domain.' ;;
+  esac
+fi
+audience="${AUTH0_AUDIENCE:-https://${tenant_domain}/api/v2/}"
 
 umask 077
 request_dir=$(mktemp -d "${TMPDIR:-/tmp}/auth0-client-token.XXXXXXXX")
@@ -80,6 +100,7 @@ if [[ "$status" != 2[0-9][0-9] ]]; then
   cat "$request_dir/response" >&2
   printf '\n' >&2
   if [[ "$status" == 401 || "$status" == 403 ]]; then
+    printf 'Requested audience: %s\nFor the Management API, use the canonical tenant audience even when AUTH0_DOMAIN is a custom domain.\n' "$audience" >&2
     printf 'Check client credentials, client_secret_post authentication, client_credentials grant, and target API authorization.\n' >&2
   fi
   exit 1
