@@ -78,7 +78,7 @@ organizations:
 
 Resolution order: shared defaults, environment defaults, shared organization values, environment organization values. Omitted fields inherit; explicit `null` disables that override. Organization names must already exist in shared branding. Display names come from the selected tenant's inventory.
 
-Supported branding fields: `background_image`, `form_logo`, `widget_color`, `button_color`, `button_text_color`, `resend_text_color`, `checkable_color`, `checkable_background`, and `field_spacing`. Quote six-digit hex colors and use HTTPS image URLs. `checkable_color: widget` follows `widget_color`. Spacing is an integer from 0 to 128.
+Supported branding fields: `background_image`, `form_logo`, `widget_color`, `widget_text_color`, `button_color`, `button_text_color`, `resend_text_color`, `checkable_color`, `checkable_background`, and `field_spacing`. Quote six-digit hex colors and use HTTPS image URLs. `button_color` also accepts eight-digit hex colors with alpha. `widget_text_color` controls widget headings, labels, and inherited Forms text; button-label colours remain independently configured. `checkable_color: widget` follows `widget_color`. Spacing is an integer from 0 to 128.
 
 The Forms logo override affects all Forms image blocks. The existing Jump/Resend distinction and checkbox/radio styling are retained. CSS selectors rely on Auth0's markup and may require maintenance after updates.
 

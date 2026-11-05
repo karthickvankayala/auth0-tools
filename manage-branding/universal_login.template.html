@@ -33,14 +33,93 @@
         {% if brand_widget_color %}
         --widget-background-color: {{ brand_widget_color }} !important;
         {% endif %}
+        {% if brand_widget_text_color %}
+        --font-default-color: {{ brand_widget_text_color }} !important;
+        --font-light-color: {{ brand_widget_text_color }} !important;
+        --title-font-color: {{ brand_widget_text_color }} !important;
+        --text-default-color: {{ brand_widget_text_color }} !important;
+        --text-header-color: {{ brand_widget_text_color }} !important;
+        --input-label-color: {{ brand_widget_text_color }} !important;
+        --input-text-color: {{ brand_widget_text_color }} !important;
+        {% endif %}
         {% if brand_button_color %}
         --primary-color: {{ brand_button_color }} !important;
         --button-background-color: {{ brand_button_color }} !important;
         {% endif %}
+      }
+
+      {% if brand_widget_text_color %}
+      /* Auth0 defines theme variables on the widget, overriding :root. */
+      body._widget-auto-layout main {
+        --font-default-color: {{ brand_widget_text_color }} !important;
+        --font-light-color: {{ brand_widget_text_color }} !important;
+        --title-font-color: {{ brand_widget_text_color }} !important;
+        --text-default-color: {{ brand_widget_text_color }} !important;
+        --text-header-color: {{ brand_widget_text_color }} !important;
+        --input-label-color: {{ brand_widget_text_color }} !important;
+        --input-text-color: {{ brand_widget_text_color }} !important;
+        color: {{ brand_widget_text_color }} !important;
+      }
+      body._widget-auto-layout main header h1,
+      body._widget-auto-layout main header p,
+      body._widget-auto-layout main p,
+      body._widget-auto-layout main p span,
+      body._widget-auto-layout main small,
+      body._widget-auto-layout main small span,
+      .af-custom-form-container .af-form {
+        color: {{ brand_widget_text_color }} !important;
+      }
+      /* Links and secondary actions must not inherit the primary button's white text. */
+      body._widget-auto-layout main a,
+      body._widget-auto-layout main button:not([name="action"][value="default"]),
+      body._widget-auto-layout main label,
+      body._widget-auto-layout main legend,
+      body._widget-auto-layout main .ulp-authenticator-selector-text,
+      body._widget-auto-layout main .ulp-authenticator-selector-label {
+        color: {{ brand_widget_text_color }} !important;
+      }
+      body._widget-auto-layout main a *,
+      body._widget-auto-layout main button:not([name="action"][value="default"]) * {
+        color: inherit !important;
+      }
+      body._widget-auto-layout main {
+        --link-color: {{ brand_widget_text_color }} !important;
+        --secondary-button-text-color: {{ brand_widget_text_color }} !important;
+        --secondary-button-label-color: {{ brand_widget_text_color }} !important;
+      }
+      .af-custom-form-container .af-form .af-resendButton,
+      .af-custom-form-container .af-form .af-resendButton-text,
+      .af-custom-form-container .af-form .af-resendButton-clickable {
+        color: {{ brand_widget_text_color }} !important;
+        --button-font-color: {{ brand_widget_text_color }} !important;
+      }
+      /* Cover editable fields, readonly usernames, and browser autofill. */
+      body._widget-auto-layout main input:not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="checkbox"]):not([type="radio"]),
+      .af-custom-form-container .af-form input:not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="checkbox"]):not([type="radio"]),
+      .af-custom-form-container .af-form textarea,
+      body._widget-auto-layout main .ulp-authenticator-selector-text {
+        color: {{ brand_widget_text_color }} !important;
+        -webkit-text-fill-color: {{ brand_widget_text_color }} !important;
+        caret-color: {{ brand_widget_text_color }} !important;
+      }
+      {% endif %}
+
+      /* Scope filled-button colours to Auth0's primary submit action. */
+      body._widget-auto-layout main button[name="action"][value="default"] {
+        {% if brand_button_color %}
+        background-color: {{ brand_button_color }} !important;
+        {% endif %}
         {% if brand_button_text_color %}
+        color: {{ brand_button_text_color }} !important;
         --button-font-color: {{ brand_button_text_color }} !important;
         {% endif %}
       }
+
+      {% if brand_button_text_color %}
+      body._widget-auto-layout main button[name="action"][value="default"] * {
+        color: {{ brand_button_text_color }} !important;
+      }
+      {% endif %}
 
       /* Keep Resend out of the filled-button styling. */
       .af-custom-form-container .af-form .af-button:not(.af-resendButton) {

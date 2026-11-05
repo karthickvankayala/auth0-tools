@@ -12,7 +12,7 @@ except ImportError:
     sys.exit('Install dependencies: python3 -m pip install -r requirements.txt')
 
 ROOT = Path(__file__).resolve().parent
-FIELDS = ('background_image', 'form_logo', 'widget_color', 'button_color',
+FIELDS = ('background_image', 'form_logo', 'widget_color', 'widget_text_color', 'button_color',
           'button_text_color', 'resend_text_color', 'checkable_color',
           'checkable_background', 'field_spacing')
 
@@ -54,8 +54,10 @@ def validate_values(values):
                 raise ValueError(f'{key} must be an HTTPS URL without CSS/Liquid delimiters')
         elif key == 'checkable_color' and value == 'widget':
             continue
-        elif not isinstance(value, str) or not re.fullmatch(r'#[0-9a-fA-F]{6}', value):
-            raise ValueError(f'{key} must be a quoted six-digit hex color')
+        elif not isinstance(value, str) or not re.fullmatch(
+                r'#[0-9a-fA-F]{6}(?:[0-9a-fA-F]{2})?' if key == 'button_color'
+                else r'#[0-9a-fA-F]{6}', value):
+            raise ValueError(f'{key} must be a quoted six-digit hex color (button_color also accepts eight digits)')
 
 
 def assignments(values):

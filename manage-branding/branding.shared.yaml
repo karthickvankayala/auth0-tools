@@ -31,10 +31,11 @@ organizations:
     button_text_color: '#ffffff'
   atmd:
     display_name: Atomo Diagnostics Limited
-    widget_color: '#d7fff7'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/ATMD/issuerlogo.png
     button_color: '#ec1c1a'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   avdx:
     display_name: Switch TV Pty Ltd
     widget_color: '#0294d0'
@@ -43,11 +44,12 @@ organizations:
     button_text_color: '#ffffff'
   aygv:
     display_name: Tell Advisory Pty Ltd
-    widget_color: '#d7fff7'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/AYGV/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/AYGV/log-in-bg.jpg
     button_color: '#ffffff'
     button_text_color: '#00a6eb'
+    widget_text_color: '#000000'
   azey:
     display_name: Gathid Ltd
     widget_color: '#43b02a'
@@ -89,11 +91,12 @@ organizations:
     button_text_color: '#003366'
   bdsw:
     display_name: SBS Transit Ltd
-    widget_color: '#781d7e'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/BDSW/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/BDSW/log-in-bg.jpg
     button_color: '#eb6e1f'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   bhwd:
     display_name: Countrywide Insurance Holdings Pty Ltd
     widget_color: '#0294d0'
@@ -108,6 +111,7 @@ organizations:
   bnrv:
     display_name: Lagenda Properties Berhad
     widget_color: '#e9b145'
+    form_logo: https://www.employeeserve.com.au/Content/Issuers/BNRV/issuerlogo.svg
     button_color: '#ffffff'
     button_text_color: '#000000'
   boardroom:
@@ -167,16 +171,19 @@ organizations:
     button_text_color: '#ffffff'
   ciig:
     display_name: Conrad Asia Energy Ltd
-    widget_color: '#f09200'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/CIIG/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/CIIG/log-in-bg.jpg
     button_color: '#f09200'
     button_text_color: '#003366'
+    widget_text_color: '#000000'
   ckvg:
     display_name: Lynas Rare Earths Limited
-    widget_color: '#00b0b9'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/CKVG/issuerlogo.png
+    button_color: '#000000bf'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   clbx:
     display_name: FINEOS Corporation Holdings PLC
     widget_color: '#2c575e'
@@ -192,16 +199,18 @@ organizations:
     button_text_color: '#ffffff'
   coli:
     display_name: Brambles Limited
-    widget_color: '#102b4c'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/COLI/issuerlogo.png
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   cqve:
     display_name: NanoFilm Technologies International Limited
-    widget_color: '#0c3862'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/CQVE/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/CQVE/log-in-bg.jpg
     button_color: '#0c3862'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   csvt:
     display_name: Sensera Limited
     widget_color: '#5472d2'
@@ -344,10 +353,11 @@ organizations:
     button_text_color: '#003366'
   fpga:
     display_name: PainChek Ltd
-    widget_color: '#d7fff7'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/FPGA/issuerlogo.png
     button_color: '#02ccb9'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   ftfo:
     display_name: ftfo
   fvpp:
@@ -358,11 +368,12 @@ organizations:
     button_text_color: '#ffffff'
   geop:
     display_name: Geopacific Resources Limited
-    widget_color: '#005581'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/GEOP/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/GEOP/log-in-bg.jpg
     button_color: '#005581'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   gitb:
     display_name: Keppel REIT
     widget_color: '#c8102e'
@@ -558,11 +569,12 @@ organizations:
     button_text_color: '#ffffff'
   kjki:
     display_name: Kelsian Group Limited
-    widget_color: '#1f3d7c'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/KJKI/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/KJKI/log-in-bg.jpg
     button_color: '#1f3d7c'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   kmxg:
     display_name: Klevo Rewards Limited
     widget_color: '#0097d9'
@@ -677,11 +689,12 @@ organizations:
     button_text_color: '#ffffff'
   mkfb:
     display_name: Demo Limited 3
-    widget_color: '#002871'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/MKFB/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/MKFB/log-in-bg.jpg
     button_color: '#002871'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   mlcg:
     display_name: AC Solar Warehouse Pty Ltd
     widget_color: '#0294d0'
@@ -696,10 +709,11 @@ organizations:
     button_text_color: '#ffffff'
   mmhn:
     display_name: Identitii Limited
-    widget_color: '#0294d0'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/MMHN/issuerlogo.png
     button_color: '#0294d0'
     button_text_color: '#003366'
+    widget_text_color: '#000000'
   mqiz:
     display_name: Novigi Pty Ltd
     widget_color: '#0294d0'
@@ -776,17 +790,19 @@ organizations:
     button_text_color: '#ffffff'
   odkf:
     display_name: Credabl Holdings Pty Ltd
-    widget_color: '#102b4c'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/ODKF/issuerlogo.png
     button_color: '#c6078b'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   ohvf:
     display_name: Intega Group Limited
-    widget_color: '#f1592a'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/OHVF/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/OHVF/log-in-bg.jpg
     button_color: '#f1592a'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   osot:
     display_name: 1F Co (Demonstration)
     widget_color: '#0088cf'
@@ -815,11 +831,12 @@ organizations:
     button_text_color: '#ffffff'
   plip:
     display_name: Yumbah Aquaculture Limited
-    widget_color: '#1c458d'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/PLIP/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/PLIP/log-in-bg.jpg
     button_color: '#1c458d'
     button_text_color: '#003366'
+    widget_text_color: '#000000'
   pnca:
     display_name: Think Childcare Pty Ltd
     widget_color: '#017bb0'
@@ -829,9 +846,11 @@ organizations:
     button_text_color: '#ffffff'
   ppgr:
     display_name: Pro-Pac Packaging Limited
-    widget_color: '#e84820'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/PPGR/issuerlogo.png
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
+    button_color: '#58626e'
   psar:
     display_name: Petsec Energy Ltd
     widget_color: '#0d5391'
@@ -905,11 +924,12 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/RBQE/issuerlogo.png
   reji:
     display_name: United Overseas Bank Limited
-    widget_color: '#005eb8'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/REJI/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/REJI/log-in-bg.jpg
     button_color: '#005eb8'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   rhac:
     display_name: Iluka Resources Limited
     widget_color: '#0088cf'
@@ -928,10 +948,11 @@ organizations:
     button_text_color: '#003366'
   ryqb:
     display_name: Breville Group Limited
-    widget_color: '#502a37'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/RYQB/issuerlogo.png
     button_color: '#391538'
     button_text_color: '#003366'
+    widget_text_color: '#000000'
   ryrq:
     display_name: Income Asset Management Group
     widget_color: '#8aa9ec'
@@ -989,11 +1010,12 @@ organizations:
     button_text_color: '#003366'
   svkt:
     display_name: Beach Energy Limited
-    widget_color: '#d7fff7'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/SVKT/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/SVKT/log-in-bg.jpg
-    button_color: '#ffffff'
+    button_color: '#004c92'
     button_text_color: '#00a6eb'
+    widget_text_color: '#000000'
   sycz:
     display_name: Ansarada Group Limited
     widget_color: '#c9fb00'
@@ -1034,11 +1056,12 @@ organizations:
     button_text_color: '#ffffff'
   tnrn:
     display_name: Asia Digital Exchange Pte Ltd
-    widget_color: '#0a3e86'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/TNRN/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/TNRN/log-in-bg.jpg
     button_color: '#de3919'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   tqdo:
     display_name: Alex Corporation Limited
     widget_color: '#6b49e5'
@@ -1087,9 +1110,11 @@ organizations:
     button_text_color: '#ffffff'
   uevo:
     display_name: Magontec Limited
-    widget_color: '#00abbb'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/UEVO/issuerlogo.png
     button_text_color: '#00abbb'
+    widget_text_color: '#000000'
+    button_color: '#00abbb'
   uisw:
     display_name: Demo Company SGP
     background_image: https://www.employeeserve.com.au/Content/Issuers/UISW/log-in-bg.jpg
@@ -1194,11 +1219,12 @@ organizations:
     button_text_color: '#ffffff'
   xpby:
     display_name: 1F Limited (Demonstration)
-    widget_color: '#005eb8'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/XPBY/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/XPBY/log-in-bg.jpg
     button_color: '#005eb8'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
   xuhh:
     display_name: MIQ Capital Pty Ltd
     widget_color: '#0294d0'
@@ -1308,6 +1334,7 @@ organizations:
   zmfd:
     display_name: IODM Limited
     widget_color: '#ff1383'
+    form_logo: https://www.employeeserve.com.au/Content/Issuers/ZMFD/mob-logo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   znwd:

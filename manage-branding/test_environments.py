@@ -48,13 +48,37 @@ class EnvironmentTests(unittest.TestCase):
             self.assertIn(f'org_{env}249', html)
             self.assertNotIn('org_' + ('prod' if env == 'dev' else 'dev'), html)
 
-    def test_migration_preserves_existing_branding(self):
+    def test_shared_branding_preserves_unmodified_legacy_fields(self):
         legacy = yaml.load((ROOT / 'branding.yaml').read_text(), Loader=UniqueLoader)
         shared = yaml.load((ROOT / 'branding.shared.yaml').read_text(), Loader=UniqueLoader)
         inventory = {'domain': 'legacy.auth0.com', 'organizations': {
             v['name']: {'id': k, 'display_name': v.get('display_name', '')} for k, v in legacy['organizations'].items()}}
         resolved, _ = resolve(shared, inventory, {}, inventory['domain'])
-        self.assertEqual(resolved, legacy)
+        changed = set('atmd aygv bdsw ciig ckvg coli cqve fpga geop kjki mkfb mmhn odkf ohvf plip ppgr reji ryqb svkt tnrn uevo xpby'.split())
+        buttons = {'ciig', 'ckvg', 'cqve', 'geop', 'ppgr', 'ryqb', 'svkt', 'uevo', 'xpby'}
+        self.assertEqual(resolved['defaults'], legacy['defaults'])
+        self.assertEqual(set(resolved['organizations']), set(legacy['organizations']))
+        for org_id, original in legacy['organizations'].items():
+            actual = dict(resolved['organizations'][org_id])
+            updated_logos = {
+                'bnrv': 'https://www.employeeserve.com.au/Content/Issuers/BNRV/issuerlogo.svg',
+                'zmfd': 'https://www.employeeserve.com.au/Content/Issuers/ZMFD/mob-logo.png',
+            }
+            if original['name'] in updated_logos:
+                self.assertEqual(actual.pop('form_logo'), updated_logos[original['name']])
+                if 'form_logo' in original:
+                    actual['form_logo'] = original['form_logo']
+            if original['name'] in changed:
+                self.assertEqual(actual.pop('widget_text_color'), '#000000')
+                self.assertEqual(actual['widget_color'], '#ffffff')
+                actual['widget_color'] = original.get('widget_color')
+                if 'widget_color' not in original:
+                    actual.pop('widget_color')
+                if original['name'] in buttons:
+                    actual.pop('button_color', None)
+                    if 'button_color' in original:
+                        actual['button_color'] = original['button_color']
+            self.assertEqual(actual, original)
 
     @patch.dict('os.environ', {'AUTH0_MANAGEMENT_TOKEN': 'stale', 'AUTH0_CLIENT_SECRET': 'wrong'}, clear=True)
     @patch('manage_environment.build_opener')

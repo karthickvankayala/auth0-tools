@@ -31,6 +31,42 @@ class BrandingBuildTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     compile_template(config, self.template)
 
+    def test_widget_text_and_alpha_button_color(self):
+        self.config['organizations']['org_TestAlpha'] = {
+            'widget_color': '#ffffff', 'widget_text_color': '#000000',
+            'button_color': '#000000bf', 'button_text_color': '#ffffff'}
+        output = compile_template(self.config, self.template)
+        self.assertIn('brand_widget_text_color = "#000000"', output)
+        self.assertIn('brand_button_color = "#000000bf"', output)
+        self.assertIn('--text-default-color: {{ brand_widget_text_color }}', output)
+        self.assertIn('body._widget-auto-layout main header h1,', output)
+        self.assertIn('body._widget-auto-layout main header p,', output)
+        self.assertIn('--input-text-color: {{ brand_widget_text_color }}', output)
+        self.assertIn('-webkit-text-fill-color: {{ brand_widget_text_color }}', output)
+        self.assertIn('main .ulp-authenticator-selector-text', output)
+        self.assertIn('input:not([type="submit"]):not([type="button"])', output)
+        self.assertIn('--button-font-color: {{ brand_button_text_color }}', output)
+        self.config['organizations']['org_TestAlpha']['button_color'] = '#000000bf; color:red'
+        with self.assertRaises(ValueError):
+            compile_template(self.config, self.template)
+
+    def test_secondary_controls_do_not_inherit_primary_button_text(self):
+        root_styles = self.template.split(':root {', 1)[1].split('      }', 1)[0]
+        self.assertNotIn('--button-font-color', root_styles)
+        self.assertIn('main a,', self.template)
+        self.assertIn('main button:not([name="action"][value="default"])', self.template)
+        self.assertIn('main .ulp-authenticator-selector-label', self.template)
+        self.assertIn('main button[name="action"][value="default"]', self.template)
+        self.assertIn('--link-color: {{ brand_widget_text_color }}', self.template)
+
+    def test_otp_helper_text_uses_widget_text_colour(self):
+        self.assertIn('--font-default-color: {{ brand_widget_text_color }} !important', self.template)
+        self.assertIn('--font-light-color: {{ brand_widget_text_color }} !important', self.template)
+        self.assertIn('body._widget-auto-layout main p,', self.template)
+        self.assertIn('body._widget-auto-layout main p span,', self.template)
+        self.assertIn('body._widget-auto-layout main small,', self.template)
+        self.assertIn('main button[name="action"][value="default"] *', self.template)
+
     def test_duplicate_yaml(self):
         with self.assertRaisesRegex(ValueError, 'Duplicate'):
             yaml.load('organizations:\n  org_abc: {}\n  org_abc: {}\n', Loader=UniqueLoader)
