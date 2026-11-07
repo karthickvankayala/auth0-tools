@@ -793,8 +793,9 @@ organizations:
   nalt:
     display_name: nalt
   nazf:
+    widget_text_color: '#000000'
     display_name: Spark Infrastructure Group
-    widget_color: '#e55302'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/NAZF/issuerlogo.png
     button_color: '#e55302'
     button_text_color: '#ffffff'
