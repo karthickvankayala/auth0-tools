@@ -1,5 +1,5 @@
 defaults:
-  background_image: https://www.investorserve.com.au/Content/skin/default/images/dashboard-bg.jpg
+  background_image: https://www.employeeserve.com.au/Content/skin/default/images/log-in-bg.jpg
   form_logo: null
   widget_color: null
   button_color: null
@@ -11,6 +11,7 @@ defaults:
 organizations:
   aljy:
     display_name: AVA Risk Group Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/ALJY/log-in-bg.jpg
     widget_color: '#826c4b'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/ALJY/issuerlogo.png
     button_color: '#1295e0'
@@ -38,6 +39,7 @@ organizations:
     widget_text_color: '#000000'
   avdx:
     display_name: Switch TV Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/AVDX/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/AVDX/issuerlogo.png
     button_color: '#1295e0'
@@ -52,6 +54,7 @@ organizations:
     widget_text_color: '#000000'
   azey:
     display_name: Gathid Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/AZEY/log-in-bg.jpg
     widget_color: '#43b02a'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/AZEY/issuerlogo.png
     button_color: '#1295e0'
@@ -65,7 +68,8 @@ organizations:
     button_text_color: '#ffffff'
   bbgu:
     display_name: BSA Limited
-    widget_color: '#115678'
+    widget_text_color: '#003366'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/BBGU/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/BBGU/log-in-bg.jpg
     button_color: '#115678'
@@ -78,6 +82,7 @@ organizations:
     button_text_color: '#ffffff'
   bcxt:
     display_name: ioneer Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/BCXT/log-in-bg.jpg
     widget_color: '#e84820'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/BCXT/issuerlogo.png
     button_color: '#ffffff'
@@ -99,6 +104,7 @@ organizations:
     widget_text_color: '#000000'
   bhwd:
     display_name: Countrywide Insurance Holdings Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/BHWD/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/BHWD/issuerlogo.png
     button_color: '#1295e0'
@@ -109,10 +115,12 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/BJPR/issuerlogo.png
     button_text_color: '#0069ff'
   bnrv:
+    widget_text_color: '#000000'
     display_name: Lagenda Properties Berhad
-    widget_color: '#e9b145'
+    background_image: https://www.employeeserve.com.au/Content/Issuers/BNRV/log-in-bg.jpg
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/BNRV/issuerlogo.svg
-    button_color: '#ffffff'
+    button_color: '#e9b145'
     button_text_color: '#000000'
   boardroom:
     display_name: Boardroom Limited
@@ -120,6 +128,7 @@ organizations:
     display_name: BoardroomAsia
   brcr:
     display_name: Total Brain Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/BRCR/log-in-bg.jpg
     widget_color: '#0ca276'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/BRCR/issuerlogo.png
     button_text_color: '#ffffff'
@@ -131,6 +140,7 @@ organizations:
     button_text_color: '#ffffff'
   bwxg:
     display_name: HPH Solutions
+    background_image: https://www.employeeserve.com.au/Content/Issuers/BWXG/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/BWXG/issuerlogo.png
     button_color: '#1295e0'
@@ -179,6 +189,7 @@ organizations:
     widget_text_color: '#000000'
   ckvg:
     display_name: Lynas Rare Earths Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/CKVG/log-in-bg.jpg
     widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/CKVG/issuerlogo.png
     button_color: '#000000bf'
@@ -186,6 +197,7 @@ organizations:
     widget_text_color: '#000000'
   clbx:
     display_name: FINEOS Corporation Holdings PLC
+    background_image: https://www.employeeserve.com.au/Content/Issuers/CLBX/log-in-bg.jpg
     widget_color: '#2c575e'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/CLBX/issuerlogo.png
     button_color: '#f4c418'
@@ -213,6 +225,7 @@ organizations:
     widget_text_color: '#000000'
   csvt:
     display_name: Sensera Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/CSVT/log-in-bg.jpg
     widget_color: '#5472d2'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/CSVT/issuerlogo.png
     button_text_color: '#3a4972'
@@ -233,6 +246,7 @@ organizations:
     checkable_color: widget
   djoo:
     display_name: CivilPlus Constructions Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/DJOO/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/DJOO/issuerlogo.png
     button_color: '#1295e0'
@@ -265,6 +279,7 @@ organizations:
     button_text_color: '#ffffff'
   dxlr:
     display_name: Atomos Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/DXLR/log-in-bg.jpg
     widget_color: '#be0024'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/DXLR/issuerlogo.png
     button_color: '#444444'
@@ -291,6 +306,7 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/ENCV/issuerlogo.png
   enqg:
     display_name: QGE Holdings Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/ENQG/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/ENQG/issuerlogo.png
     button_color: '#1295e0'
@@ -303,33 +319,39 @@ organizations:
     button_text_color: '#ffffff'
   etea:
     display_name: Magnetica Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/ETEA/log-in-bg.jpg
     widget_color: '#fdc82f'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/ETEA/issuerlogo.png
     button_color: '#73cee1'
     button_text_color: '#ffffff'
   etqx:
     display_name: Experience Co Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/ETQX/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/ETQX/issuerlogo.png
     button_color: '#fff14b'
     button_text_color: '#034ea2'
   ezxv:
     display_name: Intersective Pty Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/EZXV/log-in-bg.jpg
     widget_color: '#2bc1d9'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/EZXV/issuerlogo.png
     button_text_color: '#2bc1d9'
   fclv:
     display_name: LJ Hooker Commercial Central Coast
+    background_image: https://www.employeeserve.com.au/Content/Issuers/FCLV/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/FCLV/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   fcoh:
     display_name: SiteMinder
+    background_image: https://www.employeeserve.com.au/Content/Issuers/FCOH/log-in-bg.jpg
     widget_color: '#0088cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/FCOH/issuerlogo.png
   fesk:
     display_name: E&P Financial Group Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/FESK/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/FESK/issuerlogo.png
     button_color: '#0294d0'
@@ -347,12 +369,14 @@ organizations:
     display_name: fldx
   fpes:
     display_name: OncoSil Medical Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/FPES/log-in-bg.jpg
     widget_color: '#00265c'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/FPES/issuerlogo.png
     button_color: '#00265c'
     button_text_color: '#003366'
   fpga:
     display_name: PainChek Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/FPGA/log-in-bg.jpg
     widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/FPGA/issuerlogo.png
     button_color: '#02ccb9'
@@ -376,12 +400,14 @@ organizations:
     widget_text_color: '#000000'
   gitb:
     display_name: Keppel REIT
+    background_image: https://www.employeeserve.com.au/Content/Issuers/GITB/log-in-bg.jpg
     widget_color: '#c8102e'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/GITB/issuerlogo.png
     button_color: '#c8102e'
     button_text_color: '#ffffff'
   gmth:
     display_name: Genesis Care Pty Limited (Old ESP)
+    background_image: https://www.employeeserve.com.au/Content/Issuers/GMTH/log-in-bg.jpg
     widget_color: '#238357'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/GMTH/issuerlogo.png
     button_color: '#00bf6f'
@@ -416,6 +442,7 @@ organizations:
     button_text_color: '#ffffff'
   hgwj:
     display_name: Tiger Tail Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/HGWJ/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/HGWJ/issuerlogo.png
     button_color: '#1295e0'
@@ -429,12 +456,14 @@ organizations:
     button_text_color: '#ffffff'
   hwiw:
     display_name: Keppel Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/HWIW/log-in-bg.jpg
     widget_color: '#da2128'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/HWIW/issuerlogo.png
     button_color: '#ffffff'
     button_text_color: '#da2128'
   hxfr:
     display_name: ADBRI Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/HXFR/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/HXFR/issuerlogo.png
     button_color: '#0294d0'
@@ -470,6 +499,7 @@ organizations:
     button_text_color: '#ffffff'
   inlr:
     display_name: SciDev Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/INLR/log-in-bg.jpg
     widget_color: '#316b80'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/INLR/issuerlogo.png
     button_text_color: '#57b8d4'
@@ -496,24 +526,28 @@ organizations:
     display_name: ipxr
   ivnc:
     display_name: Bruce Group Australia
+    background_image: https://www.employeeserve.com.au/Content/Issuers/IVNC/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/IVNC/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   iwqc:
     display_name: Argo Investments Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/IWQC/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/IWQC/issuerlogo.png
     button_color: '#fff14b'
     button_text_color: '#034ea2'
   jfar:
     display_name: Succession Plus - Demo
+    background_image: https://www.employeeserve.com.au/Content/Issuers/JFAR/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/JFAR/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   jjpw:
     display_name: St Barbara Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/JJPW/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/JJPW/issuerlogo.png
     button_color: '#0294d0'
@@ -522,6 +556,7 @@ organizations:
     display_name: jpaz
   jpus:
     display_name: BHP Group Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/JPUS/log-in-bg.jpg
     widget_color: '#0088cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/JPUS/issuerlogo.png
   jqhu:
@@ -531,8 +566,10 @@ organizations:
     button_color: '#ff6124'
     button_text_color: '#ffffff'
   jsal:
+    widget_text_color: '#000000'
     display_name: Red Earth Engineering Pty Ltd
-    widget_color: '#0294d0'
+    background_image: https://www.employeeserve.com.au/Content/Issuers/JSAL/log-in-bg.jpg
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/JSAL/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
@@ -556,13 +593,16 @@ organizations:
     button_color: '#f9f9f9'
     button_text_color: '#666666'
   kglf:
+    widget_text_color: '#000000'
     display_name: Demo Limited 4
-    widget_color: '#cc3833'
+    background_image: https://www.employeeserve.com.au/Content/Issuers/KGLF/log-in-bg.jpg
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/KGLF/issuerlogo.png
     button_color: '#cc3833'
     button_text_color: '#ffffff'
   kjdr:
     display_name: PreviousNext Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/KJDR/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/KJDR/issuerlogo.png
     button_color: '#1295e0'
@@ -587,8 +627,10 @@ organizations:
     widget_color: '#0088cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/KMXO/issuerlogo.png
   kqds:
+    widget_text_color: '#000000'
     display_name: Powertec Telecommunications Pty Ltd
-    widget_color: '#0294d0'
+    background_image: https://www.employeeserve.com.au/Content/Issuers/KQDS/log-in-bg.jpg
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/KQDS/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
@@ -608,24 +650,29 @@ organizations:
     button_text_color: '#ffffff'
   lbrb:
     display_name: Displayr Pty Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/LBRB/log-in-bg.jpg
     widget_color: '#e84820'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/LBRB/issuerlogo.png
     button_color: '#ff543f'
     button_text_color: '#ffffff'
   ljkv:
     display_name: Macquarie Group Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/LJKV/log-in-bg.jpg
     widget_color: '#fdc82f'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/LJKV/issuerlogo.png
     button_color: '#0672bd'
     button_text_color: '#ffffff'
   lovl:
+    widget_text_color: '#000000'
     display_name: Office Solutions IT Pty Ltd
-    widget_color: '#0294d0'
+    background_image: https://www.employeeserve.com.au/Content/Issuers/LOVL/log-in-bg.jpg
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/LOVL/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   lrit:
     display_name: Xpansiv Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/LRIT/log-in-bg.jpg
     widget_color: '#11c4d4'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/LRIT/issuerlogo.png
     button_color: '#11c4d4'
@@ -638,16 +685,19 @@ organizations:
     button_text_color: '#333740'
   lunv:
     display_name: Medibank Private Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/LUNV/log-in-bg.jpg
     widget_color: '#0088cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/LUNV/issuerlogo.png
   lvmj:
     display_name: Spitfire Corporation Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/LVMJ/log-in-bg.jpg
     widget_color: '#d21801'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/LVMJ/issuerlogo.png
     button_color: '#d11800'
     button_text_color: '#ffffff'
   lwes:
     display_name: CIMB Group Holdings Bhd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/LWES/log-in-bg.jpg
     widget_color: '#ff0000'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/LWES/issuerlogo.png
     button_color: '#ff0000'
@@ -660,29 +710,34 @@ organizations:
     button_text_color: '#ffffff'
   malr:
     display_name: MA Financial Group Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/MALR/log-in-bg.jpg
     widget_color: '#2d3cb4'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/MALR/issuerlogo.png
     button_color: '#ffffff'
     button_text_color: '#181818'
   maqr:
     display_name: Macquarie Technology Group Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/MAQR/log-in-bg.jpg
     widget_color: '#fdc82f'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/MAQR/issuerlogo.png
     button_color: '#0672bd'
     button_text_color: '#ffffff'
   mdxt:
     display_name: Stockland Corporation Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/MDXT/log-in-bg.jpg
     widget_color: '#0088cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/MDXT/issuerlogo.png
   mech:
     display_name: KORE US REIT
+    background_image: https://www.employeeserve.com.au/Content/Issuers/MECH/log-in-bg.jpg
     widget_color: '#c8102e'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/MECH/issuerlogo.png
     button_color: '#c8102e'
     button_text_color: '#ffffff'
   metp:
+    widget_text_color: '#000000'
     display_name: Carbonxt Group Limited
-    widget_color: '#8ac74e'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/METP/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/METP/log-in-bg.jpg
     button_color: '#8ac74e'
@@ -697,6 +752,7 @@ organizations:
     widget_text_color: '#000000'
   mlcg:
     display_name: AC Solar Warehouse Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/MLCG/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/MLCG/issuerlogo.png
     button_color: '#1295e0'
@@ -709,6 +765,7 @@ organizations:
     button_text_color: '#ffffff'
   mmhn:
     display_name: Identitii Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/MMHN/log-in-bg.jpg
     widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/MMHN/issuerlogo.png
     button_color: '#0294d0'
@@ -716,6 +773,7 @@ organizations:
     widget_text_color: '#000000'
   mqiz:
     display_name: Novigi Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/MQIZ/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/MQIZ/issuerlogo.png
     button_color: '#1295e0'
@@ -753,19 +811,22 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/NOIO/issuerlogo.png
   nrii:
     display_name: Barker Ryan Stewart Pty Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/NRII/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/NRII/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   nsxr:
+    widget_text_color: '#000000'
     display_name: NSX Limited
-    widget_color: '#29235c'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/NSXR/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/NSXR/log-in-bg.jpg
     button_color: '#29235c'
     button_text_color: '#ffffff'
   nvhq:
     display_name: Fermentum Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/NVHQ/log-in-bg.jpg
     widget_color: '#fdc82f'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/NVHQ/issuerlogo.png
     button_text_color: '#000000'
@@ -804,20 +865,25 @@ organizations:
     button_text_color: '#ffffff'
     widget_text_color: '#000000'
   osot:
+    widget_text_color: '#ffffff'
     display_name: 1F Co (Demonstration)
-    widget_color: '#0088cf'
+    widget_color: '#250858'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/OSOT/issuerlogo.png
   pbak:
     display_name: Youfoodz Holdings Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/PBAK/log-in-bg.jpg
     widget_color: '#63a040'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/PBAK/issuerlogo.png
     button_color: '#63a040'
     button_text_color: '#003366'
   pbdn:
+    widget_text_color: '#000000'
+    button_color: '#5472d2'
     display_name: Simble Solutions Limited
-    widget_color: '#5472d2'
+    background_image: https://www.employeeserve.com.au/Content/Issuers/PBDN/log-in-bg.jpg
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/PBDN/issuerlogo.png
-    button_text_color: '#5472d2'
+    button_text_color: '#ffffff'
   penr:
     display_name: Magellan Financial Group Ltd
   pgbs:
@@ -825,6 +891,7 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/PGBS/issuerlogo.png
   pgzm:
     display_name: Implemented Portfolios
+    background_image: https://www.employeeserve.com.au/Content/Issuers/PGZM/log-in-bg.png
     widget_color: '#04adff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/PGZM/issuerlogo.png
     button_color: '#183967'
@@ -834,7 +901,7 @@ organizations:
     widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/PLIP/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/PLIP/log-in-bg.jpg
-    button_color: '#1c458d'
+    button_color: '#ffffff'
     button_text_color: '#003366'
     widget_text_color: '#000000'
   pnca:
@@ -846,6 +913,7 @@ organizations:
     button_text_color: '#ffffff'
   ppgr:
     display_name: Pro-Pac Packaging Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/PPGR/log-in-bg.jpg
     widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/PPGR/issuerlogo.png
     button_text_color: '#ffffff'
@@ -859,6 +927,7 @@ organizations:
     button_text_color: '#ffffff'
   ptev:
     display_name: Strike Energy Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/PTEV/log-in-bg.jpg
     widget_color: '#e84820'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/PTEV/issuerlogo.png
     button_text_color: '#ffbc00'
@@ -869,8 +938,10 @@ organizations:
   pyev:
     display_name: OZ Minerals Limited
   qafc:
+    widget_text_color: '#000000'
     display_name: AEM Holdings Ltd
-    widget_color: '#26d07c'
+    background_image: https://www.employeeserve.com.au/Content/Issuers/QAFC/log-in-bg.jpg
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/QAFC/issuerlogo.png
     button_color: '#26d07c'
     button_text_color: '#ffffff'
@@ -880,32 +951,39 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/QDOU/issuerlogo.png
   qdup:
     display_name: qdup
+    background_image: https://www.employeeserve.com.au/Content/Issuers/QDUP/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/QDUP/issuerlogo.png
     button_color: '#0294d0'
     button_text_color: '#ffffff'
   qefx:
     display_name: Splend Group Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/QEFX/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/QEFX/issuerlogo.png
     button_text_color: '#01e4d3'
   qfav:
     display_name: Snedden Hall & Gallop Lawyers
+    background_image: https://www.employeeserve.com.au/Content/Issuers/QFAV/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/QFAV/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   qiah:
     display_name: MR D.I.Y. GROUP (M) Berhad
+    background_image: https://www.employeeserve.com.au/Content/Issuers/QIAH/log-in-bg.jpg
     widget_color: '#ed1c24'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/QIAH/issuerlogo.png
     button_color: '#ed1c24'
     button_text_color: '#ffffff'
   qnkn:
+    widget_text_color: '#000000'
+    button_color: '#f26522'
     display_name: Licella Holdings Limited
-    widget_color: '#f26522'
+    background_image: https://www.employeeserve.com.au/Content/Issuers/QNKN/log-in-bg.jpg
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/QNKN/issuerlogo.png
-    button_text_color: '#f26522'
+    button_text_color: '#ffffff'
   qron:
     display_name: G50 Corp Limited
     widget_color: '#8e1838'
@@ -914,6 +992,7 @@ organizations:
     button_text_color: '#000000'
   qydc:
     display_name: ReMark Solutions Asia
+    background_image: https://www.employeeserve.com.au/Content/Issuers/QYDC/log-in-bg.jpg
     widget_color: '#024161'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/QYDC/issuerlogo.png
     button_color: '#ffffff'
@@ -932,26 +1011,30 @@ organizations:
     widget_text_color: '#000000'
   rhac:
     display_name: Iluka Resources Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/RHAC/log-in-bg.jpg
     widget_color: '#0088cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/RHAC/issuerlogo.png
   rvmi:
     display_name: City Developments Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/RVMI/log-in-bg.jpg
     widget_color: '#dc9b14'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/RVMI/issuerlogo.png
     button_color: '#dc9b14'
     button_text_color: '#ffffff'
   ryhr:
     display_name: Orbyt Corporation Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/RYHR/log-in-bg.jpg
     widget_color: '#876eff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/RYHR/issuerlogo.png
     button_color: '#876eff'
     button_text_color: '#003366'
   ryqb:
     display_name: Breville Group Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/RYQB/log-in-bg.jpg
     widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/RYQB/issuerlogo.png
     button_color: '#391538'
-    button_text_color: '#003366'
+    button_text_color: '#ffffff'
     widget_text_color: '#000000'
   ryrq:
     display_name: Income Asset Management Group
@@ -962,13 +1045,15 @@ organizations:
     button_text_color: '#003366'
   sedo:
     display_name: Hillam Architects
+    background_image: https://www.employeeserve.com.au/Content/Issuers/SEDO/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/SEDO/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   shjr:
+    widget_text_color: '#000000'
     display_name: Seven West Media Limited
-    widget_color: '#0067ab'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/SHJR/issuerlogo.png
     button_color: '#c4000a'
     button_text_color: '#ffffff'
@@ -982,6 +1067,7 @@ organizations:
     display_name: Devine Limited
   smyx:
     display_name: Tellus Holdings Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/SMYX/log-in-bg.jpg
     widget_color: '#5979ba'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/SMYX/issuerlogo.png
     button_text_color: '#25337b'
@@ -997,6 +1083,7 @@ organizations:
     button_text_color: '#ffffff'
   ssti:
     display_name: Umwelt Australia Pty Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/SSTI/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/SSTI/issuerlogo.png
     button_color: '#1295e0'
@@ -1017,14 +1104,16 @@ organizations:
     button_text_color: '#00a6eb'
     widget_text_color: '#000000'
   sycz:
+    widget_text_color: '#000000'
     display_name: Ansarada Group Limited
-    widget_color: '#c9fb00'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/SYCZ/issuerlogo.png
     background_image: https://www.employeeserve.com.au/Content/Issuers/SYCZ/log-in-bg.jpg
     button_color: '#c9fb00'
     button_text_color: '#003366'
   tcgl:
     display_name: LegalVision ILP Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/TCGL/log-in-bg.jpg
     widget_color: '#0ca276'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/TCGL/issuerlogo.png
     button_color: '#fd6b0d'
@@ -1044,12 +1133,14 @@ organizations:
     button_text_color: '#ffffff'
   tjes:
     display_name: Centuria Capital Group
+    background_image: https://www.employeeserve.com.au/Content/Issuers/TJES/log-in-bg.jpg
     widget_color: '#fdc82f'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/TJES/issuerlogo.png
     button_color: '#c4820e'
     button_text_color: '#333333'
   tkgv:
     display_name: Carbon Revolution Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/TKGV/log-in-bg.jpg
     widget_color: '#fdc82f'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/TKGV/issuerlogo.png
     button_color: '#fd7223'
@@ -1078,16 +1169,19 @@ organizations:
     button_text_color: '#ffffff'
   ttrw:
     display_name: FDC Consolidated Holdings Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/TTRW/log-in-bg.jpg
     widget_color: '#0088cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/TTRW/issuerlogo.png
   tvlv:
     display_name: Point Polaris (Australia) Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/TVLV/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/TVLV/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   tvse:
     display_name: Miles Real Estate
+    background_image: https://www.employeeserve.com.au/Content/Issuers/TVSE/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/TVSE/issuerlogo.png
     button_color: '#1295e0'
@@ -1110,9 +1204,10 @@ organizations:
     button_text_color: '#ffffff'
   uevo:
     display_name: Magontec Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/UEVO/log-in-bg.jpg
     widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/UEVO/issuerlogo.png
-    button_text_color: '#00abbb'
+    button_text_color: '#ffffff'
     widget_text_color: '#000000'
     button_color: '#00abbb'
   uisw:
@@ -1122,16 +1217,19 @@ organizations:
     display_name: Straker Translations Limited
     widget_color: '#e84820'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/ULOW/issuerlogo.png
+    background_image: https://www.employeeserve.com.au/Content/Issuers/ULOW/log-in-bg.jpg
     button_color: '#162d40'
     button_text_color: '#ffffff'
   upng:
     display_name: JAWS Architects
+    background_image: https://www.employeeserve.com.au/Content/Issuers/UPNG/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/UPNG/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   uqca:
     display_name: Orion Consulting Engineers Pty Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/UQCA/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/UQCA/issuerlogo.png
     button_color: '#1295e0'
@@ -1163,12 +1261,14 @@ organizations:
     button_text_color: '#ffffff'
   vula:
     display_name: JustCo Holdings Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/VULA/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/VULA/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   wavz:
     display_name: Architecture and Access (Aust) Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/WAVZ/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/WAVZ/issuerlogo.png
     button_color: '#1295e0'
@@ -1213,6 +1313,7 @@ organizations:
     button_text_color: '#ffffff'
   xnqv:
     display_name: Searson Buck Group Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/XNQV/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/XNQV/issuerlogo.png
     button_color: '#1295e0'
@@ -1227,6 +1328,7 @@ organizations:
     widget_text_color: '#000000'
   xuhh:
     display_name: MIQ Capital Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/XUHH/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/XUHH/issuerlogo.png
     button_color: '#1295e0'
@@ -1252,42 +1354,49 @@ organizations:
     button_text_color: '#c11f31'
   yfow:
     display_name: Ashburton
+    background_image: https://www.employeeserve.com.au/Content/Issuers/YFOW/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/YFOW/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   yfwj:
     display_name: aXcelerate Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/YFWJ/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/YFWJ/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   yhrn:
     display_name: Tiliter Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/YHRN/log-in-bg.jpg
     widget_color: '#00adef'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/YHRN/issuerlogo.png
     button_color: '#00adef'
     button_text_color: '#003366'
   ymlh:
     display_name: Peter Ellsmore & Associates
+    background_image: https://www.employeeserve.com.au/Content/Issuers/YMLH/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/YMLH/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   yoaf:
     display_name: Flexitiger Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/YOAF/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/YOAF/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   yupl:
     display_name: Ecoscape Australia Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/YUPL/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/YUPL/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   yvvt:
     display_name: Learning Technologies Group Pty Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/YVVT/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/YVVT/issuerlogo.png
     button_color: '#1295e0'
@@ -1312,16 +1421,19 @@ organizations:
     button_text_color: '#ffffff'
   zcpn:
     display_name: Pepper Money Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/ZCPN/log-in-bg.jpg
     widget_color: '#0088cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/ZCPN/issuerlogo.png
   zhgn:
     display_name: Diverseco Pty Ltd
+    background_image: https://www.employeeserve.com.au/Content/Issuers/ZHGN/log-in-bg.jpg
     widget_color: '#0294d0'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/ZHGN/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
   zjaj:
     display_name: Lendlease Corporation Limited
+    background_image: https://www.employeeserve.com.au/Content/Issuers/ZJAJ/log-in-bg.jpg
     widget_color: '#0088cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/ZJAJ/issuerlogo.png
   zlrk:
@@ -1332,11 +1444,12 @@ organizations:
     button_color: '#3478bb'
     button_text_color: '#ffffff'
   zmfd:
+    widget_text_color: '#ffffff'
     display_name: IODM Limited
-    widget_color: '#ff1383'
-    form_logo: https://www.employeeserve.com.au/Content/Issuers/ZMFD/mob-logo.png
-    button_color: '#1295e0'
-    button_text_color: '#ffffff'
+    widget_color: '#4c4c4c'
+    form_logo: https://www.employeeserve.com.au/Content/Issuers/ZMFD/logo.svg
+    button_color: '#ffffff'
+    button_text_color: '#ff1383'
   znwd:
     display_name: Crown Resorts Limited
     widget_color: '#c5af63'

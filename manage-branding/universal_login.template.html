@@ -125,6 +125,19 @@
       }
       {% endif %}
 
+      /* Back link on completion screens (plain <a>, no role): use the primary button style. */
+      {% if brand_button_text_color %}
+      body._widget-auto-layout main a[href*="EmployeeServe"] {
+        {% if brand_button_color %}
+        background-color: {{ brand_button_color }} !important;
+        {% endif %}
+        color: {{ brand_button_text_color }} !important;
+      }
+      body._widget-auto-layout main a[href*="EmployeeServe"] * {
+        color: {{ brand_button_text_color }} !important;
+      }
+      {% endif %}
+
       /* Keep Resend out of the filled-button styling. */
       .af-custom-form-container .af-form .af-button:not(.af-resendButton) {
         {% if brand_button_color %}
