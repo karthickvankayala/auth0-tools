@@ -93,6 +93,11 @@ class EnvironmentTests(unittest.TestCase):
         self.assertNotIn(b'wrong', request.data)
         self.assertEqual(client.base, 'https://dev.auth0.com/api/v2')
 
-    def test_prod_placeholder_rejected(self):
+    @patch('pathlib.Path.read_text')
+    def test_prod_placeholder_rejected(self, read_text):
+        read_text.side_effect = [
+            '{"tenant_config": "../../auth0-config/environments/prod.json"}',
+            '{"AUTH0_DOMAIN": "REPLACE_WITH_PROD_DOMAIN"}',
+        ]
         with self.assertRaises(ValueError):
             environment('prod')

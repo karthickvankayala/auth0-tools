@@ -71,7 +71,7 @@
       }
       /* Links and secondary actions must not inherit the primary button's white text. */
       body._widget-auto-layout main a,
-      body._widget-auto-layout main button:not([name="action"][value="default"]),
+      body._widget-auto-layout main button:not([name="action"][value="default"]):not([data-action-button-primary]),
       body._widget-auto-layout main label,
       body._widget-auto-layout main legend,
       body._widget-auto-layout main .ulp-authenticator-selector-text,
@@ -79,7 +79,7 @@
         color: {{ brand_widget_text_color }} !important;
       }
       body._widget-auto-layout main a *,
-      body._widget-auto-layout main button:not([name="action"][value="default"]) * {
+      body._widget-auto-layout main button:not([name="action"][value="default"]):not([data-action-button-primary]) * {
         color: inherit !important;
       }
       body._widget-auto-layout main {
@@ -104,8 +104,10 @@
       }
       {% endif %}
 
-      /* Scope filled-button colours to Auth0's primary submit action. */
-      body._widget-auto-layout main button[name="action"][value="default"] {
+      /* Include primary links/buttons on completion screens as well as submit actions. */
+      body._widget-auto-layout main button[name="action"][value="default"],
+      body._widget-auto-layout main [data-action-button-primary],
+      body._widget-auto-layout main a[role="button"] {
         {% if brand_button_color %}
         background-color: {{ brand_button_color }} !important;
         {% endif %}
@@ -116,7 +118,9 @@
       }
 
       {% if brand_button_text_color %}
-      body._widget-auto-layout main button[name="action"][value="default"] * {
+      body._widget-auto-layout main button[name="action"][value="default"] *,
+      body._widget-auto-layout main [data-action-button-primary] *,
+      body._widget-auto-layout main a[role="button"] * {
         color: {{ brand_button_text_color }} !important;
       }
       {% endif %}

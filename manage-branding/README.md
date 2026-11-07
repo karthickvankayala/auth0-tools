@@ -5,7 +5,8 @@ Supported environments: `dev`, `sandbox`, `staging`, and `prod`, matching `auth0
 ## Configuration layout
 
 - `branding.shared.yaml`: shared defaults and organization branding keyed by **organization name**, independent of tenant IDs. Edit this for branding changes across environments.
-- `environments/<env>.json`: points to the corresponding `auth0-config/environments/<env>.json`; no copied credentials.
+- `environments/<env>.json`: selects the credential file for that environment. Dev uses the independent local file `credentials/dev.json`; other environments retain their configured paths.
+- `credentials/dev.json`: local dev domain, client ID, and client secret, ignored by Git. Use `credentials/dev.example.json` as the setup template on another machine.
 - `environments/<env>/organizations.yaml`: fetched tenant domain and name-to-ID inventory. Never copy IDs between tenants.
 - `environments/<env>/overrides.yaml`: optional environment-specific defaults and per-name overrides.
 - `universal_login.template.html`: common Liquid/CSS source.
@@ -50,7 +51,7 @@ Tenant organizations without shared overrides use defaults. The build reports ho
 
 ## Credentials and domains
 
-The environment's referenced JSON supplies `AUTH0_DOMAIN`, `AUTH0_CLIENT_ID`, and `AUTH0_CLIENT_SECRET`. You can override credentials using environment-specific variables, for example:
+The environment's referenced JSON supplies `AUTH0_DOMAIN`, `AUTH0_CLIENT_ID`, and `AUTH0_CLIENT_SECRET`. Dev reads these from `credentials/dev.json` and does not require the `auth0-config` project. The local credentials were copied once; later credential rotations must also be applied here. Keep this file private. On another machine, copy `credentials/dev.example.json` to `credentials/dev.json` and fill in the values. You can override credentials using environment-specific variables, for example:
 
 ```bash
 export AUTH0_DEV_CLIENT_ID="your-client-id"
@@ -61,7 +62,7 @@ Use `AUTH0_SANDBOX_*`, `AUTH0_STAGING_*`, or `AUTH0_PROD_*` for other environmen
 
 The application needs `read:organizations` for sync and `update:branding` for deployment. Configure a custom domain and New Universal Login for page-template customization. Management API requests use the canonical tenant domain from the environment JSON.
 
-Production currently has a placeholder domain in `auth0-config/environments/prod.json`. Configure the real domain and credentials before using production; the tool rejects placeholders.
+Production uses the domain and credentials in `auth0-config/environments/prod.json`; the tool rejects placeholder domains and credentials.
 
 ## Per-environment branding overrides
 
