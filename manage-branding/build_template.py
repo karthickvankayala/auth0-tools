@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Validate branding YAML and generate deployable Auth0 Liquid HTML locally."""
-import argparse
 import re
 import sys
 from pathlib import Path
@@ -104,22 +103,3 @@ def compile_template(config, template):
     if len(output.encode('utf-8')) > 102400:
         raise ValueError('Generated template exceeds the 102400-byte build limit')
     return output
-
-
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--config', type=Path, default=ROOT / 'branding.yaml')
-    parser.add_argument('--template', type=Path, default=ROOT / 'universal_login.template.html')
-    parser.add_argument('--output', type=Path, default=ROOT / 'universal_login.html')
-    args = parser.parse_args()
-    try:
-        config = yaml.load(args.config.read_text(), Loader=UniqueLoader)
-        output = compile_template(config, args.template.read_text())
-        args.output.write_text(output)
-    except (ValueError, OSError, yaml.YAMLError) as error:
-        sys.exit(f'Build failed: {error}')
-    print(f'Built {args.output.name}: {len(config["organizations"])} organizations, {len(output.encode())} bytes')
-
-
-if __name__ == '__main__':
-    main()

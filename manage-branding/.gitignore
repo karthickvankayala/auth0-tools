@@ -3,3 +3,7 @@ __pycache__/
 build/
 environments/.DS_Store
 
+# Local tenant credentials.
+credentials/*.json
+!credentials/environment.json
+

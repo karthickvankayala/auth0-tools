@@ -2,11 +2,14 @@ import copy
 import unittest
 import yaml
 from build_template import ROOT, UniqueLoader, compile_template
+from manage_environment import resolve
 
 
 class BrandingBuildTests(unittest.TestCase):
     def setUp(self):
-        self.config = yaml.load((ROOT / 'branding.yaml').read_text(), Loader=UniqueLoader)
+        shared = yaml.load((ROOT / 'branding.shared.yaml').read_text(), Loader=UniqueLoader)
+        inventory = yaml.load((ROOT / 'environments/dev/organizations.yaml').read_text(), Loader=UniqueLoader)
+        self.config, _ = resolve(shared, inventory, {}, inventory['domain'])
         self.template = (ROOT / 'universal_login.template.html').read_text()
 
     def test_defaults_and_multiple_organizations(self):

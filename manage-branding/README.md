@@ -1,19 +1,37 @@
 # Environment-specific Auth0 branding
 
-Supported environments: `dev`, `sandbox`, `staging`, and `prod`, matching `auth0-config/environments`.
+Supported environments: `dev`, `sandbox`, `staging`, and `prod`. Each environment uses local credentials and its own organization inventory.
+
+## Ownership and deployment order
+
+Use the main `auth0-config` project and `a0deploy import` to create and manage organizations, their enabled connections, membership/signup settings, and other organization configuration. Keep those settings together in the version-controlled tenant configuration so organization deployments include their connection assignments.
+
+This project manages the Universal Login branding template using `branding.shared.yaml`. It does not create organizations or change their connection assignments. The `organizations.yaml` inventories contain only tenant-specific IDs and display names for resolving branding; they are not complete organization deployment configurations.
+
+After importing organizations through `a0deploy`, run:
+
+```bash
+.venv/bin/python manage_environment.py --env prod sync
+.venv/bin/python manage_environment.py --env prod build
+bash ./deploy.sh --env prod
+```
+
+Replace `prod` with the intended environment. Sync reads existing organizations; build generates local files; deploy uploads the branding template. New organizations must exist before their branding can be built.
 
 ## Configuration layout
 
 - `branding.shared.yaml`: shared defaults and organization branding keyed by **organization name**, independent of tenant IDs. Edit this for branding changes across environments.
-- `environments/<env>.json`: selects the credential file for that environment. Dev uses the independent local file `credentials/dev.json`; other environments retain their configured paths.
-- `credentials/dev.json`: local dev domain, client ID, and client secret, ignored by Git. Use `credentials/dev.example.json` as the setup template on another machine.
+- `environments/<env>.json`: selects the local credential file `credentials/<env>.json`.
+- `credentials/<env>.json`: local domain, client ID, and client secret, ignored by Git. Use `credentials/environment.json` as the setup template on another machine.
 - `environments/<env>/organizations.yaml`: fetched tenant domain and name-to-ID inventory. Never copy IDs between tenants.
 - `environments/<env>/overrides.yaml`: optional environment-specific defaults and per-name overrides.
 - `universal_login.template.html`: common Liquid/CSS source.
 - `build/<env>/branding.yaml`: resolved configuration keyed by that tenant's organization IDs.
 - `build/<env>/universal_login.html`: generated deployable template (build outputs are ignored by Git).
 
-The previous `branding.yaml` and `universal_login.html` are retained as legacy snapshots. They are not used by the environment deployment workflow. All existing branding was migrated to `branding.shared.yaml` without changing its values. The original scripts `getToken.sh`, `build_template.py`, and `fetch_organizations.py` remain for legacy use; do not use them for environment deployments. The archived README is in `README.legacy.md`.
+Use `manage_environment.py` and `deploy.sh` for all sync, build, and deployment operations. `build_template.py` provides the shared compiler; `fetch_organizations.py` provides organization pagination. Historical issuer input files remain in `source-files/` for reference and are not used by the build.
+
+`auth0_client.py` provides the local API transport. The branding workflow has no dependency on the separate organization-registration scripts.
 
 ## One-time setup
 
@@ -51,7 +69,7 @@ Tenant organizations without shared overrides use defaults. The build reports ho
 
 ## Credentials and domains
 
-The environment's referenced JSON supplies `AUTH0_DOMAIN`, `AUTH0_CLIENT_ID`, and `AUTH0_CLIENT_SECRET`. Dev reads these from `credentials/dev.json` and does not require the `auth0-config` project. The local credentials were copied once; later credential rotations must also be applied here. Keep this file private. On another machine, copy `credentials/dev.example.json` to `credentials/dev.json` and fill in the values. You can override credentials using environment-specific variables, for example:
+The environment's referenced JSON supplies `AUTH0_DOMAIN`, `AUTH0_CLIENT_ID`, and `AUTH0_CLIENT_SECRET`. Each environment reads these from `credentials/<env>.json` and does not require the `auth0-config` project. Apply credential rotations here too. Keep credential files private. On another machine, copy `credentials/environment.json` to `credentials/<env>.json` and fill in the values. You can override credentials using environment-specific variables, for example:
 
 ```bash
 export AUTH0_DEV_CLIENT_ID="your-client-id"
@@ -62,7 +80,7 @@ Use `AUTH0_SANDBOX_*`, `AUTH0_STAGING_*`, or `AUTH0_PROD_*` for other environmen
 
 The application needs `read:organizations` for sync and `update:branding` for deployment. Configure a custom domain and New Universal Login for page-template customization. Management API requests use the canonical tenant domain from the environment JSON.
 
-Production uses the domain and credentials in `auth0-config/environments/prod.json`; the tool rejects placeholder domains and credentials.
+Production uses `credentials/prod.json`; the tool rejects placeholder domains and credentials.
 
 ## Per-environment branding overrides
 
@@ -89,4 +107,4 @@ The Forms logo override affects all Forms image blocks. The existing Jump/Resend
 .venv/bin/python -m unittest discover -p 'test_*.py'
 ```
 
-Tests cover migration preservation, tenant isolation, overrides, missing organizations, selected credentials, pagination, and 250-organization builds in separate environments. No live requests are made by tests. After deployment, verify non-organization login and several organization flows, including Forms, logo, Resend/Jump, and checkbox/radio states.
+Tests cover shared branding builds, tenant isolation, overrides, missing organizations, selected credentials, pagination, and 250-organization builds in separate environments. No live requests are made by tests. After deployment, verify non-organization login and several organization flows, including Forms, logo, Resend/Jump, and checkbox/radio states.

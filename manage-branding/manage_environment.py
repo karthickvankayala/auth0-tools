@@ -12,8 +12,7 @@ import yaml
 from build_template import UniqueLoader, compile_template
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT.parent / 'register-organization'))
-from create_organizations import Auth0Client, NoRedirect
+from auth0_client import Auth0Client, NoRedirect
 from fetch_organizations import fetch_all
 
 

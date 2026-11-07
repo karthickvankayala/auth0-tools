@@ -1,3 +1,3 @@
 {
-  "tenant_config": "../../auth0-config/environments/sandbox.json"
+  "tenant_config": "credentials/sandbox.json"
 }
