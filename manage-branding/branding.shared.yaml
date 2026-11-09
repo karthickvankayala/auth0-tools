@@ -213,6 +213,7 @@ organizations:
     display_name: Brambles Limited
     widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/COLI/issuerlogo.png
+    button_color: '#102b4c'
     button_text_color: '#ffffff'
     widget_text_color: '#000000'
   cqve:
@@ -352,10 +353,11 @@ organizations:
   fesk:
     display_name: E&P Financial Group Limited
     background_image: https://www.employeeserve.com.au/Content/Issuers/FESK/log-in-bg.jpg
-    widget_color: '#0294d0'
+    widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/FESK/issuerlogo.png
-    button_color: '#0294d0'
-    button_text_color: '#003366'
+    button_color: '#a88f4f'
+    button_text_color: '#000000'
+    widget_text_color: '#000000'
   fgom:
     display_name: Petsure (Australia) Pty Ltd
     widget_color: '#0073cf'
