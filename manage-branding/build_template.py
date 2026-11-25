@@ -91,6 +91,7 @@ def compile_template(config, template):
         merged = {**defaults, **overrides}
         if merged['checkable_color'] == 'widget' and not merged['widget_color']:
             raise ValueError(f'{org_id}: checkable_color widget requires widget_color')
+        overrides = {key: value for key, value in overrides.items() if value != defaults.get(key)}
         if not overrides:
             continue
         blocks.extend(['{% when "' + org_id + '" %}', assignments(overrides)])
@@ -100,6 +101,18 @@ def compile_template(config, template):
     output = template.replace('<!-- BRANDING_ASSIGNMENTS -->', '\n'.join(blocks))
     if output.count('{%- auth0:head -%}') != 1 or output.count('{%- auth0:widget -%}') < 1:
         raise ValueError('Required Auth0 tags are missing or duplicated')
+    if len(output.encode('utf-8')) > 102400:
+        # Shorten generated variable identifiers only inside Liquid tags.
+        aliases = {'brand_' + field: 'b' + str(index) for index, field in enumerate(FIELDS)}
+        def compact_tag(match):
+            tag = match.group(0)
+            # Leave quoted strings (URLs, colors, organization IDs) untouched.
+            parts = re.split(r"(\"[^\"]*\"|'[^']*')", tag)
+            for index in range(0, len(parts), 2):
+                for original, alias in aliases.items():
+                    parts[index] = re.sub(r'\b' + original + r'\b', alias, parts[index])
+            return ''.join(parts)
+        output = re.sub(r'{%.*?%}|{{.*?}}', compact_tag, output, flags=re.S)
     if len(output.encode('utf-8')) > 102400:
         raise ValueError('Generated template exceeds the 102400-byte build limit')
     return output

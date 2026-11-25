@@ -1,0 +1,641 @@
+[
+  {
+    "issuerid": "CNJO",
+    "buttonPrimaryBackgroundColor": "#EDEDE9",
+    "buttonPrimaryTextColor": "#474746",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/CNJO.png",
+    "loginWidgetBackgroundColor": "#C0003C",
+    "loginWidgetTextColor": "#FFFFFF"
+  },
+  {
+    "issuerid": "CNTM",
+    "buttonPrimaryBackgroundColor": "#C8AF75",
+    "buttonPrimaryTextColor": "#F0EBE7",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/CNTM.png",
+    "loginWidgetBackgroundColor": "#F0EBE7",
+    "loginWidgetTextColor": "#3F4045"
+  },
+  {
+    "issuerid": "ESNQ",
+    "buttonPrimaryBackgroundColor": "#000000",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/ESNQ/log-in-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/ESNQ.png",
+    "loginWidgetBackgroundColor": "#F4F5F0",
+    "loginWidgetTextColor": "#494A48"
+  },
+  {
+    "issuerid": "FHPP",
+    "buttonPrimaryBackgroundColor": "#4AC7E9",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/issuers/FHPP/log-in-bg.png",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/FHPP.svg",
+    "loginWidgetBackgroundColor": "#F5F6F7",
+    "loginWidgetTextColor": "#4A4A4A"
+  },
+  {
+    "issuerid": "FHYO",
+    "buttonPrimaryBackgroundColor": "#3DB7E4",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/FHYO.png",
+    "loginWidgetBackgroundColor": "#008CD1",
+    "loginWidgetTextColor": "#FFFFFF"
+  },
+  {
+    "issuerid": "FJLI",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#041A31",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/issuers/FJLI/log-in-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/FJLI.svg",
+    "loginWidgetBackgroundColor": "#F8F8FF",
+    "loginWidgetTextColor": "#211E1F"
+  },
+  {
+    "issuerid": "FLJD",
+    "buttonPrimaryBackgroundColor": "#0F243E",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/issuers/FLJD/log-in-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/FLJD.svg",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#434244"
+  },
+  {
+    "issuerid": "FVCE",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": null,
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": null,
+    "loginWidgetTextColor": null
+  },
+  {
+    "issuerid": "GBOL",
+    "buttonPrimaryBackgroundColor": "#FF8200",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/skin/_images/log-in-bg.png",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/MKFB.png",
+    "loginWidgetBackgroundColor": "#FAF9FB",
+    "loginWidgetTextColor": "#4B4B4B"
+  },
+  {
+    "issuerid": "GEZN",
+    "buttonPrimaryBackgroundColor": "#209ECF",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/skin/images/dashboard-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/GEZN.png",
+    "loginWidgetBackgroundColor": "#E4F0F4",
+    "loginWidgetTextColor": "#444849"
+  },
+  {
+    "issuerid": "HGUI",
+    "buttonPrimaryBackgroundColor": "#DEDAD4",
+    "buttonPrimaryTextColor": "#434140",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/HGUI.png",
+    "loginWidgetBackgroundColor": "#1EC0D6",
+    "loginWidgetTextColor": "#093A40"
+  },
+  {
+    "issuerid": "JCBY",
+    "buttonPrimaryBackgroundColor": "#004296",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/JCBY.PNG",
+    "loginWidgetBackgroundColor": "#F0F0F0",
+    "loginWidgetTextColor": "#484848"
+  },
+  {
+    "issuerid": "JHCK",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": null,
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": null,
+    "loginWidgetTextColor": null
+  },
+  {
+    "issuerid": "KDVY",
+    "buttonPrimaryBackgroundColor": "#FFFFFF",
+    "buttonPrimaryTextColor": "#000000",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/KDVY.svg",
+    "loginWidgetBackgroundColor": "#000000",
+    "loginWidgetTextColor": "#FFFFFF"
+  },
+  {
+    "issuerid": "KSKX",
+    "buttonPrimaryBackgroundColor": "#4DB9AA",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/skin/default/images/kskxbackground.png",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/KSKX.png",
+    "loginWidgetBackgroundColor": "#007098",
+    "loginWidgetTextColor": "#FFFFFF"
+  },
+  {
+    "issuerid": "KSRL",
+    "buttonPrimaryBackgroundColor": "#002C4B",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/skin/custom/newmarkpattern.png",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/KSRL.png",
+    "loginWidgetBackgroundColor": "#D1D2CD",
+    "loginWidgetTextColor": "#3F3F3E"
+  },
+  {
+    "issuerid": "LXUR",
+    "buttonPrimaryBackgroundColor": "#FFA000",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/LXUR.png",
+    "loginWidgetBackgroundColor": "#6EC4E8",
+    "loginWidgetTextColor": "#FFFFFF"
+  },
+  {
+    "issuerid": "PHTA",
+    "buttonPrimaryBackgroundColor": "#3DB7E4",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/PHTA.png",
+    "loginWidgetBackgroundColor": "#008CD1",
+    "loginWidgetTextColor": "#FFFFFF"
+  },
+  {
+    "issuerid": "QDMC",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": null,
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": null,
+    "loginWidgetTextColor": null
+  },
+  {
+    "issuerid": "SBOG",
+    "buttonPrimaryBackgroundColor": "#004296",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/SBOG.png",
+    "loginWidgetBackgroundColor": "#F0F0F0",
+    "loginWidgetTextColor": "#484848"
+  },
+  {
+    "issuerid": "SDSG",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": null,
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": null,
+    "loginWidgetTextColor": null
+  },
+  {
+    "issuerid": "SMIL",
+    "buttonPrimaryBackgroundColor": "#F0833B",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/issuers/FHPP/log-in-bg.png",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/SMIL.png",
+    "loginWidgetBackgroundColor": "#F5F6F7",
+    "loginWidgetTextColor": "#4A4A4A"
+  },
+  {
+    "issuerid": "SPPZ",
+    "buttonPrimaryBackgroundColor": "#004296",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/SPPZ.png",
+    "loginWidgetBackgroundColor": "#F0F0F0",
+    "loginWidgetTextColor": "#484848"
+  },
+  {
+    "issuerid": "UBSS",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#3EC3FF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/alceon.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#211E1F"
+  },
+  {
+    "issuerid": "VEVV",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": null,
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": null,
+    "loginWidgetTextColor": null
+  },
+  {
+    "issuerid": "VTAR",
+    "buttonPrimaryBackgroundColor": "#ECE8E4",
+    "buttonPrimaryTextColor": "#181818",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/VTAR.png",
+    "loginWidgetBackgroundColor": "#F6F6F6",
+    "loginWidgetTextColor": "#4A4A4A"
+  },
+  {
+    "issuerid": "XBBK",
+    "buttonPrimaryBackgroundColor": "#004296",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/XBBK.png",
+    "loginWidgetBackgroundColor": "#F0F0F0",
+    "loginWidgetTextColor": "#484848"
+  },
+  {
+    "issuerid": "XJFL",
+    "buttonPrimaryBackgroundColor": "#5F5F5F",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/XJFL.png",
+    "loginWidgetBackgroundColor": "#F0F0F0",
+    "loginWidgetTextColor": "#484848"
+  },
+  {
+    "issuerid": "XKBW",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#000000",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/issuers/XKBW/log-in-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/XKBW.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#211E1F"
+  },
+  {
+    "issuerid": "XOQB",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#253746",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/issuers/XOQB/fundsbg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/XOQB.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#211E1F"
+  },
+  {
+    "issuerid": "YJIA",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": null,
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": null,
+    "loginWidgetTextColor": null
+  },
+  {
+    "issuerid": "ZHVV",
+    "buttonPrimaryBackgroundColor": "#DEDAD4",
+    "buttonPrimaryTextColor": "#434140",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/ZHVV.png",
+    "loginWidgetBackgroundColor": "#7DCDCB",
+    "loginWidgetTextColor": "#263E3D"
+  },
+  {
+    "issuerid": "JJYN",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#155CD5",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/alceon.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#211E1F"
+  },
+  {
+    "issuerid": "NVOK",
+    "buttonPrimaryBackgroundColor": "#82D2EB",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/IAKU.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "IAKU",
+    "buttonPrimaryBackgroundColor": "#82D2EB",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/IAKU.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "DXSC",
+    "buttonPrimaryBackgroundColor": "#82D2EB",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/IAKU.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "CCQW",
+    "buttonPrimaryBackgroundColor": "#82D2EB",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/IAKU.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "FMHL",
+    "buttonPrimaryBackgroundColor": "#82D2EB",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/IAKU.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "MVPQ",
+    "buttonPrimaryBackgroundColor": "#82D2EB",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/IAKU.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "BDWQ",
+    "buttonPrimaryBackgroundColor": "#82D2EB",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/skin/custom/IAKU.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "AFML",
+    "buttonPrimaryBackgroundColor": "#004296",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#F0F0F0",
+    "loginWidgetTextColor": "#484848"
+  },
+  {
+    "issuerid": "KACO",
+    "buttonPrimaryBackgroundColor": "#004296",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#F0F0F0",
+    "loginWidgetTextColor": "#484848"
+  },
+  {
+    "issuerid": "FQRH",
+    "buttonPrimaryBackgroundColor": "#004296",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#F0F0F0",
+    "loginWidgetTextColor": "#484848"
+  },
+  {
+    "issuerid": "PCZJ",
+    "buttonPrimaryBackgroundColor": "#004296",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#F0F0F0",
+    "loginWidgetTextColor": "#484848"
+  },
+  {
+    "issuerid": "ABCY",
+    "buttonPrimaryBackgroundColor": "#13B5EA",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/ABCY/log-in-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/Issuers/ABCY/issuerlogo.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "APIG",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#E89E00",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/APIG/log-in-bg.jpg",
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "BQSH",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#00CCFF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/Issuers/BQSH/issuerlogo.jpeg",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "CUJP",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#00AEEF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/CUJP/log-in-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/Issuers/CUJP/issuerlogo.svg",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "DRUY",
+    "buttonPrimaryBackgroundColor": "#FC5400",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "ECJX",
+    "buttonPrimaryBackgroundColor": "#F2F2F2",
+    "buttonPrimaryTextColor": "#A75435",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/ECJX/log-in-bg.jpg",
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "EOZX",
+    "buttonPrimaryBackgroundColor": "#FFFFFF",
+    "buttonPrimaryTextColor": "#FF6200",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/Issuers/EOZX/issuerlogo.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "GTKT",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": null,
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "HQSA",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": null,
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "IETE",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#0D2034",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/IETE/log-in-bg.jpg",
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "IZEY",
+    "buttonPrimaryBackgroundColor": "#153A6E",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "JHOJ",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": null,
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "KGLF",
+    "buttonPrimaryBackgroundColor": "#307E9B",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/KGLF/log-in-bg.jpg",
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "KWRX",
+    "buttonPrimaryBackgroundColor": "#24DF92",
+    "buttonPrimaryTextColor": "#000000",
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "MIUD",
+    "buttonPrimaryBackgroundColor": "#333333",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/MIUD/log-in-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/Issuers/MIUD/issuerlogo.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "NPVZ",
+    "buttonPrimaryBackgroundColor": "#DB0011",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/NPVZ/balloons-screenimg.png",
+    "logoUrl": "https://www.investorserve.com.au/Content/Issuers/NPVZ/issuerlogo.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "OFLW",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#B19158",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/OFLW/log-in-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/Issuers/OFLW/issuerlogo.svg",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "OGBO",
+    "buttonPrimaryBackgroundColor": "#153A6E",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "PTSN",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": null,
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "SJNX",
+    "buttonPrimaryBackgroundColor": "#333333",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/Issuers/SJNX/issuerlogo.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "SUIX",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": null,
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "TBTM",
+    "buttonPrimaryBackgroundColor": "#F2F2F2",
+    "buttonPrimaryTextColor": "#252849",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/TBTM/log-in-bg.jpg",
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "TREV",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/TREV/log-in-bg.jpg",
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "TYRJ",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#0D6073",
+    "backgroundImageUrl": "https://www.investorserve.com.au/Content/Issuers/TYRJ/log-in-bg.jpg",
+    "logoUrl": "https://www.investorserve.com.au/Content/Issuers/TYRJ/issuerlogo.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "UCTS",
+    "buttonPrimaryBackgroundColor": "#193A68",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/Issuers/UCTS/issuerlogo.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "VDNO",
+    "buttonPrimaryBackgroundColor": null,
+    "buttonPrimaryTextColor": "#373E50",
+    "backgroundImageUrl": null,
+    "logoUrl": null,
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  },
+  {
+    "issuerid": "WHPP",
+    "buttonPrimaryBackgroundColor": "#002826",
+    "buttonPrimaryTextColor": "#FFFFFF",
+    "backgroundImageUrl": null,
+    "logoUrl": "https://www.investorserve.com.au/Content/Issuers/WHPP/issuerlogo.png",
+    "loginWidgetBackgroundColor": "#FFFFFF",
+    "loginWidgetTextColor": "#000000"
+  }
+]

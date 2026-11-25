@@ -1,0 +1,1295 @@
+{
+  "source": "IS-Branding.json",
+  "output": "IS-Branding.auth0.json",
+  "issuers": 71,
+  "policy": "Six-digit opaque hex. RGBA text composited over the configured corresponding background using round-half-up. Appearance matches that background only; transparency is not retained. Nulls preserved. Other fields unchanged.",
+  "counts": {
+    "short_hex": 35,
+    "rgba": 21,
+    "case_only": 121,
+    "null_preserved": 47
+  },
+  "changes": [
+    {
+      "issuerid": "CNJO",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#edede9",
+      "normalized": "#EDEDE9",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "CNJO",
+      "field": "buttonPrimaryTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#474746",
+      "conversion": "rgba",
+      "background_field": "buttonPrimaryBackgroundColor",
+      "background_color": "#EDEDE9"
+    },
+    {
+      "issuerid": "CNJO",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#c0003c",
+      "normalized": "#C0003C",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "CNJO",
+      "field": "loginWidgetTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "ESNQ",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "ESNQ",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f4f5f0",
+      "normalized": "#F4F5F0",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "ESNQ",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#494A48",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F4F5F0"
+    },
+    {
+      "issuerid": "FHPP",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#4ac7e9",
+      "normalized": "#4AC7E9",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FHPP",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "FHPP",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f5f6f7",
+      "normalized": "#F5F6F7",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FHPP",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#4A4A4A",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F5F6F7"
+    },
+    {
+      "issuerid": "FHYO",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#3db7e4",
+      "normalized": "#3DB7E4",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FHYO",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "FHYO",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#008cd1",
+      "normalized": "#008CD1",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FHYO",
+      "field": "loginWidgetTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "FJLI",
+      "field": "buttonPrimaryTextColor",
+      "original": "#041a31",
+      "normalized": "#041A31",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FJLI",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f8f8ff",
+      "normalized": "#F8F8FF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FJLI",
+      "field": "loginWidgetTextColor",
+      "original": "#211e1f",
+      "normalized": "#211E1F",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FLJD",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#0f243e",
+      "normalized": "#0F243E",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FLJD",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FLJD",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "GBOL",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#ff8200",
+      "normalized": "#FF8200",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "GBOL",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "GBOL",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#faf9fb",
+      "normalized": "#FAF9FB",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "GBOL",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#4B4B4B",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#FAF9FB"
+    },
+    {
+      "issuerid": "GEZN",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#209ecf",
+      "normalized": "#209ECF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "GEZN",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "GEZN",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#e4f0f4",
+      "normalized": "#E4F0F4",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "GEZN",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#444849",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#E4F0F4"
+    },
+    {
+      "issuerid": "HGUI",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#dedad4",
+      "normalized": "#DEDAD4",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "HGUI",
+      "field": "buttonPrimaryTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#434140",
+      "conversion": "rgba",
+      "background_field": "buttonPrimaryBackgroundColor",
+      "background_color": "#DEDAD4"
+    },
+    {
+      "issuerid": "HGUI",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#1ec0d6",
+      "normalized": "#1EC0D6",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "HGUI",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#093A40",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#1EC0D6"
+    },
+    {
+      "issuerid": "JCBY",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "JCBY",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f0f0f0",
+      "normalized": "#F0F0F0",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "JCBY",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#484848",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F0F0F0"
+    },
+    {
+      "issuerid": "KDVY",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "KDVY",
+      "field": "loginWidgetTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "KSKX",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#4db9aa",
+      "normalized": "#4DB9AA",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "KSKX",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "KSKX",
+      "field": "loginWidgetTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "KSRL",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "KSRL",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#d1d2cd",
+      "normalized": "#D1D2CD",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "KSRL",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#3F3F3E",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#D1D2CD"
+    },
+    {
+      "issuerid": "LXUR",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#ffa000",
+      "normalized": "#FFA000",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "LXUR",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "LXUR",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#6ec4e8",
+      "normalized": "#6EC4E8",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "LXUR",
+      "field": "loginWidgetTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "PHTA",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#3db7e4",
+      "normalized": "#3DB7E4",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "PHTA",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "PHTA",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#008cd1",
+      "normalized": "#008CD1",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "PHTA",
+      "field": "loginWidgetTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "SBOG",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "SBOG",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f0f0f0",
+      "normalized": "#F0F0F0",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "SBOG",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#484848",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F0F0F0"
+    },
+    {
+      "issuerid": "SMIL",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#f0833b",
+      "normalized": "#F0833B",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "SMIL",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "SMIL",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f5f6f7",
+      "normalized": "#F5F6F7",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "SMIL",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#4A4A4A",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F5F6F7"
+    },
+    {
+      "issuerid": "SPPZ",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "SPPZ",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f0f0f0",
+      "normalized": "#F0F0F0",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "SPPZ",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#484848",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F0F0F0"
+    },
+    {
+      "issuerid": "UBSS",
+      "field": "buttonPrimaryTextColor",
+      "original": "#3ec3ff",
+      "normalized": "#3EC3FF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "UBSS",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "UBSS",
+      "field": "loginWidgetTextColor",
+      "original": "#211e1f",
+      "normalized": "#211E1F",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "VTAR",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f6f6f6",
+      "normalized": "#F6F6F6",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "VTAR",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#4A4A4A",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F6F6F6"
+    },
+    {
+      "issuerid": "XBBK",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "XBBK",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f0f0f0",
+      "normalized": "#F0F0F0",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "XBBK",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#484848",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F0F0F0"
+    },
+    {
+      "issuerid": "XJFL",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#5f5f5f",
+      "normalized": "#5F5F5F",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "XJFL",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "XJFL",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f0f0f0",
+      "normalized": "#F0F0F0",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "XJFL",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#484848",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F0F0F0"
+    },
+    {
+      "issuerid": "XKBW",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "XKBW",
+      "field": "loginWidgetTextColor",
+      "original": "#211e1f",
+      "normalized": "#211E1F",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "XOQB",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "XOQB",
+      "field": "loginWidgetTextColor",
+      "original": "#211e1f",
+      "normalized": "#211E1F",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "ZHVV",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#dedad4",
+      "normalized": "#DEDAD4",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "ZHVV",
+      "field": "buttonPrimaryTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#434140",
+      "conversion": "rgba",
+      "background_field": "buttonPrimaryBackgroundColor",
+      "background_color": "#DEDAD4"
+    },
+    {
+      "issuerid": "ZHVV",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#7dcdcb",
+      "normalized": "#7DCDCB",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "ZHVV",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#263E3D",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#7DCDCB"
+    },
+    {
+      "issuerid": "JJYN",
+      "field": "buttonPrimaryTextColor",
+      "original": "#155cd5",
+      "normalized": "#155CD5",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "JJYN",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "JJYN",
+      "field": "loginWidgetTextColor",
+      "original": "#211e1f",
+      "normalized": "#211E1F",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "NVOK",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#82d2eb",
+      "normalized": "#82D2EB",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "NVOK",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "NVOK",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "IAKU",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#82d2eb",
+      "normalized": "#82D2EB",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "IAKU",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "IAKU",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "DXSC",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#82d2eb",
+      "normalized": "#82D2EB",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "DXSC",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "DXSC",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "CCQW",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#82d2eb",
+      "normalized": "#82D2EB",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "CCQW",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "CCQW",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FMHL",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#82d2eb",
+      "normalized": "#82D2EB",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FMHL",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FMHL",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "MVPQ",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#82d2eb",
+      "normalized": "#82D2EB",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "MVPQ",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "MVPQ",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "BDWQ",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#82d2eb",
+      "normalized": "#82D2EB",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "BDWQ",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "BDWQ",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "AFML",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "AFML",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f0f0f0",
+      "normalized": "#F0F0F0",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "AFML",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#484848",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F0F0F0"
+    },
+    {
+      "issuerid": "KACO",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "KACO",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f0f0f0",
+      "normalized": "#F0F0F0",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "KACO",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#484848",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F0F0F0"
+    },
+    {
+      "issuerid": "FQRH",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "FQRH",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f0f0f0",
+      "normalized": "#F0F0F0",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "FQRH",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#484848",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F0F0F0"
+    },
+    {
+      "issuerid": "PCZJ",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "PCZJ",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#f0f0f0",
+      "normalized": "#F0F0F0",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "PCZJ",
+      "field": "loginWidgetTextColor",
+      "original": "rgba(0, 0, 0, 0.7)",
+      "normalized": "#484848",
+      "conversion": "rgba",
+      "background_field": "loginWidgetBackgroundColor",
+      "background_color": "#F0F0F0"
+    },
+    {
+      "issuerid": "ABCY",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#13b5ea",
+      "normalized": "#13B5EA",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "ABCY",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "ABCY",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "APIG",
+      "field": "buttonPrimaryTextColor",
+      "original": "#e89e00",
+      "normalized": "#E89E00",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "APIG",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "BQSH",
+      "field": "buttonPrimaryTextColor",
+      "original": "#00ccff",
+      "normalized": "#00CCFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "BQSH",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "CUJP",
+      "field": "buttonPrimaryTextColor",
+      "original": "#00aeef",
+      "normalized": "#00AEEF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "CUJP",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "DRUY",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#fc5400",
+      "normalized": "#FC5400",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "DRUY",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "DRUY",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "ECJX",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#f2f2f2",
+      "normalized": "#F2F2F2",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "ECJX",
+      "field": "buttonPrimaryTextColor",
+      "original": "#a75435",
+      "normalized": "#A75435",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "ECJX",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "EOZX",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "EOZX",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ff6200",
+      "normalized": "#FF6200",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "EOZX",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "GTKT",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "HQSA",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "IETE",
+      "field": "buttonPrimaryTextColor",
+      "original": "#0d2034",
+      "normalized": "#0D2034",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "IETE",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "IZEY",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#153a6e",
+      "normalized": "#153A6E",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "IZEY",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "IZEY",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "JHOJ",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "KGLF",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#307e9b",
+      "normalized": "#307E9B",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "KGLF",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "KGLF",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "KWRX",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#24df92",
+      "normalized": "#24DF92",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "KWRX",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "MIUD",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#333",
+      "normalized": "#333333",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "MIUD",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "MIUD",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "NPVZ",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#db0011",
+      "normalized": "#DB0011",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "NPVZ",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "NPVZ",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "OFLW",
+      "field": "buttonPrimaryTextColor",
+      "original": "#b19158",
+      "normalized": "#B19158",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "OFLW",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "OGBO",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#153a6e",
+      "normalized": "#153A6E",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "OGBO",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "OGBO",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "PTSN",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "SJNX",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#333",
+      "normalized": "#333333",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "SJNX",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "SJNX",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "SUIX",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "TBTM",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#f2f2f2",
+      "normalized": "#F2F2F2",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "TBTM",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "TREV",
+      "field": "buttonPrimaryTextColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "TREV",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "TYRJ",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "UCTS",
+      "field": "buttonPrimaryBackgroundColor",
+      "original": "#193a68",
+      "normalized": "#193A68",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "UCTS",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "UCTS",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "VDNO",
+      "field": "buttonPrimaryTextColor",
+      "original": "#373e50",
+      "normalized": "#373E50",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "VDNO",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    },
+    {
+      "issuerid": "WHPP",
+      "field": "buttonPrimaryTextColor",
+      "original": "#fff",
+      "normalized": "#FFFFFF",
+      "conversion": "short_hex"
+    },
+    {
+      "issuerid": "WHPP",
+      "field": "loginWidgetBackgroundColor",
+      "original": "#ffffff",
+      "normalized": "#FFFFFF",
+      "conversion": "case_only"
+    }
+  ]
+}
