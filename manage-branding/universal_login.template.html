@@ -150,6 +150,14 @@
         {% endif %}
       }
 
+      {% if brand_button_text_color %}
+      /* Forms may render the clickable control inside the styled button block. */
+      body._widget-auto-layout main .af-custom-form-container .af-form .af-button:not(.af-resendButton),
+      body._widget-auto-layout main .af-custom-form-container .af-form .af-button:not(.af-resendButton) * {
+        color: {{ brand_button_text_color }} !important;
+      }
+      {% endif %}
+
       .af-custom-form-container .af-form .af-choiceFieldOption-checkable {
         {% if brand_checkable_background %}
         --checkable-background-color: {{ brand_checkable_background }} !important;

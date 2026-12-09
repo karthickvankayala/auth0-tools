@@ -9,6 +9,18 @@ defaults:
   checkable_background: '#FFFFFF'
   field_spacing: 16
 organizations:
+  abcy:
+    button_color: '#13B5EA'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/Issuers/ABCY/issuerlogo.png
+    background_image: https://www.investorserve.com.au/Content/Issuers/ABCY/log-in-bg.jpg
+  afml:
+    button_color: '#004296'
+    button_text_color: '#FFFFFF'
+    widget_color: '#F0F0F0'
+    widget_text_color: '#484848'
   aljy:
     display_name: AVA Risk Group Limited
     background_image: https://www.employeeserve.com.au/Content/Issuers/ALJY/log-in-bg.jpg
@@ -30,6 +42,11 @@ organizations:
     background_image: https://www.employeeserve.com.au/Content/Issuers/AMEW/log-in-bg.jpg
     button_color: '#1295e0'
     button_text_color: '#ffffff'
+  apig:
+    button_text_color: '#E89E00'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    background_image: https://www.investorserve.com.au/Content/Issuers/APIG/log-in-bg.jpg
   atmd:
     display_name: Atomo Diagnostics Limited
     widget_color: '#ffffff'
@@ -102,6 +119,13 @@ organizations:
     button_color: '#eb6e1f'
     button_text_color: '#ffffff'
     widget_text_color: '#000000'
+  bdwq:
+    button_color: '#82D2EB'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
   bhwd:
     display_name: Countrywide Insurance Holdings Pty Ltd
     background_image: https://www.employeeserve.com.au/Content/Issuers/BHWD/log-in-bg.jpg
@@ -126,6 +150,11 @@ organizations:
     display_name: Boardroom Limited
   boardroomasia:
     display_name: BoardroomAsia
+  bqsh:
+    button_text_color: '#00CCFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/Issuers/BQSH/issuerlogo.jpeg
   brcr:
     display_name: Total Brain Limited
     background_image: https://www.employeeserve.com.au/Content/Issuers/BRCR/log-in-bg.jpg
@@ -164,6 +193,13 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/CCPR/issuerlogo.png
     button_color: '#008fbe'
     button_text_color: '#ffffff'
+  ccqw:
+    button_color: '#82D2EB'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
   chlm:
     display_name: WiseTech
     widget_color: '#0088cf'
@@ -209,6 +245,18 @@ organizations:
     background_image: https://www.employeeserve.com.au/Content/Issuers/CLIE/log-in-bg.jpg
     button_color: '#353f47'
     button_text_color: '#ffffff'
+  cnjo:
+    button_color: '#EDEDE9'
+    button_text_color: '#474746'
+    widget_color: '#C0003C'
+    widget_text_color: '#FFFFFF'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/CNJO.png
+  cntm:
+    button_color: '#C8AF75'
+    button_text_color: '#F0EBE7'
+    widget_color: '#F0EBE7'
+    widget_text_color: '#3F4045'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/CNTM.png
   coli:
     display_name: Brambles Limited
     widget_color: '#ffffff'
@@ -230,6 +278,12 @@ organizations:
     widget_color: '#5472d2'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/CSVT/issuerlogo.png
     button_text_color: '#3a4972'
+  cujp:
+    button_text_color: '#00AEEF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/Issuers/CUJP/issuerlogo.svg
+    background_image: https://www.investorserve.com.au/Content/Issuers/CUJP/log-in-bg.jpg
   cwfx:
     display_name: Articore Group Limited
     widget_color: '#0088cf'
@@ -287,6 +341,13 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/DXLR/issuerlogo.png
     button_color: '#444444'
     button_text_color: '#ffffff'
+  dxsc:
+    button_color: '#82D2EB'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
   dyzi:
     display_name: Simonds Group Limited
     widget_color: '#e31937'
@@ -297,6 +358,12 @@ organizations:
     display_name: SGH Ltd
     widget_color: '#0088cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/EBXX/issuerlogo.png
+  ecjx:
+    button_color: '#F2F2F2'
+    button_text_color: '#A75435'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    background_image: https://www.investorserve.com.au/Content/Issuers/ECJX/log-in-bg.jpg
   ejmq:
     display_name: betr Entertainment Limited
     widget_color: '#284da8'
@@ -320,6 +387,19 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/EOLR/issuerlogo.png
     button_color: '#eaac25'
     button_text_color: '#ffffff'
+  eozx:
+    button_color: '#FFFFFF'
+    button_text_color: '#FF6200'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/Issuers/EOZX/issuerlogo.png
+  esnq:
+    button_color: '#000000'
+    button_text_color: '#FFFFFF'
+    widget_color: '#F4F5F0'
+    widget_text_color: '#494A48'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/ESNQ.png
+    background_image: https://www.investorserve.com.au/Content/Issuers/ESNQ/log-in-bg.jpg
   etea:
     display_name: Magnetica Limited
     background_image: https://www.employeeserve.com.au/Content/Issuers/ETEA/log-in-bg.jpg
@@ -365,12 +445,45 @@ organizations:
     widget_color: '#0073cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/FGOM/issuerlogo.png
     button_text_color: '#0073cf'
+  fhpp:
+    button_color: '#4AC7E9'
+    button_text_color: '#FFFFFF'
+    widget_color: '#F5F6F7'
+    widget_text_color: '#4A4A4A'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/FHPP.svg
+    background_image: https://www.investorserve.com.au/Content/issuers/FHPP/log-in-bg.png
+  fhyo:
+    button_color: '#3DB7E4'
+    button_text_color: '#FFFFFF'
+    widget_color: '#008CD1'
+    widget_text_color: '#FFFFFF'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/FHYO.png
+  fjli:
+    button_text_color: '#041A31'
+    widget_color: '#F8F8FF'
+    widget_text_color: '#211E1F'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/FJLI.svg
+    background_image: https://www.investorserve.com.au/Content/issuers/FJLI/log-in-bg.jpg
   fjon:
     display_name: Mirvac Limited
     widget_color: '#0088cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/FJON/issuerlogo.png
   fldx:
     display_name: fldx
+  fljd:
+    button_color: '#0F243E'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#434244'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/FLJD.svg
+    background_image: https://www.investorserve.com.au/Content/issuers/FLJD/log-in-bg.jpg
+  fmhl:
+    button_color: '#82D2EB'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
   fpes:
     display_name: OncoSil Medical Ltd
     background_image: https://www.employeeserve.com.au/Content/Issuers/FPES/log-in-bg.jpg
@@ -386,14 +499,27 @@ organizations:
     button_color: '#02ccb9'
     button_text_color: '#ffffff'
     widget_text_color: '#000000'
+  fqrh:
+    button_color: '#004296'
+    button_text_color: '#FFFFFF'
+    widget_color: '#F0F0F0'
+    widget_text_color: '#484848'
   ftfo:
     display_name: ftfo
+  fvce: {}
   fvpp:
     display_name: Vitruvian Investments Pty Limited
     widget_color: '#51bce3'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/FVPP/issuerlogo.png
     button_color: '#51bce3'
     button_text_color: '#ffffff'
+  gbol:
+    button_color: '#FF8200'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FAF9FB'
+    widget_text_color: '#4B4B4B'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/MKFB.png
+    background_image: https://www.investorserve.com.au/Content/skin/_images/log-in-bg.png
   geop:
     display_name: Geopacific Resources Limited
     widget_color: '#ffffff'
@@ -402,6 +528,13 @@ organizations:
     button_color: '#005581'
     button_text_color: '#ffffff'
     widget_text_color: '#000000'
+  gezn:
+    button_color: '#209ECF'
+    button_text_color: '#FFFFFF'
+    widget_color: '#E4F0F4'
+    widget_text_color: '#444849'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/GEZN.png
+    background_image: https://www.investorserve.com.au/Content/skin/images/dashboard-bg.jpg
   gitb:
     display_name: Keppel REIT
     background_image: https://www.employeeserve.com.au/Content/Issuers/GITB/log-in-bg.jpg
@@ -421,6 +554,9 @@ organizations:
     widget_color: '#03a7f3'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/GNIH/issuerlogo.png
     button_text_color: '#03a7f3'
+  gtkt:
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
   guhx:
     display_name: Charter Hall Group
     widget_color: '#2b6ebc'
@@ -444,6 +580,12 @@ organizations:
     background_image: https://www.employeeserve.com.au/Content/Issuers/HEWI/log-in-bg.jpg
     button_color: '#ffa929'
     button_text_color: '#ffffff'
+  hgui:
+    button_color: '#DEDAD4'
+    button_text_color: '#434140'
+    widget_color: '#1EC0D6'
+    widget_text_color: '#093A40'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/HGUI.png
   hgwj:
     display_name: Tiger Tail Pty Ltd
     background_image: https://www.employeeserve.com.au/Content/Issuers/HGWJ/log-in-bg.jpg
@@ -451,6 +593,9 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/HGWJ/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
+  hqsa:
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
   htyh:
     display_name: Digital Core REIT
     widget_color: '#00266b'
@@ -478,10 +623,22 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/HZNR/issuerlogo.png
     button_color: '#f58220'
     button_text_color: '#ffffff'
+  iaku:
+    button_color: '#82D2EB'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
   icyc:
     display_name: Toll Holdings Limited
   idyq:
     display_name: Gold One International Limited
+  iete:
+    button_text_color: '#0D2034'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    background_image: https://www.investorserve.com.au/Content/Issuers/IETE/log-in-bg.jpg
   igqd:
     display_name: igqd
     widget_color: '#0097d9'
@@ -501,6 +658,13 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/IJQL/issuerlogo.png
     button_color: '#e4002b'
     button_text_color: '#ffffff'
+  ilzh:
+    button_color: '#E4802D'
+    button_text_color: '#FFFFFF'
+    background_image: https://www.investorserve.com.au/Content/Issuers/ILZH/log-in-bg.png
+    form_logo: https://www.investorserve.com.au/Content/Issuers/ILZH/logo.png
+    widget_color: '#FFFFFF'
+    widget_text_color: '#3F4045'
   inlr:
     display_name: SciDev Ltd
     background_image: https://www.employeeserve.com.au/Content/Issuers/INLR/log-in-bg.jpg
@@ -542,12 +706,27 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/IWQC/issuerlogo.png
     button_color: '#fff14b'
     button_text_color: '#034ea2'
+  izey:
+    button_color: '#153A6E'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+  jcby:
+    button_color: '#004296'
+    button_text_color: '#FFFFFF'
+    widget_color: '#F0F0F0'
+    widget_text_color: '#484848'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/JCBY.PNG
   jfar:
     display_name: Succession Plus - Demo
     widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/JFAR/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
+  jhck: {}
+  jhoj:
+    widget_color: '#FFFFFF'
     widget_text_color: '#000000'
   jjpw:
     display_name: St Barbara Limited
@@ -556,6 +735,11 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/JJPW/issuerlogo.png
     button_color: '#0294d0'
     button_text_color: '#ffffff'
+  jjyn:
+    button_text_color: '#155CD5'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#211E1F'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/alceon.png
   jpaz:
     display_name: jpaz
   jpus:
@@ -589,6 +773,11 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/JYVH/issuerlogo.png
     button_color: '#fd9e0a'
     button_text_color: '#ffffff'
+  kaco:
+    button_color: '#004296'
+    button_text_color: '#FFFFFF'
+    widget_color: '#F0F0F0'
+    widget_text_color: '#484848'
   kaox:
     display_name: Mitula Group Pty Ltd
     widget_color: '#0097d9'
@@ -596,6 +785,12 @@ organizations:
     background_image: https://www.employeeserve.com.au/Content/Issuers/KAOX/log-in-bg.jpg
     button_color: '#f9f9f9'
     button_text_color: '#666666'
+  kdvy:
+    button_color: '#FFFFFF'
+    button_text_color: '#000000'
+    widget_color: '#000000'
+    widget_text_color: '#FFFFFF'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/KDVY.svg
   kglf:
     widget_text_color: '#000000'
     display_name: Demo Limited 4
@@ -604,6 +799,13 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/KGLF/issuerlogo.png
     button_color: '#307E9B'
     button_text_color: '#FFFFFF'
+  khyu:
+    button_color: '#96192E'
+    button_text_color: '#FFFFFF'
+    background_image: https://www.investorserve.com.au/Content/Issuers/KHYU/log-in-bg.jpg
+    form_logo: https://www.investorserve.com.au/Content/Issuers/KHYU/khyu.png
+    widget_color: '#FFFFFF'
+    widget_text_color: '#3F454F'
   kjdr:
     display_name: PreviousNext Pty Ltd
     background_image: https://www.employeeserve.com.au/Content/Issuers/KJDR/log-in-bg.jpg
@@ -638,8 +840,27 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/KQDS/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
+  kskx:
+    button_color: '#4DB9AA'
+    button_text_color: '#FFFFFF'
+    widget_color: '#007098'
+    widget_text_color: '#FFFFFF'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/KSKX.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/kskxbackground.png
+  ksrl:
+    button_color: '#002C4B'
+    button_text_color: '#FFFFFF'
+    widget_color: '#D1D2CD'
+    widget_text_color: '#3F3F3E'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/KSRL.png
+    background_image: https://www.investorserve.com.au/Content/skin/custom/newmarkpattern.png
   kute:
     display_name: kute
+  kwrx:
+    button_color: '#24DF92'
+    button_text_color: '#000000'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
   kxti:
     display_name: Mint Payments Limited
     widget_color: '#ec008c'
@@ -712,6 +933,12 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/LWLE/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
+  lxur:
+    button_color: '#FFA000'
+    button_text_color: '#FFFFFF'
+    widget_color: '#6EC4E8'
+    widget_text_color: '#FFFFFF'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/LXUR.png
   malr:
     display_name: MA Financial Group Limited
     background_image: https://www.employeeserve.com.au/Content/Issuers/MALR/log-in-bg.jpg
@@ -746,6 +973,13 @@ organizations:
     background_image: https://www.employeeserve.com.au/Content/Issuers/METP/log-in-bg.jpg
     button_color: '#8ac74e'
     button_text_color: '#ffffff'
+  miud:
+    button_color: '#333333'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/Issuers/MIUD/issuerlogo.png
+    background_image: https://www.investorserve.com.au/Content/Issuers/MIUD/log-in-bg.jpg
   mkfb:
     display_name: Demo Limited 3
     widget_color: '#ffffff'
@@ -788,6 +1022,13 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/MTSR/issuerlogo.png
     button_color: '#1b2757'
     button_text_color: '#ffffff'
+  mvpq:
+    button_color: '#82D2EB'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
   mzjp:
     display_name: Ramsay Health Care Limited
     widget_color: '#4a8db7'
@@ -814,6 +1055,13 @@ organizations:
     display_name: noio
     widget_color: '#0088cf'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/NOIO/issuerlogo.png
+  npvz:
+    button_color: '#DB0011'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/Issuers/NPVZ/issuerlogo.png
+    background_image: https://www.investorserve.com.au/Content/Issuers/NPVZ/balloons-screenimg.png
   nrii:
     display_name: Barker Ryan Stewart Pty Limited
     background_image: https://www.employeeserve.com.au/Content/Issuers/NRII/log-in-bg.jpg
@@ -835,6 +1083,13 @@ organizations:
     widget_color: '#fdc82f'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/NVHQ/issuerlogo.png
     button_text_color: '#000000'
+  nvok:
+    button_color: '#82D2EB'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
   nzeh:
     display_name: Regal Partners Limited
     widget_color: '#6f8fb3'
@@ -860,6 +1115,17 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/ODKF/issuerlogo.png
     button_color: '#c6078b'
     button_text_color: '#ffffff'
+    widget_text_color: '#000000'
+  oflw:
+    button_text_color: '#B19158'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/Issuers/OFLW/issuerlogo.svg
+    background_image: https://www.investorserve.com.au/Content/Issuers/OFLW/log-in-bg.jpg
+  ogbo:
+    button_color: '#153A6E'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
     widget_text_color: '#000000'
   ohvf:
     display_name: Intega Group Limited
@@ -889,6 +1155,11 @@ organizations:
     widget_color: '#ffffff'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/PBDN/issuerlogo.png
     button_text_color: '#ffffff'
+  pczj:
+    button_color: '#004296'
+    button_text_color: '#FFFFFF'
+    widget_color: '#F0F0F0'
+    widget_text_color: '#484848'
   penr:
     display_name: Magellan Financial Group Ltd
   pgbs:
@@ -901,6 +1172,12 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/PGZM/issuerlogo.png
     button_color: '#183967'
     button_text_color: '#ffffff'
+  phta:
+    button_color: '#3DB7E4'
+    button_text_color: '#FFFFFF'
+    widget_color: '#008CD1'
+    widget_text_color: '#FFFFFF'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/PHTA.png
   plip:
     display_name: Yumbah Aquaculture Limited
     widget_color: '#ffffff'
@@ -936,6 +1213,9 @@ organizations:
     widget_color: '#e84820'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/PTEV/issuerlogo.png
     button_text_color: '#ffbc00'
+  ptsn:
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
   ptzd:
     display_name: ptzd
     widget_color: '#0088cf'
@@ -950,6 +1230,7 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/QAFC/issuerlogo.png
     button_color: '#26d07c'
     button_text_color: '#ffffff'
+  qdmc: {}
   qdou:
     display_name: Mesoblast Limited
     widget_color: '#0088cf'
@@ -1048,6 +1329,13 @@ organizations:
     background_image: https://www.employeeserve.com.au/Content/Issuers/RYRQ/log-in-bg.jpg
     button_color: '#8aa9ec'
     button_text_color: '#003366'
+  sbog:
+    button_color: '#004296'
+    button_text_color: '#FFFFFF'
+    widget_color: '#F0F0F0'
+    widget_text_color: '#484848'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/SBOG.png
+  sdsg: {}
   sedo:
     display_name: Hillam Architects
     widget_color: '#ffffff'
@@ -1068,14 +1356,33 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/SIVR/issuerlogo.png
     button_color: '#005387'
     button_text_color: '#ffffff'
+  sjnx:
+    button_color: '#333333'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/Issuers/SJNX/issuerlogo.png
   skzo:
     display_name: Devine Limited
+  smil:
+    button_color: '#F0833B'
+    button_text_color: '#FFFFFF'
+    widget_color: '#F5F6F7'
+    widget_text_color: '#4A4A4A'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/SMIL.png
+    background_image: https://www.investorserve.com.au/Content/issuers/FHPP/log-in-bg.png
   smyx:
     display_name: Tellus Holdings Ltd
     background_image: https://www.employeeserve.com.au/Content/Issuers/SMYX/log-in-bg.jpg
     widget_color: '#5979ba'
     form_logo: https://www.employeeserve.com.au/Content/Issuers/SMYX/issuerlogo.png
     button_text_color: '#25337b'
+  sppz:
+    button_color: '#004296'
+    button_text_color: '#FFFFFF'
+    widget_color: '#F0F0F0'
+    widget_text_color: '#484848'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/SPPZ.png
   spsr:
     display_name: spsr
   srxr:
@@ -1100,6 +1407,9 @@ organizations:
     background_image: https://www.employeeserve.com.au/Content/Issuers/STRY/log-in-bg.jpg
     button_color: '#bd6439'
     button_text_color: '#003366'
+  suix:
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
   svkt:
     display_name: Beach Energy Limited
     widget_color: '#ffffff'
@@ -1116,6 +1426,12 @@ organizations:
     background_image: https://www.employeeserve.com.au/Content/Issuers/SYCZ/log-in-bg.jpg
     button_color: '#c9fb00'
     button_text_color: '#003366'
+  tbtm:
+    button_color: '#F2F2F2'
+    button_text_color: '#252849'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    background_image: https://www.investorserve.com.au/Content/Issuers/TBTM/log-in-bg.jpg
   tcgl:
     display_name: LegalVision ILP Pty Ltd
     background_image: https://www.employeeserve.com.au/Content/Issuers/TCGL/log-in-bg.jpg
@@ -1165,6 +1481,11 @@ organizations:
     background_image: https://www.employeeserve.com.au/Content/Issuers/TQDO/log-in-bg.jpg
     button_color: '#6b49e5'
     button_text_color: '#003366'
+  trev:
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    background_image: https://www.investorserve.com.au/Content/Issuers/TREV/log-in-bg.jpg
   tshl:
     display_name: Singapore Airlines Limited
     widget_color: '#002569'
@@ -1191,6 +1512,12 @@ organizations:
     button_color: '#1295e0'
     button_text_color: '#ffffff'
     widget_text_color: '#000000'
+  tyrj:
+    button_text_color: '#0D6073'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/Issuers/TYRJ/issuerlogo.png
+    background_image: https://www.investorserve.com.au/Content/Issuers/TYRJ/log-in-bg.jpg
   ubch:
     display_name: Helia Group Limited
     widget_color: '#0088cf'
@@ -1208,6 +1535,17 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/UBIR/issuerlogo.png
     button_color: '#d24e4b'
     button_text_color: '#ffffff'
+  ubss:
+    button_text_color: '#3EC3FF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#211E1F'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/alceon.png
+  ucts:
+    button_color: '#193A68'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/Issuers/UCTS/issuerlogo.png
   uevo:
     display_name: Magontec Limited
     background_image: https://www.employeeserve.com.au/Content/Issuers/UEVO/log-in-bg.jpg
@@ -1240,6 +1578,11 @@ organizations:
     button_color: '#1295e0'
     button_text_color: '#ffffff'
     widget_text_color: '#000000'
+  vdno:
+    button_text_color: '#373E50'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+  vevv: {}
   vgpg:
     display_name: Nano Platform Pty Ltd
     widget_color: '#0ca276'
@@ -1259,6 +1602,12 @@ organizations:
     background_image: https://www.employeeserve.com.au/Content/Issuers/VITU/log-in-bg.jpg
     button_color: '#48af4a'
     button_text_color: '#ffffff'
+  vtar:
+    button_color: '#ECE8E4'
+    button_text_color: '#181818'
+    widget_color: '#F6F6F6'
+    widget_text_color: '#4A4A4A'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/VTAR.png
   vtse:
     display_name: REA Group Limited
     widget_color: '#e4002b'
@@ -1279,6 +1628,13 @@ organizations:
     button_color: '#1295e0'
     button_text_color: '#ffffff'
     widget_text_color: '#000000'
+  wbbl:
+    button_color: '#007DC5'
+    button_text_color: '#FFFFFF'
+    background_image: https://www.investorserve.com.au/Content/Issuers/WBBL/log-in-bg.jpg
+    form_logo: https://www.investorserve.com.au/Content/Issuers/WBBL/mkfb.png
+    widget_color: '#FFFFFF'
+    widget_text_color: '#3F4045'
   wcbs:
     display_name: Lumiant Pty Ltd
     widget_color: '#261149'
@@ -1287,6 +1643,12 @@ organizations:
     button_text_color: '#ffffff'
   wclr:
     display_name: wclr
+  whpp:
+    button_color: '#002826'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
+    form_logo: https://www.investorserve.com.au/Content/Issuers/WHPP/issuerlogo.png
   womd:
     display_name: HALO Technologies Holdings Limited
     widget_color: '#3abeeb'
@@ -1319,6 +1681,24 @@ organizations:
     button_color: '#d43b3b'
     button_text_color: '#ffffff'
     widget_text_color: '#000000'
+  xbbk:
+    button_color: '#004296'
+    button_text_color: '#FFFFFF'
+    widget_color: '#F0F0F0'
+    widget_text_color: '#484848'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/XBBK.png
+  xjfl:
+    button_color: '#5F5F5F'
+    button_text_color: '#FFFFFF'
+    widget_color: '#F0F0F0'
+    widget_text_color: '#484848'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/XJFL.png
+  xkbw:
+    button_text_color: '#000000'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#211E1F'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/XKBW.png
+    background_image: https://www.investorserve.com.au/Content/issuers/XKBW/log-in-bg.jpg
   xnqv:
     display_name: Searson Buck Group Pty Ltd
     background_image: https://www.employeeserve.com.au/Content/Issuers/XNQV/log-in-bg.jpg
@@ -1326,6 +1706,12 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/XNQV/issuerlogo.png
     button_color: '#1295e0'
     button_text_color: '#ffffff'
+  xoqb:
+    button_text_color: '#253746'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#211E1F'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/XOQB.png
+    background_image: https://www.investorserve.com.au/Content/issuers/XOQB/fundsbg.jpg
   xpby:
     display_name: 1F Limited (Demonstration)
     widget_color: '#ffffff'
@@ -1381,6 +1767,7 @@ organizations:
     button_color: '#00adef'
     button_text_color: '#003366'
     widget_text_color: '#000000'
+  yjia: {}
   ymlh:
     display_name: Peter Ellsmore & Associates
     widget_color: '#ffffff'
@@ -1439,6 +1826,12 @@ organizations:
     button_color: '#1295e0'
     button_text_color: '#ffffff'
     widget_text_color: '#000000'
+  zhvv:
+    button_color: '#DEDAD4'
+    button_text_color: '#434140'
+    widget_color: '#7DCDCB'
+    widget_text_color: '#263E3D'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/ZHVV.png
   zjaj:
     display_name: Lendlease Corporation Limited
     background_image: https://www.employeeserve.com.au/Content/Issuers/ZJAJ/log-in-bg.jpg
@@ -1484,375 +1877,3 @@ organizations:
     button_color: '#0b236b'
   zzzz:
     display_name: BoardRoom - Demonstration
-  cnjo:
-    button_color: '#EDEDE9'
-    button_text_color: '#474746'
-    widget_color: '#C0003C'
-    widget_text_color: '#FFFFFF'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/CNJO.png
-  cntm:
-    button_color: '#C8AF75'
-    button_text_color: '#F0EBE7'
-    widget_color: '#F0EBE7'
-    widget_text_color: '#3F4045'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/CNTM.png
-  esnq:
-    button_color: '#000000'
-    button_text_color: '#FFFFFF'
-    widget_color: '#F4F5F0'
-    widget_text_color: '#494A48'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/ESNQ.png
-    background_image: https://www.investorserve.com.au/Content/Issuers/ESNQ/log-in-bg.jpg
-  fhpp:
-    button_color: '#4AC7E9'
-    button_text_color: '#FFFFFF'
-    widget_color: '#F5F6F7'
-    widget_text_color: '#4A4A4A'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/FHPP.svg
-    background_image: https://www.investorserve.com.au/Content/issuers/FHPP/log-in-bg.png
-  fhyo:
-    button_color: '#3DB7E4'
-    button_text_color: '#FFFFFF'
-    widget_color: '#008CD1'
-    widget_text_color: '#FFFFFF'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/FHYO.png
-  fjli:
-    button_text_color: '#041A31'
-    widget_color: '#F8F8FF'
-    widget_text_color: '#211E1F'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/FJLI.svg
-    background_image: https://www.investorserve.com.au/Content/issuers/FJLI/log-in-bg.jpg
-  fljd:
-    button_color: '#0F243E'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#434244'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/FLJD.svg
-    background_image: https://www.investorserve.com.au/Content/issuers/FLJD/log-in-bg.jpg
-  fvce: {}
-  gbol:
-    button_color: '#FF8200'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FAF9FB'
-    widget_text_color: '#4B4B4B'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/MKFB.png
-    background_image: https://www.investorserve.com.au/Content/skin/_images/log-in-bg.png
-  gezn:
-    button_color: '#209ECF'
-    button_text_color: '#FFFFFF'
-    widget_color: '#E4F0F4'
-    widget_text_color: '#444849'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/GEZN.png
-    background_image: https://www.investorserve.com.au/Content/skin/images/dashboard-bg.jpg
-  hgui:
-    button_color: '#DEDAD4'
-    button_text_color: '#434140'
-    widget_color: '#1EC0D6'
-    widget_text_color: '#093A40'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/HGUI.png
-  jcby:
-    button_color: '#004296'
-    button_text_color: '#FFFFFF'
-    widget_color: '#F0F0F0'
-    widget_text_color: '#484848'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/JCBY.PNG
-  jhck: {}
-  kdvy:
-    button_color: '#FFFFFF'
-    button_text_color: '#000000'
-    widget_color: '#000000'
-    widget_text_color: '#FFFFFF'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/KDVY.svg
-  kskx:
-    button_color: '#4DB9AA'
-    button_text_color: '#FFFFFF'
-    widget_color: '#007098'
-    widget_text_color: '#FFFFFF'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/KSKX.png
-    background_image: https://www.investorserve.com.au/Content/skin/default/images/kskxbackground.png
-  ksrl:
-    button_color: '#002C4B'
-    button_text_color: '#FFFFFF'
-    widget_color: '#D1D2CD'
-    widget_text_color: '#3F3F3E'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/KSRL.png
-    background_image: https://www.investorserve.com.au/Content/skin/custom/newmarkpattern.png
-  lxur:
-    button_color: '#FFA000'
-    button_text_color: '#FFFFFF'
-    widget_color: '#6EC4E8'
-    widget_text_color: '#FFFFFF'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/LXUR.png
-  phta:
-    button_color: '#3DB7E4'
-    button_text_color: '#FFFFFF'
-    widget_color: '#008CD1'
-    widget_text_color: '#FFFFFF'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/PHTA.png
-  qdmc: {}
-  sbog:
-    button_color: '#004296'
-    button_text_color: '#FFFFFF'
-    widget_color: '#F0F0F0'
-    widget_text_color: '#484848'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/SBOG.png
-  sdsg: {}
-  smil:
-    button_color: '#F0833B'
-    button_text_color: '#FFFFFF'
-    widget_color: '#F5F6F7'
-    widget_text_color: '#4A4A4A'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/SMIL.png
-    background_image: https://www.investorserve.com.au/Content/issuers/FHPP/log-in-bg.png
-  sppz:
-    button_color: '#004296'
-    button_text_color: '#FFFFFF'
-    widget_color: '#F0F0F0'
-    widget_text_color: '#484848'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/SPPZ.png
-  ubss:
-    button_text_color: '#3EC3FF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#211E1F'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/alceon.png
-  vevv: {}
-  vtar:
-    button_color: '#ECE8E4'
-    button_text_color: '#181818'
-    widget_color: '#F6F6F6'
-    widget_text_color: '#4A4A4A'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/VTAR.png
-  xbbk:
-    button_color: '#004296'
-    button_text_color: '#FFFFFF'
-    widget_color: '#F0F0F0'
-    widget_text_color: '#484848'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/XBBK.png
-  xjfl:
-    button_color: '#5F5F5F'
-    button_text_color: '#FFFFFF'
-    widget_color: '#F0F0F0'
-    widget_text_color: '#484848'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/XJFL.png
-  xkbw:
-    button_text_color: '#000000'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#211E1F'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/XKBW.png
-    background_image: https://www.investorserve.com.au/Content/issuers/XKBW/log-in-bg.jpg
-  xoqb:
-    button_text_color: '#253746'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#211E1F'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/XOQB.png
-    background_image: https://www.investorserve.com.au/Content/issuers/XOQB/fundsbg.jpg
-  yjia: {}
-  zhvv:
-    button_color: '#DEDAD4'
-    button_text_color: '#434140'
-    widget_color: '#7DCDCB'
-    widget_text_color: '#263E3D'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/ZHVV.png
-  jjyn:
-    button_text_color: '#155CD5'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#211E1F'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/alceon.png
-  nvok:
-    button_color: '#82D2EB'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
-    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
-  iaku:
-    button_color: '#82D2EB'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
-    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
-  dxsc:
-    button_color: '#82D2EB'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
-    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
-  ccqw:
-    button_color: '#82D2EB'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
-    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
-  fmhl:
-    button_color: '#82D2EB'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
-    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
-  mvpq:
-    button_color: '#82D2EB'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
-    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
-  bdwq:
-    button_color: '#82D2EB'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
-    background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
-  afml:
-    button_color: '#004296'
-    button_text_color: '#FFFFFF'
-    widget_color: '#F0F0F0'
-    widget_text_color: '#484848'
-  kaco:
-    button_color: '#004296'
-    button_text_color: '#FFFFFF'
-    widget_color: '#F0F0F0'
-    widget_text_color: '#484848'
-  fqrh:
-    button_color: '#004296'
-    button_text_color: '#FFFFFF'
-    widget_color: '#F0F0F0'
-    widget_text_color: '#484848'
-  pczj:
-    button_color: '#004296'
-    button_text_color: '#FFFFFF'
-    widget_color: '#F0F0F0'
-    widget_text_color: '#484848'
-  abcy:
-    button_color: '#13B5EA'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/Issuers/ABCY/issuerlogo.png
-    background_image: https://www.investorserve.com.au/Content/Issuers/ABCY/log-in-bg.jpg
-  apig:
-    button_text_color: '#E89E00'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    background_image: https://www.investorserve.com.au/Content/Issuers/APIG/log-in-bg.jpg
-  bqsh:
-    button_text_color: '#00CCFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/Issuers/BQSH/issuerlogo.jpeg
-  cujp:
-    button_text_color: '#00AEEF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/Issuers/CUJP/issuerlogo.svg
-    background_image: https://www.investorserve.com.au/Content/Issuers/CUJP/log-in-bg.jpg
-  ecjx:
-    button_color: '#F2F2F2'
-    button_text_color: '#A75435'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    background_image: https://www.investorserve.com.au/Content/Issuers/ECJX/log-in-bg.jpg
-  eozx:
-    button_color: '#FFFFFF'
-    button_text_color: '#FF6200'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/Issuers/EOZX/issuerlogo.png
-  gtkt:
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-  hqsa:
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-  iete:
-    button_text_color: '#0D2034'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    background_image: https://www.investorserve.com.au/Content/Issuers/IETE/log-in-bg.jpg
-  izey:
-    button_color: '#153A6E'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-  jhoj:
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-  kwrx:
-    button_color: '#24DF92'
-    button_text_color: '#000000'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-  miud:
-    button_color: '#333333'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/Issuers/MIUD/issuerlogo.png
-    background_image: https://www.investorserve.com.au/Content/Issuers/MIUD/log-in-bg.jpg
-  npvz:
-    button_color: '#DB0011'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/Issuers/NPVZ/issuerlogo.png
-    background_image: https://www.investorserve.com.au/Content/Issuers/NPVZ/balloons-screenimg.png
-  oflw:
-    button_text_color: '#B19158'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/Issuers/OFLW/issuerlogo.svg
-    background_image: https://www.investorserve.com.au/Content/Issuers/OFLW/log-in-bg.jpg
-  ogbo:
-    button_color: '#153A6E'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-  ptsn:
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-  sjnx:
-    button_color: '#333333'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/Issuers/SJNX/issuerlogo.png
-  suix:
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-  tbtm:
-    button_color: '#F2F2F2'
-    button_text_color: '#252849'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    background_image: https://www.investorserve.com.au/Content/Issuers/TBTM/log-in-bg.jpg
-  trev:
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    background_image: https://www.investorserve.com.au/Content/Issuers/TREV/log-in-bg.jpg
-  tyrj:
-    button_text_color: '#0D6073'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/Issuers/TYRJ/issuerlogo.png
-    background_image: https://www.investorserve.com.au/Content/Issuers/TYRJ/log-in-bg.jpg
-  ucts:
-    button_color: '#193A68'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/Issuers/UCTS/issuerlogo.png
-  vdno:
-    button_text_color: '#373E50'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-  whpp:
-    button_color: '#002826'
-    button_text_color: '#FFFFFF'
-    widget_color: '#FFFFFF'
-    widget_text_color: '#000000'
-    form_logo: https://www.investorserve.com.au/Content/Issuers/WHPP/issuerlogo.png
