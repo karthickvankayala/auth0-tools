@@ -24,6 +24,8 @@ Optional exported variables:
   AUTH0_CUSTOM_DOMAIN          Optional auth0-custom-domain header (no default)
   AUTH0_CLIENT_ID              Application ID; used for New Universal Login
                               application details and default login route
+  AUTH0_ISSUER                 Append issuer to the returned ticket URL for
+                              EmployeeServe/InvestorServe return-link context
   AUTH0_ORGANIZATION_ID        Organization context; incompatible with result URL
   AUTH0_RESULT_URL             Classic Universal Login redirect URL
                               With client ID, requires a custom password reset
@@ -121,5 +123,22 @@ if [[ "$status" != 2[0-9][0-9] ]]; then
   printf '\n' >&2
   exit 1
 fi
-cat "$request_dir/response"
-printf '\n'
+if [[ -n "${AUTH0_ISSUER:-}" ]]; then
+  python3 - "$request_dir/response" <<'PYTHON'
+import json
+import os
+import sys
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+
+with open(sys.argv[1]) as response_file:
+    response = json.load(response_file)
+url = urlsplit(response['ticket'])
+query = [(key, value) for key, value in parse_qsl(url.query, keep_blank_values=True) if key != 'issuer']
+query.append(('issuer', os.environ['AUTH0_ISSUER']))
+response['ticket'] = urlunsplit((url.scheme, url.netloc, url.path, urlencode(query), url.fragment))
+print(json.dumps(response))
+PYTHON
+else
+  cat "$request_dir/response"
+  printf '\n'
+fi

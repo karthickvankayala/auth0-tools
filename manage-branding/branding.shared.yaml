@@ -1029,6 +1029,8 @@ organizations:
     widget_text_color: '#000000'
     form_logo: https://www.investorserve.com.au/Content/skin/custom/IAKU.png
     background_image: https://www.investorserve.com.au/Content/skin/default/images/dexus-retail-bg.jpg
+  mxpr:
+    display_name: Xero
   mzjp:
     display_name: Ramsay Health Care Limited
     widget_color: '#4a8db7'

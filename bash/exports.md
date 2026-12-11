@@ -7,9 +7,9 @@ export AUTH0_CLIENT_SECRET="rNLSk0o-BBGrLoXK0OV-xugaXPXPfjJdvmn3AlpsyVB3yAR9teuJ
 ## EmployeeServe Managementclient
 ```bash
 export AUTH0_DOMAIN="auth.dev.employeeserve.com.au"
-export AUTH0_TENANT_DOMAIN="boardroomlimited.au.auth0.com"
-export AUTH0_CLIENT_ID="YDCMCHf4mtwBPa4uLujGsf5LR5pmVtTt"
-export AUTH0_CLIENT_SECRET="kRkAyTZ0SvhgxtJeADVKb28voQIRTscB_2eJOQrX1BM03xZkwJLVWShlOSUHbLY4"
+export AUTH0_TENANT_DOMAIN="boardroomlimited-dev.au.auth0.com"
+export AUTH0_CLIENT_ID="Xtd0yASzA7hSAXvcXnZdB3FzX5dt8BkH"
+export AUTH0_CLIENT_SECRET="9YviFFWQ1QSr1-5uDL7bhV055U6VuMVUE-_9_FKlUH794gE_II3uf9Rqy0bV6-cZ"
 
 AUTH0_MANAGEMENT_TOKEN=$(./get-client-token.sh --access-token) &&
   export AUTH0_MANAGEMENT_TOKEN
@@ -28,12 +28,12 @@ export AUTH0_ORGANIZATION_ID="org_mMLnbixr1ZDdmGHV"
 
 ## Create MFA Enrollment Ticket
 ``` bash
-export AUTH0_USER_ID="auth0|2106921"
-export AUTH0_EMAIL="uat@boardroomlimited.com.au"
+export AUTH0_USER_ID="auth0|2117427"
+export AUTH0_EMAIL="karthick.vankayala@boardroomlimited.com.au"
 export AUTH0_SEND_MAIL=true
 export AUTH0_EMAIL_LOCALE=en
 export AUTH0_ALLOW_MULTIPLE_ENROLLMENTS=true
-export AUTH0_FACTOR=otp
+export AUTH0_FACTOR=webauthn-platform
 ```
 
 ## Lazy migration Validate
