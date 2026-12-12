@@ -544,8 +544,8 @@ organizations:
     button_text_color: '#FFFFFF'
     widget_color: '#FAF9FB'
     widget_text_color: '#4B4B4B'
-    form_logo: https://www.investorserve.com.au/Content/skin/custom/MKFB.png
-    background_image: https://www.investorserve.com.au/Content/skin/_images/log-in-bg.png
+    form_logo: https://www.investorserve.com.au/Content/Issuers/GBOL/_images/qe_logo.png
+    background_image: https://www.investorserve.com.au/Content/Issuers/GBOL/_images/boardroom_bg7.jpg
   geop:
     display_name: Geopacific Resources Limited
     widget_color: '#ffffff'
