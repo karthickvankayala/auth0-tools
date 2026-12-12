@@ -526,6 +526,12 @@ organizations:
     display_name: ftfo
   fvce:
     display_name: Dexus Office Trust Australia
+    button_color: '#4DB9AA'
+    button_text_color: '#FFFFFF'
+    widget_color: '#007098'
+    widget_text_color: '#FFFFFF'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/KSKX.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/kskxbackground.png
   fvpp:
     display_name: Vitruvian Investments Pty Limited
     widget_color: '#51bce3'
@@ -777,6 +783,12 @@ organizations:
     widget_text_color: '#000000'
   jhck:
     display_name: Dexus Wholesale Property Fund
+    button_color: '#4DB9AA'
+    button_text_color: '#FFFFFF'
+    widget_color: '#007098'
+    widget_text_color: '#FFFFFF'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/KSKX.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/kskxbackground.png
   jhoj:
     display_name: MA Asset Management Global SPC
     widget_color: '#FFFFFF'
@@ -1311,6 +1323,12 @@ organizations:
     button_text_color: '#ffffff'
   qdmc:
     display_name: Dexus Industrial Trust Australia
+    button_color: '#4DB9AA'
+    button_text_color: '#FFFFFF'
+    widget_color: '#007098'
+    widget_text_color: '#FFFFFF'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/KSKX.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/kskxbackground.png
   qdou:
     display_name: Mesoblast Limited
     widget_color: '#0088cf'
@@ -1418,6 +1436,12 @@ organizations:
     form_logo: https://www.investorserve.com.au/Content/skin/custom/SBOG.png
   sdsg:
     display_name: Dexus Healthcare Property Fund
+    button_color: '#4DB9AA'
+    button_text_color: '#FFFFFF'
+    widget_color: '#007098'
+    widget_text_color: '#FFFFFF'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/KSKX.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/kskxbackground.png
   sedo:
     display_name: Hillam Architects
     widget_color: '#ffffff'
@@ -1675,6 +1699,12 @@ organizations:
     widget_text_color: '#000000'
   vevv:
     display_name: Australian Industrial Partnership
+    button_color: '#4DB9AA'
+    button_text_color: '#FFFFFF'
+    widget_color: '#007098'
+    widget_text_color: '#FFFFFF'
+    form_logo: https://www.investorserve.com.au/Content/skin/custom/KSKX.png
+    background_image: https://www.investorserve.com.au/Content/skin/default/images/kskxbackground.png
   vgpg:
     display_name: Nano Platform Pty Ltd
     widget_color: '#0ca276'
