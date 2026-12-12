@@ -585,6 +585,14 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/GUHX/issuerlogo.png
     button_color: '#d85251'
     button_text_color: '#ffffff'
+  gzsi:
+    display_name: Fidante Partners Services Limited
+    widget_color: '#ffffff'
+    form_logo: https://www.investorserve.com.au/Content/IssuerGroups/fidante/_images/fidantenewlogo2.png
+    button_color: '#6eceb2'
+    button_text_color: '#ffffff'
+    widget_text_color: '#050607'
+
   gzzh:
     display_name: Insignia Financial Ltd
     widget_color: '#008852'
@@ -620,6 +628,13 @@ organizations:
     display_name: 360 Capital FM Limited
     widget_color: '#FFFFFF'
     widget_text_color: '#000000'
+  html:
+    display_name: Challenger IM Capital Limited
+    widget_color: '#ffffff'
+    form_logo: https://www.investorserve.com.au/Content/IssuerGroups/fidante/_images/fidantenewlogo2.png
+    button_color: '#6eceb2'
+    button_text_color: '#ffffff'
+    widget_text_color: '#050607'
   htyh:
     display_name: Digital Core REIT
     widget_color: '#00266b'
@@ -659,6 +674,13 @@ organizations:
     display_name: Toll Holdings Limited
   idyq:
     display_name: Gold One International Limited
+  ierv:
+    display_name: Equity Trustees Limited
+    widget_color: '#ffffff'
+    form_logo: https://www.investorserve.com.au/Content/IssuerGroups/fidante/_images/fidantenewlogo2.png
+    button_color: '#6eceb2'
+    button_text_color: '#ffffff'
+    widget_text_color: '#050607'
   iete:
     display_name: Kingsmede Partners Pty Ltd
     button_text_color: '#0D2034'
@@ -918,6 +940,13 @@ organizations:
     form_logo: https://www.employeeserve.com.au/Content/Issuers/LBRB/issuerlogo.png
     button_color: '#ff543f'
     button_text_color: '#ffffff'
+  ldwg:
+    display_name: Fidante Partners Limited
+    widget_color: '#ffffff'
+    form_logo: https://www.investorserve.com.au/Content/IssuerGroups/fidante/_images/fidantenewlogo2.png
+    button_color: '#6eceb2'
+    button_text_color: '#ffffff'
+    widget_text_color: '#050607'
   ljkv:
     display_name: Macquarie Group Limited
     background_image: https://www.employeeserve.com.au/Content/Issuers/LJKV/log-in-bg.jpg
@@ -1665,6 +1694,13 @@ organizations:
     background_image: https://www.employeeserve.com.au/Content/Issuers/VITU/log-in-bg.jpg
     button_color: '#48af4a'
     button_text_color: '#ffffff'
+  vrfn:
+    display_name: Cultiv8 Fund
+    widget_color: '#ffffff'
+    form_logo: https://www.investorserve.com.au/Content/IssuerGroups/fidante/_images/fidantenewlogo2.png
+    button_color: '#6eceb2'
+    button_text_color: '#ffffff'
+    widget_text_color: '#050607'
   vtar:
     display_name: MA Asset Management
     button_color: '#ECE8E4'
@@ -1948,39 +1984,3 @@ organizations:
     button_color: '#0b236b'
   zzzz:
     display_name: BoardRoom - Demonstration
-  html:
-    display_name: Challenger IM Capital Limited
-    widget_color: '#ffffff'
-    form_logo: https://www.investorserve.com.au/Content/IssuerGroups/fidante/_images/fidantenewlogo2.png
-    button_color: '#6eceb2'
-    button_text_color: '#ffffff'
-    widget_text_color: '#050607'
-  vrfn:
-    display_name: Cultiv8 Fund
-    widget_color: '#ffffff'
-    form_logo: https://www.investorserve.com.au/Content/IssuerGroups/fidante/_images/fidantenewlogo2.png
-    button_color: '#6eceb2'
-    button_text_color: '#ffffff'
-    widget_text_color: '#050607'
-  ierv:
-    display_name: Equity Trustees Limited
-    widget_color: '#ffffff'
-    form_logo: https://www.investorserve.com.au/Content/IssuerGroups/fidante/_images/fidantenewlogo2.png
-    button_color: '#6eceb2'
-    button_text_color: '#ffffff'
-    widget_text_color: '#050607'
-  ldwg:
-    display_name: Fidante Partners Limited
-    widget_color: '#ffffff'
-    form_logo: https://www.investorserve.com.au/Content/IssuerGroups/fidante/_images/fidantenewlogo2.png
-    button_color: '#6eceb2'
-    button_text_color: '#ffffff'
-    widget_text_color: '#050607'
-  gzsi:
-    display_name: Fidante Partners Services Limited
-    widget_color: '#ffffff'
-    form_logo: https://www.investorserve.com.au/Content/IssuerGroups/fidante/_images/fidantenewlogo2.png
-    button_color: '#6eceb2'
-    button_text_color: '#ffffff'
-    widget_text_color: '#050607'
-    
