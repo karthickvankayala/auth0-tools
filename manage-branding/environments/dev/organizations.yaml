@@ -2,10 +2,10 @@ domain: boardroomlimited-dev.au.auth0.com
 organizations:
   abcy:
     id: org_oTzx1RWIcBk2qgW4
-    display_name: ABCY
+    display_name: "Work"
   afml:
     id: org_H9Kjnb7bty3sSsU6
-    display_name: AFML
+    display_name: "Folkestone Social Infrastructure Trust"
   aljy:
     id: org_vX4xnrMFPamvTvEw
     display_name: AVA Risk Group Limited
@@ -17,7 +17,7 @@ organizations:
     display_name: ComfortDelGro Corporation Ltd
   apig:
     id: org_cnvgsirZ4CZ0wJkK
-    display_name: APIG
+    display_name: "APIL Group"
   atmd:
     id: org_NnItKXLlCp4lTexf
     display_name: Atomo Diagnostics Limited
@@ -32,7 +32,7 @@ organizations:
     display_name: Gathid Ltd
   bals:
     id: org_Of2o2aIiCRsOWGft
-    display_name: Hillgrove Resources Limited
+    display_name: "Kantra Copper Limited"
   bbgu:
     id: org_7HqVqDaCCK0tjn7F
     display_name: BSA Limited
@@ -50,7 +50,7 @@ organizations:
     display_name: SBS Transit Ltd
   bdwq:
     id: org_vXtTrxKNnHMpy9eT
-    display_name: BDWQ
+    display_name: "Dexus Real Estate Partnership"
   bhwd:
     id: org_mJT3lzadDZfTnM8c
     display_name: Countrywide Insurance Holdings Pty Ltd
@@ -68,7 +68,7 @@ organizations:
     display_name: BoardroomAsia
   bqsh:
     id: org_F4zMbm00IWU2xNGL
-    display_name: BQSH
+    display_name: "Boardroom Demo A"
   brcr:
     id: org_gtLPy0htJqxe5aLV
     display_name: Total Brain Limited
@@ -89,10 +89,10 @@ organizations:
     display_name: Credit Corp Group Limited
   ccqw:
     id: org_ZJtK1L6AcpYdGJy2
-    display_name: CCQW
+    display_name: "Dexus Funds Management - Institutional Funds"
   chlm:
     id: org_XMmFBqonu4DApmko
-    display_name: WiseTech
+    display_name: "WiseTech Global Limited"
   chwr:
     id: org_QLTbNsYEt7P3JdX2
     display_name: Volpara Health Technologies Limited
@@ -116,7 +116,7 @@ organizations:
     display_name: CNJO
   cntm:
     id: org_hyUuAMKuduGmNNff
-    display_name: CNTM
+    display_name: "Centuria Office REIT"
   coli:
     id: org_REAjATLQSchS9v2m
     display_name: Brambles Limited
@@ -128,7 +128,7 @@ organizations:
     display_name: Sensera Limited
   cujp:
     id: org_WApCNfrIUsjimegy
-    display_name: CUJP
+    display_name: "Boardroom Demo D"
   cwfx:
     id: org_kBpnwPZVpw4H85Ow
     display_name: Articore Group Limited
@@ -158,7 +158,7 @@ organizations:
     display_name: Atomos Limited
   dxsc:
     id: org_eNLXMB2FEtimg243
-    display_name: DXSC
+    display_name: "Dexus Capital Investors Limited"
   dyzi:
     id: org_OYo2KnOg6BjTXICI
     display_name: Simonds Group Limited
@@ -167,13 +167,13 @@ organizations:
     display_name: SGH Ltd
   ecjx:
     id: org_aiVihHdiZaqSnu9q
-    display_name: ECJX
+    display_name: "Kilter Rural"
   ejmq:
     id: org_scenDoej2Zm1xUcF
     display_name: betr Entertainment Limited
   encv:
     id: org_y1t4abPqWVSLjWKC
-    display_name: encv
+    display_name: "GXS Bank Pte. Ltd."
   enqg:
     id: org_7gBZz8GLub3wIBxK
     display_name: QGE Holdings Pty Ltd
@@ -182,10 +182,10 @@ organizations:
     display_name: Energy One Limited
   eozx:
     id: org_Nf1ju9S8qO9tobSv
-    display_name: EOZX
+    display_name: "Neuberger"
   esnq:
     id: org_AIL3yEahSBfBIi7J
-    display_name: ESNQ
+    display_name: "Australian Ethical Investment Ltd"
   etea:
     id: org_7eMIoo4n8hWpIXHi
     display_name: Magnetica Limited
@@ -209,13 +209,13 @@ organizations:
     display_name: Petsure (Australia) Pty Ltd
   fhpp:
     id: org_b4idiBHLPpAjfeGw
-    display_name: FHPP
+    display_name: "K2 Asset Management Ltd"
   fhyo:
     id: org_xpENhEuW7mAS6qj9
-    display_name: FHYO
+    display_name: "Arena REIT"
   fjli:
     id: org_xb0nOlkTTq4Yv7Ke
-    display_name: FJLI
+    display_name: "Pacific Equity Partners (PEP)"
   fjon:
     id: org_AVKuzi0T1M0i5aet
     display_name: Mirvac Limited
@@ -224,10 +224,10 @@ organizations:
     display_name: fldx
   fljd:
     id: org_ATfhd0qm0ECLZZp4
-    display_name: FLJD
+    display_name: "Hadley Green Asset Management Pty Ltd"
   fmhl:
     id: org_B5ivSkeezkH6h9HH
-    display_name: FMHL
+    display_name: "Dexus Funds Management - Retail Equity Funds"
   fpes:
     id: org_v6Dmu2Sh9cTwoWRj
     display_name: OncoSil Medical Ltd
@@ -236,25 +236,25 @@ organizations:
     display_name: PainChek Ltd
   fqrh:
     id: org_SByd5cGss2EdTwuD
-    display_name: FQRH
+    display_name: "Folkestone Limited"
   ftfo:
     id: org_sCfjZ4bkSzz8z7cc
     display_name: ftfo
   fvce:
     id: org_oNxnzkH7m0oJ8WmV
-    display_name: FVCE
+    display_name: "Dexus Office Trust Australia"
   fvpp:
     id: org_QwAkasByvjXUrvIW
     display_name: Vitruvian Investments Pty Limited
   gbol:
     id: org_1ygIdkql16DqugbW
-    display_name: GBOL
+    display_name: "Quintessential"
   geop:
     id: org_SDBX3IjAcnSNE1rA
     display_name: Geopacific Resources Limited
   gezn:
     id: org_6zEj6keJvaP6aE6b
-    display_name: GEZN
+    display_name: "Frazis Capital Partners Limited"
   gitb:
     id: org_Avax8THjJ3uSwh8d
     display_name: Keppel REIT
@@ -266,10 +266,13 @@ organizations:
     display_name: Comms Group Limited
   gtkt:
     id: org_v2dvbqEHw131KOX7
-    display_name: GTKT
+    display_name: "Mendoza Limited"
   guhx:
     id: org_0l57XBjeUGcHXNPY
     display_name: Charter Hall Group
+  gzsi:
+    id: org_lOMcccfKxEbYN3SB
+    display_name: Fidante Partners Services Limited
   gzzh:
     id: org_iRYupN87KoSDgcb1
     display_name: Insignia Financial Ltd
@@ -281,13 +284,16 @@ organizations:
     display_name: Sun Cable Pty Limited
   hgui:
     id: org_B25kRjyZMxrl7uLQ
-    display_name: HGUI
+    display_name: "Aliro Group Pty Ltd"
   hgwj:
     id: org_wxQaWD153onjSFA4
     display_name: Tiger Tail Pty Ltd
   hqsa:
     id: org_bwmIuAhSZLXm3Fi3
-    display_name: HQSA
+    display_name: "360 Capital FM Limited"
+  html:
+    id: org_mdcHcdZYXSpvaYy1
+    display_name: Challenger IM Capital Limited
   htyh:
     id: org_lDxVkmegNKTYh9mR
     display_name: Digital Core REIT
@@ -302,16 +308,19 @@ organizations:
     display_name: Horizon Oil Limited
   iaku:
     id: org_U2zpEaBleTfBsUvh
-    display_name: IAKU
+    display_name: "Dexus Asset Management Limited"
   icyc:
     id: org_n0gMCC5mUy5Ese2X
     display_name: Toll Holdings Limited
   idyq:
     id: org_FtkTvJVyukkekn2v
     display_name: Gold One International Limited
+  ierv:
+    id: org_n2EHodXTkCdPk1L3
+    display_name: Equity Trustees Limited
   iete:
     id: org_lO3UFfgghiW4At6X
-    display_name: IETE
+    display_name: "Kingsmede Partners Pty Ltd"
   igqd:
     id: org_7gtg8At1e2XALMkt
     display_name: igqd
@@ -323,7 +332,7 @@ organizations:
     display_name: Pinnacle Investment Management Group Limited
   ilzh:
     id: org_ZCWjeYAtI0iPlmbz
-    display_name: ILZH
+    display_name: "Properties & Pathways"
   inlr:
     id: org_4pVDlgQcFeW5fZ5I
     display_name: SciDev Ltd
@@ -347,25 +356,25 @@ organizations:
     display_name: Argo Investments Limited
   izey:
     id: org_N7kLNkaNHEW9LdWI
-    display_name: IZEY
+    display_name: "Future Generation Women"
   jcby:
     id: org_DG3g9h2dLAwJEM0X
-    display_name: JCBY
+    display_name: "Charter Hall Social Infrastructure REIT"
   jfar:
     id: org_ZNsZB1FkILCFdZ4g
     display_name: Succession Plus - Demo
   jhck:
     id: org_CEfdcFOcQhnImjy6
-    display_name: JHCK
+    display_name: "Dexus Wholesale Property Fund"
   jhoj:
     id: org_rZZEnRY5kQdt92Cx
-    display_name: JHOJ
+    display_name: "MA Asset Management Global SPC"
   jjpw:
     id: org_ztfjUIKcRNb6Sg2J
     display_name: St Barbara Limited
   jjyn:
     id: org_RSmvct2BnlL3U7Xi
-    display_name: JJYN
+    display_name: "Alceon"
   jpaz:
     id: org_TrkQESRSi7hGuOFH
     display_name: jpaz
@@ -386,19 +395,19 @@ organizations:
     display_name: Funtastic Limited
   kaco:
     id: org_IU9l4UhUBQgPvuAO
-    display_name: KACO
+    display_name: "Folkestone Childcare Fund"
   kaox:
     id: org_GTJblVNqNVy4YuYz
     display_name: Mitula Group Pty Ltd
   kdvy:
     id: org_44t5OitDs0D1j0gA
-    display_name: KDVY
+    display_name: "GPT Funds Management Limited"
   kglf:
     id: org_4yh7JQ6LycRYzX60
     display_name: Demo Limited 4
   khyu:
     id: org_V59WuOsjKG11VJVn
-    display_name: KHYU
+    display_name: "Copia Investment Partners Limited"
   kjdr:
     id: org_XNXnZ5aPYmPsWkNy
     display_name: PreviousNext Pty Ltd
@@ -407,7 +416,7 @@ organizations:
     display_name: Kelsian Group Limited
   kmxg:
     id: org_UBC49HIRhGGZIVhz
-    display_name: Klevo Rewards Limited
+    display_name: "Klevo Group Limited"
   kmxo:
     id: org_TaDqYW0aRpHZ1nYU
     display_name: ALS Limited
@@ -416,16 +425,16 @@ organizations:
     display_name: Powertec Telecommunications Pty Ltd
   kskx:
     id: org_d4NV1ytc0VHuqFcR
-    display_name: KSKX
+    display_name: "Dexus Funds Management"
   ksrl:
     id: org_sBdnQBQwGY54wf9a
-    display_name: KSRL
+    display_name: "Newmark Capital"
   kute:
     id: org_wBXNg60FOHAZoTDF
     display_name: kute
   kwrx:
     id: org_2WcOYMVhFwOt8A82
-    display_name: KWRX
+    display_name: "Kinkora Investments"
   kxti:
     id: org_MhgpoAqXSzUPgqPW
     display_name: Mint Payments Limited
@@ -435,6 +444,9 @@ organizations:
   lbrb:
     id: org_0sjZppPX9uTI5GiE
     display_name: Displayr Pty Limited
+  ldwg:
+    id: org_bkb3sAGqd5TjqK9N
+    display_name: Fidante Partners Limited
   ljkv:
     id: org_jafB2Tq9Yu6zawG6
     display_name: Macquarie Group Limited
@@ -461,7 +473,7 @@ organizations:
     display_name: BrainChip Holdings Ltd
   lxur:
     id: org_UnRLBUpYFUhEgXxk
-    display_name: LXUR
+    display_name: "Cromwell Funds Management Limited"
   malr:
     id: org_cA0D2AwUoQgsHUXg
     display_name: MA Financial Group Limited
@@ -479,7 +491,7 @@ organizations:
     display_name: Carbonxt Group Limited
   miud:
     id: org_HdkzwpBzsDjVfta9
-    display_name: MIUD
+    display_name: "Boardroom Demo B"
   mkfb:
     id: org_hMSb1bM613pS206I
     display_name: Demo Limited 3
@@ -500,10 +512,10 @@ organizations:
     display_name: Metcash Limited
   mvpq:
     id: org_oyWOcZG3bdWegC6P
-    display_name: MVPQ
+    display_name: "Dexus Funds Management - Institutional and Wholesale Equity Funds"
   mxpr:
     id: org_z1D0p3QkJ1O1nC8g
-    display_name: Xero
+    display_name: "Xero Limited"
   mzjp:
     id: org_gIq7FxRNrhLbnuvv
     display_name: Ramsay Health Care Limited
@@ -518,10 +530,10 @@ organizations:
     display_name: Mapletree
   noio:
     id: org_57q8acJHjQRQ4RyV
-    display_name: noio
+    display_name: "Foundation Healthcare Holdings"
   npvz:
     id: org_m6oUyfcn7uPP62Uk
-    display_name: NPVZ
+    display_name: "HSBC Demo Fund"
   nrii:
     id: org_KpcL2CMYkaMecONP
     display_name: Barker Ryan Stewart Pty Limited
@@ -533,7 +545,7 @@ organizations:
     display_name: Fermentum Pty Ltd
   nvok:
     id: org_l8kkozRzaUnu5F35
-    display_name: NVOK
+    display_name: "Dexus Jandakot Airport Fund"
   nzeh:
     id: org_yqGOc7BOrZRzkSoc
     display_name: Regal Partners Limited
@@ -548,10 +560,10 @@ organizations:
     display_name: Credabl Holdings Pty Ltd
   oflw:
     id: org_dAdxrHFTldqoxwo1
-    display_name: OFLW
+    display_name: "Boardroom Demo C"
   ogbo:
     id: org_9sDnltAGgfPpOVY0
-    display_name: OGBO
+    display_name: "WAM Leaders Limited"
   ohvf:
     id: org_5BizjI59hn6y40j5
     display_name: Intega Group Limited
@@ -566,10 +578,10 @@ organizations:
     display_name: Simble Solutions Limited
   pczj:
     id: org_9ntlV2lwBoXVvGhH
-    display_name: PCZJ
+    display_name: "Folkestone Real Estate Management Limited"
   penr:
     id: org_HULCT69kcjXkqczk
-    display_name: Magellan Financial Group Ltd
+    display_name: "Barrenjoey Group Limited"
   pgbs:
     id: org_EMOjcSfF5QgP7WnY
     display_name: Grammy Co
@@ -578,7 +590,7 @@ organizations:
     display_name: Implemented Portfolios
   phta:
     id: org_UvodjI4pdRLkrRNJ
-    display_name: PHTA
+    display_name: "Arena Investment Management Limited"
   plip:
     id: org_fqVotg4zkqmnj9ur
     display_name: Yumbah Aquaculture Limited
@@ -596,10 +608,10 @@ organizations:
     display_name: Strike Energy Limited
   ptsn:
     id: org_zoKkC8iTZvl9bWXz
-    display_name: PTSN
+    display_name: "NAOS Private Opportunities Fund"
   ptzd:
     id: org_voG0INMJ0AKBQN0e
-    display_name: ptzd
+    display_name: "Firmus Technologies Pty Ltd"
   pyev:
     id: org_7KN4izYbK9yiJ8XY
     display_name: OZ Minerals Limited
@@ -608,7 +620,7 @@ organizations:
     display_name: AEM Holdings Ltd
   qdmc:
     id: org_Vj430VBBxKb98rBZ
-    display_name: QDMC
+    display_name: "Dexus Industrial Trust Australia"
   qdou:
     id: org_YEBzFsDCa1lexVmv
     display_name: Mesoblast Limited
@@ -635,7 +647,7 @@ organizations:
     display_name: ReMark Solutions Asia
   rbqe:
     id: org_bd9ehkn3yK9mA7xb
-    display_name: rbqe
+    display_name: "Seatrium Limited"
   reji:
     id: org_e6ROwGInYivNyNd8
     display_name: United Overseas Bank Limited
@@ -656,10 +668,10 @@ organizations:
     display_name: Income Asset Management Group
   sbog:
     id: org_GEWJGaZkuedHUEZl
-    display_name: SBOG
+    display_name: "Charter Hall Funds"
   sdsg:
     id: org_Pv2Fak38P1xDZqSG
-    display_name: SDSG
+    display_name: "Dexus Healthcare Property Fund"
   sedo:
     id: org_NOnNShbA1Wi2OlkQ
     display_name: Hillam Architects
@@ -671,13 +683,13 @@ organizations:
     display_name: SIV Capital Limited
   sjnx:
     id: org_X4Lnp2zsNqs92c7O
-    display_name: SJNX
+    display_name: "Benstead Holdaway Capital Pty Ltd"
   skzo:
     id: org_e5cMR3p1bFwIKG6X
     display_name: Devine Limited
   smil:
     id: org_onaCnX8pq1rLXfup
-    display_name: SMIL
+    display_name: "Storehouse Managed Investments Limited"
   smyx:
     id: org_m7GUJ65OJMAoDD7V
     display_name: Tellus Holdings Ltd
@@ -701,7 +713,7 @@ organizations:
     display_name: Top Shelf International Holdings Ltd
   suix:
     id: org_ufX6Nfd2JGnOR7G9
-    display_name: SUIX
+    display_name: "Centuria Property Funds (Australia)"
   svkt:
     id: org_FVt7bZXz5Ex3R0WF
     display_name: Beach Energy Limited
@@ -710,7 +722,7 @@ organizations:
     display_name: Ansarada Group Limited
   tbtm:
     id: org_uZWxjCM2SJwh6LCw
-    display_name: TBTM
+    display_name: "Mirvac Funds Management Australia Limited"
   tcgl:
     id: org_h7xguAfAF30hiBb4
     display_name: LegalVision ILP Pty Ltd
@@ -719,7 +731,7 @@ organizations:
     display_name: Pier Two Holdings Pty Ltd
   tgmz:
     id: org_dhyyXUc1ewEEWptD
-    display_name: tgmz
+    display_name: "Demo Limited 5"
   tjes:
     id: org_4SZwcepQBg3ugVkS
     display_name: Centuria Capital Group
@@ -734,7 +746,7 @@ organizations:
     display_name: Alex Corporation Limited
   trev:
     id: org_CiG5SM2fIlXaIqVV
-    display_name: TREV
+    display_name: "Realm Investment House"
   tshl:
     id: org_fskBK7vWWgvJ22w8
     display_name: Singapore Airlines Limited
@@ -749,7 +761,7 @@ organizations:
     display_name: Miles Real Estate
   tyrj:
     id: org_OuauytdD3M12y9tv
-    display_name: TYRJ
+    display_name: "Boardroom Demo E"
   ubch:
     id: org_DpEXOajyy7XzRmII
     display_name: Helia Group Limited
@@ -761,10 +773,10 @@ organizations:
     display_name: Universal Biosensors Inc
   ubss:
     id: org_YnSc0jHRErpej8Fy
-    display_name: UBSS
+    display_name: "Alceon - Open Funds"
   ucts:
     id: org_ged6BnWS06cJ55ky
-    display_name: UCTS
+    display_name: "GCI Funds Pty Ltd"
   uevo:
     id: org_hQLYR57KcaBNVR2h
     display_name: Magontec Limited
@@ -782,10 +794,10 @@ organizations:
     display_name: Orion Consulting Engineers Pty Limited
   vdno:
     id: org_3wMlPD5VD9PcitOi
-    display_name: VDNO
+    display_name: "Regal Funds Management"
   vevv:
     id: org_xhxzUCroN8VXcFJf
-    display_name: VEVV
+    display_name: "Australian Industrial Partnership"
   vgpg:
     id: org_nJ8tT11Zg9iJ9q7K
     display_name: Nano Platform Pty Ltd
@@ -795,9 +807,12 @@ organizations:
   vitu:
     id: org_6za3j6fepYmAdYMJ
     display_name: Go-Jek
+  vrfn:
+    id: org_JGiW06qrPM8oZEwX
+    display_name: Cultiv8 Fund
   vtar:
     id: org_9vsMEfCOoMRO4bbO
-    display_name: VTAR
+    display_name: "MA Asset Management"
   vtse:
     id: org_gqml2A4cnV8hljUw
     display_name: REA Group Limited
@@ -809,7 +824,7 @@ organizations:
     display_name: Architecture and Access (Aust) Pty Ltd
   wbbl:
     id: org_zVjeHRgGIVC7KIlB
-    display_name: WBBL
+    display_name: "Vantage Asset Management Pty Limited"
   wcbs:
     id: org_hMO6QFWyzfkyVbvi
     display_name: Lumiant Pty Ltd
@@ -818,7 +833,7 @@ organizations:
     display_name: wclr
   whpp:
     id: org_ZzIPWXteSLgpnzaW
-    display_name: WHPP
+    display_name: "Haben Property Fund Ltd"
   womd:
     id: org_gGh0ZKvJh4Jh5uwr
     display_name: HALO Technologies Holdings Limited
@@ -839,16 +854,16 @@ organizations:
     display_name: XBBK
   xjfl:
     id: org_O1JdI5J6ncOB6Aii
-    display_name: XJFL
+    display_name: "Harvest Pub Fund"
   xkbw:
     id: org_hFBWoburGIpaVuLI
-    display_name: XKBW
+    display_name: "Blackoak Capital"
   xnqv:
     id: org_iA3KpYADEJMQGC6H
     display_name: Searson Buck Group Pty Ltd
   xoqb:
     id: org_Miqzer6iyePaWoNj
-    display_name: XOQB
+    display_name: "ICPF Group"
   xpby:
     id: org_g3p3yfcJV1l7lPuK
     display_name: 1F Limited (Demonstration)
@@ -875,7 +890,7 @@ organizations:
     display_name: Tiliter Pty Ltd
   yjia:
     id: org_n1JERyTOU6U48kY3
-    display_name: YJIA
+    display_name: "Dexus Australian Commercial Trust"
   ymlh:
     id: org_jIH7S7qmbjFqJmfY
     display_name: Peter Ellsmore & Associates
@@ -905,7 +920,7 @@ organizations:
     display_name: Diverseco Pty Ltd
   zhvv:
     id: org_NTnLh7EtrbBGopKz
-    display_name: ZHVV
+    display_name: "Argus Property Partners Pty Limited"
   zjaj:
     id: org_1qgVDmXJjI6s5E9q
     display_name: Lendlease Corporation Limited
