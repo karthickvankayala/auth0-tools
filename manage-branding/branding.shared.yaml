@@ -857,10 +857,10 @@ organizations:
     button_text_color: '#666666'
   kdvy:
     display_name: GPT Funds Management Limited
-    button_color: '#FFFFFF'
-    button_text_color: '#000000'
-    widget_color: '#000000'
-    widget_text_color: '#FFFFFF'
+    button_color: '#000000'
+    button_text_color: '#FFFFFF'
+    widget_color: '#FFFFFF'
+    widget_text_color: '#000000'
     form_logo: https://www.investorserve.com.au/Content/skin/custom/KDVY.svg
   kglf:
     widget_text_color: '#000000'
