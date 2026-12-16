@@ -1745,8 +1745,8 @@ organizations:
     display_name: MA Asset Management
     button_color: '#ECE8E4'
     button_text_color: '#181818'
-    widget_color: '#F6F6F6'
-    widget_text_color: '#4A4A4A'
+    widget_color: '#2d3cb4'
+    widget_text_color: '#FFFFFF'
     form_logo: https://www.investorserve.com.au/Content/Issuers/VTAR/_images/VTAR.png
   vtse:
     display_name: REA Group Limited
