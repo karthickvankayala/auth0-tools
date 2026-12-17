@@ -2,6 +2,18 @@
 
 Supported environments: `dev`, `sandbox`, `staging`, and `prod`. Each environment uses local credentials and its own organization inventory.
 
+## One-time setup
+
+After cloning `auth0-tools`, run these commands from the repository root. They create the local `.venv` used by the commands below and install the project dependencies.
+
+```bash
+cd manage-branding
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+Before running sync or deploy, set up local credentials for your target environment using [Credentials and domains](#credentials-and-domains).
+
 ## Ownership and deployment order
 
 Use the main `auth0-config` project and `a0deploy import` to create and manage organizations, their enabled connections, membership/signup settings, and other organization configuration. Keep those settings together in the version-controlled tenant configuration so organization deployments include their connection assignments.
@@ -32,14 +44,6 @@ Replace `prod` with the intended environment. Sync reads existing organizations;
 Use `manage_environment.py` and `deploy.sh` for all sync, build, and deployment operations. `build_template.py` provides the shared compiler; `fetch_organizations.py` provides organization pagination. Historical issuer input files remain in `source-files/` for reference and are not used by the build.
 
 `auth0_client.py` provides the local API transport. The branding workflow has no dependency on the separate organization-registration scripts.
-
-## One-time setup
-
-```bash
-cd /Users/kvankayala/Documents/repos/auth0-tools/manage-branding
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-```
 
 ## Sync, build, deploy
 
